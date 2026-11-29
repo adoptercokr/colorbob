@@ -2729,7 +2729,7 @@
         const displayTitle = formatExposedTitle(rawTitle, currentLang);
         return `
           <div onclick="openModalById('${it.id}')" class="group shrink-0 w-24 sm:w-28 cursor-pointer flex flex-col p-1.5 rounded-lg border border-zinc-200 hover:border-zinc-950 transition-all bg-zinc-50 hover:bg-white hover:shadow-xs">
-            <div class="aspect-[3/4] bg-white rounded flex items-center justify-center overflow-hidden border border-zinc-100 p-0.5">
+            <div class="aspect-[3/4] bg-white rounded flex items-center justify-center overflow-hidden p-0">
               <img src="${it.imageSrc}" data-rawsrc="${it.imageSrc}" onerror="handleImgError(this)" alt="${displayTitle}" loading="lazy" decoding="async" class="w-full h-full object-contain filter contrast-125 transition-transform duration-200 group-hover:scale-105" />
             </div>
             <p class="mt-1 text-[11px] font-bold text-zinc-800 group-hover:text-zinc-950 truncate leading-tight" title="${displayTitle}">
@@ -2951,7 +2951,7 @@
 
         return `
         <div onclick='openModalById("${item.id}")' class="group bg-white rounded-xl border border-zinc-200 hover:border-zinc-400 hover:shadow-md transition-all duration-200 flex flex-col cursor-pointer p-1.5 sm:p-2">
-          <div class="relative aspect-[3/4] bg-zinc-50/80 rounded-lg flex items-center justify-center overflow-hidden border border-zinc-100">
+          <div class="relative aspect-[3/4] bg-white rounded-lg flex items-center justify-center overflow-hidden">
             <img 
               src="${item.imageSrc}" 
               data-rawsrc="${item.imageSrc}"
