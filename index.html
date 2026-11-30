@@ -1171,7 +1171,7 @@
       if (!listEl) return;
 
       // 실제 라이브러리 기반 테마별 도안 수량 집계
-      const themeOrder = ['objects', 'animals', 'characters', 'people', 'holidays', 'learning', 'mandala', 'sports', 'korea', 'maze', 'sudoku', 'words'];
+      const themeOrder = ['objects', 'animals', 'characters', 'people', 'holidays', 'learning', 'mandala', 'sports', 'korea', 'colornumber', 'maze', 'sudoku', 'words'];
       const counts = {};
       themeOrder.forEach(t => { counts[t] = 0; });
       let totalCount = 0;
@@ -2710,14 +2710,16 @@
       const weights = REGION_THEME_WEIGHTS[lang] || REGION_THEME_WEIGHTS.ko;
       let score = weights[item.theme] || 10;
 
-      // 1. 고해상도·굵고 선명한 선화 소스 최우선 가산 (mm-, cb-, masterpiece-, korea-, mandala- 위주)
+      // 1. 고해상도·굵고 선명한 선화 소스 최우선 가산 (mm-, cb-, masterpiece-, korea-, mandala- 위주, 저해상도 sc- 감산)
       const id = (item.id || '').toLowerCase();
       if (id.startsWith('mm-') || id.startsWith('cb-') || id.startsWith('masterpiece-')) {
-        score += 90;
+        score += 120;
       } else if (id.startsWith('korea-') || id.startsWith('mandala-')) {
-        score += 65;
+        score += 80;
       } else if (id.startsWith('kw-')) {
-        score += 20;
+        score += 15;
+      } else if (id.startsWith('sc-')) {
+        score -= 40;
       }
 
       // 2. 현재 월 시즌 키워드 가산점 (국가별 비중 반영)
@@ -2955,6 +2957,24 @@
 
         filtered = items.filter(item => {
           if (item.reviewStatus === 'pending') return false;
+          if (currentTheme === 'all' && !currentSearch) {
+            // 1. 숫자색칠·스도쿠·미로·점잇기·낱말찾기 등은 전용 카테고리 탭에서만 노출 (메인 '전체' 제외)
+            if (['colornumber', 'sudoku', 'maze', 'dots', 'words'].includes(item.theme)) return false;
+            const koT = (typeof item.title === 'object' ? (item.title.ko || '') : (item.title || '')).toLowerCase();
+            const enT = (typeof item.title === 'object' ? (item.title.en || '') : '').toLowerCase();
+            const rawTags = (item.tags || []).join(' ').toLowerCase();
+            const combined = `${koT} ${enT} ${rawTags}`;
+            if (/(숫자\s*색칠|번호\s*색칠|color\s*by\s*number|픽셀|pixel|스도쿠|sudoku|미로|maze|labyrinth|점잇기|dot\s*to\s*dot|connect\s*the\s*dots|낱말찾기|word\s*search)/.test(combined)) {
+              return false;
+            }
+            // 2. 저화질 빈티지 동화책 판화·망점 스캔·숫자코드형 제목 메인 노출 차단
+            if (/(빈티지|vintage|러시아\s*이야기|russian\s*picture\s*tales|valery\s*carrick|1901년)/.test(combined)) {
+              return false;
+            }
+            if (/^\d{4,}/.test(koT.trim()) || /\d{6,}/.test(koT) || /\d{6,}/.test(enT)) {
+              return false;
+            }
+          }
           if (currentTheme !== 'all') {
             if (currentTheme === 'dots') {
               const isDots = (item.tags || []).includes('dots') || ((typeof item.title === 'object' ? item.title.ko : (item.title || '')).includes('점잇기')) || ((typeof item.title === 'object' ? item.title.en : '').toLowerCase().includes('dot'));
