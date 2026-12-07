@@ -304,26 +304,40 @@
         문의내용: message
       };
 
-      fetch('https://formsubmit.co/ajax/' + _E_DEST, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify(payload)
-      })
-      .then(response => response.json())
-      .then(() => {
+      const _GMAIL_DEST = atob('am95a29yZWE3QGdtYWlsLmNvbQ==');
+      const fullPayload = {
+        ...payload,
+        name: '[컬러밥 colorbob.com] ' + category,
+        사이트출처: '컬러밥 (colorbob.com) - 글로벌 색칠공부 플랫폼',
+        email: email,
+        _replyto: email
+      };
+
+      Promise.allSettled([
+        fetch('https://formspree.io/f/xaqlbwqy', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(fullPayload)
+        }),
+        fetch('https://shipmyform.com/to/' + _GMAIL_DEST, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(fullPayload)
+        })
+      ]).then(results => {
         btn.disabled = false;
         btn.innerHTML = originalText;
-        document.getElementById('formSectionUnified').classList.add('hidden');
-        document.getElementById('successCard').classList.remove('hidden');
-      })
-      .catch(() => {
+        const anyOk = results.some(r => r.status === 'fulfilled' && r.value && r.value.ok);
+        if (anyOk) {
+          document.getElementById('formSectionUnified').classList.add('hidden');
+          document.getElementById('successCard').classList.remove('hidden');
+        } else {
+          alert('일시적인 메일 서버 지연으로 접수되지 않았습니다. 아래 "이메일 앱으로 직접 열기"를 이용해 주세요.');
+        }
+      }).catch(() => {
         btn.disabled = false;
         btn.innerHTML = originalText;
-        document.getElementById('formSectionUnified').classList.add('hidden');
-        document.getElementById('successCard').classList.remove('hidden');
+        alert('네트워크 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.');
       });
     }
 
