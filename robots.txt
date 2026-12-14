@@ -1,4 +1,4 @@
-# ColorWorld - AI 검색·추천 엔진 전면 허용
+# ColorBob - AI 검색·추천 엔진 전면 허용
 
 User-agent: GPTBot
 Allow: /
@@ -57,5 +57,8 @@ Allow: /
 User-agent: *
 Allow: /
 Disallow: /review_admin.html
+
+Sitemap: https://www.colorbob.com/sitemap.xml
+Sitemap: https://www.colorbob.com/image-sitemap.xml
 
 # AI guide: /llms.txt , /llms-full.txt

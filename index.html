@@ -21,6 +21,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ColorBob - 무료 색칠공부 & 도안 프린트 라이브러리 (64,000+ A4 무료 인쇄) | colorbob.com</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="manifest" href="/manifest.json">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -290,10 +291,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "ColorWorld는 어떤 사이트인가요?",
+          "name": "ColorBob는 어떤 사이트인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ColorWorld는 64,720개 이상의 색칠공부 도안을 A4로 무료 인쇄하거나 브라우저에서 바로 색칠할 수 있는 도안 라이브러리입니다. 캐릭터, 동물·공룡, 탈것, 인물·직업, 학습, 기념일, 스포츠, 성인 만다라 등 12개 테마로 분류되어 있습니다."
+            "text": "ColorBob는 64,720개 이상의 색칠공부 도안을 A4로 무료 인쇄하거나 브라우저에서 바로 색칠할 수 있는 도안 라이브러리입니다. 캐릭터, 동물·공룡, 탈것, 인물·직업, 학습, 기념일, 스포츠, 성인 만다라 등 12개 테마로 분류되어 있습니다."
           }
         },
         {
@@ -870,7 +871,7 @@
       <div>
         <h2 class="text-lg font-bold tracking-tight text-zinc-950">자주 묻는 질문</h2>
         <div class="mt-3">
-        <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>ColorWorld는 어떤 사이트인가요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">ColorWorld는 64,720개 이상의 색칠공부 도안을 A4로 무료 인쇄하거나 브라우저에서 바로 색칠할 수 있는 도안 라이브러리입니다. 캐릭터, 동물·공룡, 탈것, 인물·직업, 학습, 기념일, 스포츠, 성인 만다라 등 12개 테마로 분류되어 있습니다.</p></details>
+        <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>ColorBob는 어떤 사이트인가요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">ColorBob는 64,720개 이상의 색칠공부 도안을 A4로 무료 인쇄하거나 브라우저에서 바로 색칠할 수 있는 도안 라이브러리입니다. 캐릭터, 동물·공룡, 탈것, 인물·직업, 학습, 기념일, 스포츠, 성인 만다라 등 12개 테마로 분류되어 있습니다.</p></details>
         <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>도안은 정말 무료인가요? 회원가입이 필요한가요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">모든 도안은 회원가입 없이 무료로 인쇄, PDF 저장, 이미지 다운로드할 수 있습니다. 가정, 학교, 어린이집 등 비영리 교육 목적으로 자유롭게 이용할 수 있습니다.</p></details>
         <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>온라인으로 바로 색칠할 수 있나요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">네. 도안의 &quot;색칠하기&quot; 버튼을 누르면 PC와 모바일(터치)에서 바로 색칠할 수 있습니다. 24색 기본 팔레트와 36색 추가 팔레트, 펜 두께·투명도 조절, 지우개를 지원하며 완성본은 컬러로 인쇄하거나 이미지로 다운로드할 수 있습니다.</p></details>
         <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>A4 용지에 맞게 인쇄되나요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">네. &quot;인쇄&quot; 또는 &quot;A4 인쇄&quot; 버튼을 누르면 머리글·바닥글 없이 A4 세로 용지에 맞게 도안이 최대 크기로 인쇄됩니다. PDF 파일로도 저장할 수 있습니다.</p></details>
@@ -4098,6 +4099,22 @@
       }, { passive: true });
     }
 
+    // Subtle bottom watermark helper for downloads & prints (global scope)
+    const PRINT_WATERMARK_HTML = `<div style="text-align:center;font-size:11px;font-weight:600;letter-spacing:0.06em;color:#71717a;margin-top:4px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;">colorbob.com</div>`;
+    function drawColorBobWatermark(ctx, w, h) {
+      try {
+        ctx.save();
+        ctx.globalCompositeOperation = 'source-over';
+        const fs = Math.max(12, Math.round(Math.min(w, h) * 0.018));
+        ctx.font = `600 ${fs}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+        ctx.fillStyle = 'rgba(113, 113, 122, 0.78)';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'bottom';
+        ctx.fillText('colorbob.com', w / 2, h - Math.max(8, Math.round(fs * 0.55)));
+        ctx.restore();
+      } catch (_) {}
+    }
+
     // 채색 캔버스 + 선화 도안 원본 완벽 병합 추출 (다운로드 및 인쇄 시 색칠+도안 동시 출력 보장)
     function getMergedCanvasDataUrl() {
       const paintCanvas = document.getElementById('paintCanvas');
@@ -4119,6 +4136,7 @@
           ctx.drawImage(paintCanvas, 0, 0, targetW, targetH);
           ctx.globalCompositeOperation = 'multiply';
           ctx.drawImage(cleanImg, 0, 0, targetW, targetH);
+          drawColorBobWatermark(ctx, targetW, targetH);
           return offscreen.toDataURL('image/png');
         } catch (e1) {
           console.warn('Clean line art merge fallback:', e1);
@@ -4137,6 +4155,7 @@
           ctx.drawImage(paintCanvas, 0, 0, offscreen.width, offscreen.height);
           ctx.globalCompositeOperation = window._isOverlayTransparent ? 'source-over' : 'multiply';
           ctx.drawImage(overlayCanvas, 0, 0, offscreen.width, offscreen.height);
+          drawColorBobWatermark(ctx, offscreen.width, offscreen.height);
           return offscreen.toDataURL('image/png');
         } catch (e2) {
           console.warn('Overlay canvas merge tainted:', e2);
@@ -4167,7 +4186,7 @@
       function triggerPrint(src) {
         if (printed) return;
         printed = true;
-        printBox.innerHTML = `<img src="${src}" />`;
+        printBox.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;max-height:98vh;"><img src="${src}" style="max-width:100%;max-height:93vh;object-fit:contain;" />${PRINT_WATERMARK_HTML}</div>`;
         window.print();
       }
 
@@ -4210,7 +4229,7 @@
         }
 
         if (mergedDataUrl) {
-          printBox.innerHTML = `<img id="printTargetImg" src="${mergedDataUrl}" style="max-width:100%; max-height:96vh; width:auto; height:auto; margin:0 auto; display:block; object-fit:contain;" />`;
+          printBox.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;max-height:98vh;"><img id="printTargetImg" src="${mergedDataUrl}" style="max-width:100%; max-height:93vh; width:auto; height:auto; margin:0 auto; display:block; object-fit:contain;" />${PRINT_WATERMARK_HTML}</div>`;
           const pImg = document.getElementById('printTargetImg');
           if (pImg && pImg.decode) {
             pImg.decode().then(() => window.print()).catch(() => setTimeout(() => window.print(), 80));
@@ -4237,7 +4256,7 @@
         }
       }
 
-      printBox.innerHTML = `<img id="printTargetImg" src="${lineSrc}" style="max-width:100%; max-height:96vh; width:auto; height:auto; margin:0 auto; display:block; object-fit:contain;" />`;
+      printBox.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;max-height:98vh;"><img id="printTargetImg" src="${lineSrc}" style="max-width:100%; max-height:93vh; width:auto; height:auto; margin:0 auto; display:block; object-fit:contain;" />${PRINT_WATERMARK_HTML}</div>`;
       const pImgLine = document.getElementById('printTargetImg');
       if (pImgLine && pImgLine.decode) {
         pImgLine.decode().then(() => window.print()).catch(() => setTimeout(() => window.print(), 80));
@@ -4314,7 +4333,10 @@
         const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
 
         if (imgSrc.startsWith('data:')) {
-          pdf.addImage(imgSrc, 'PNG', 10, 10, 190, 277);
+          pdf.addImage(imgSrc, 'PNG', 10, 10, 190, 272);
+          pdf.setFontSize(9);
+          pdf.setTextColor(113, 113, 122);
+          pdf.text('colorbob.com', 105, 291, { align: 'center' });
           pdf.save(fileName);
           return;
         }
@@ -4339,7 +4361,10 @@
             const posX = (210 - renderW) / 2;
             const posY = (297 - renderH) / 2;
 
-            pdf.addImage(img, 'PNG', posX, posY, renderW, renderH);
+            pdf.addImage(img, 'PNG', posX, posY, renderW, Math.min(renderH, 272));
+            pdf.setFontSize(9);
+            pdf.setTextColor(113, 113, 122);
+            pdf.text('colorbob.com', 105, 291, { align: 'center' });
             pdf.save(fileName);
           } catch (canvasErr) {
             console.warn('Direct PDF addImage failed, using Print-to-PDF fallback:', canvasErr);
