@@ -4238,7 +4238,7 @@
         }
 
         if (mergedDataUrl) {
-          printBox.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;max-height:98vh;"><img id="printTargetImg" src="${mergedDataUrl}" style="max-width:100%; max-height:93vh; width:auto; height:auto; margin:0 auto; display:block; object-fit:contain;" />${PRINT_WATERMARK_HTML}</div>`;
+          printBox.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;max-height:98vh;"><img id="printTargetImg" src="${mergedDataUrl}" style="max-width:100%; max-height:96vh; width:auto; height:auto; margin:0 auto; display:block; object-fit:contain;" /></div>`;
           const pImg = document.getElementById('printTargetImg');
           if (pImg && pImg.decode) {
             pImg.decode().then(() => window.print()).catch(() => setTimeout(() => window.print(), 80));
@@ -4342,10 +4342,7 @@
         const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
 
         if (imgSrc.startsWith('data:')) {
-          pdf.addImage(imgSrc, 'PNG', 10, 10, 190, 272);
-          pdf.setFontSize(9);
-          pdf.setTextColor(113, 113, 122);
-          pdf.text('colorbob.com', 105, 291, { align: 'center' });
+          pdf.addImage(imgSrc, 'PNG', 10, 10, 190, 277);
           pdf.save(fileName);
           return;
         }
