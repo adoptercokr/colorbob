@@ -772,6 +772,8 @@
             <canvas id="paintCanvas" class="block touch-none" style="touch-action: none; -webkit-touch-callout: none;"></canvas>
             <!-- 2. 도안 외곽선 오버레이 (투명 PNG 모드로 GPU 렉 0% & 선화 최상단 완벽 보존) -->
             <canvas id="overlayCanvas" class="pointer-events-none absolute inset-0 touch-none" style="touch-action: none;"></canvas>
+            <!-- 3. 화면 미리보기용 컬러밥 하단 워터마크 -->
+            <span class="pointer-events-none select-none absolute bottom-1.5 left-1/2 -translate-x-1/2 text-[10px] font-semibold tracking-wider text-zinc-500/80 bg-white/75 px-1.5 rounded">colorbob.com</span>
           </div>
 
           <!-- 무지개 추가 색상 선택 팝업 (화이트 모드) -->
@@ -4518,6 +4520,7 @@
           ctx.fillStyle = '#FFFFFF';
           ctx.fillRect(0, 0, c.width, c.height);
           ctx.drawImage(memImg, 0, 0, c.width, c.height);
+          drawColorBobWatermark(ctx, c.width, c.height);
           const dUrl = c.toDataURL('image/png');
           const blob = dataUrlToBlob(dUrl);
           await saveBlobWithPhotosSupport(blob, safeName, notifySuccess);
