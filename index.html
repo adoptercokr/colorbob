@@ -855,8 +855,8 @@
     <div class="max-w-5xl mx-auto grid gap-10 md:grid-cols-2 text-sm">
       <div>
         <h2 id="geoGuideTitle" class="text-lg font-bold tracking-tight text-zinc-950">테마별 색칠공부 도안</h2>
-        <p class="mt-1 text-zinc-500">전체 64,720개 도안 · A4 무료 인쇄 · 온라인 색칠하기</p>
-        <ul class="mt-4 grid grid-cols-2 gap-2 text-zinc-700">
+        <p id="geoGuideSubtitle" class="mt-1 text-zinc-500">전체 64,720개 도안 · A4 무료 인쇄 · 온라인 색칠하기</p>
+        <ul id="geoGuideThemeList" class="mt-4 grid grid-cols-2 gap-2 text-zinc-700">
         <li><a href="?theme=objects" class="flex items-center justify-between px-3 py-2 rounded-lg border border-zinc-200 hover:border-zinc-400 hover:text-zinc-950 transition-colors"><span>사물·탈것·음식</span><span class="text-zinc-400 tabular-nums">22,609</span></a></li>
         <li><a href="?theme=animals" class="flex items-center justify-between px-3 py-2 rounded-lg border border-zinc-200 hover:border-zinc-400 hover:text-zinc-950 transition-colors"><span>동물·공룡</span><span class="text-zinc-400 tabular-nums">15,236</span></a></li>
         <li><a href="?theme=characters" class="flex items-center justify-between px-3 py-2 rounded-lg border border-zinc-200 hover:border-zinc-400 hover:text-zinc-950 transition-colors"><span>캐릭터·애니메이션</span><span class="text-zinc-400 tabular-nums">14,428</span></a></li>
@@ -872,8 +872,8 @@
         </ul>
       </div>
       <div>
-        <h2 class="text-lg font-bold tracking-tight text-zinc-950">자주 묻는 질문</h2>
-        <div class="mt-3">
+        <h2 id="faqTitle" class="text-lg font-bold tracking-tight text-zinc-950">자주 묻는 질문</h2>
+        <div id="faqContainer" class="mt-3">
         <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>ColorBob는 어떤 사이트인가요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">ColorBob는 64,720개 이상의 색칠공부 도안을 A4로 무료 인쇄하거나 브라우저에서 바로 색칠할 수 있는 도안 라이브러리입니다. 캐릭터, 동물·공룡, 탈것, 인물·직업, 학습, 기념일, 스포츠, 성인 만다라 등 12개 테마로 분류되어 있습니다.</p></details>
         <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>도안은 정말 무료인가요? 회원가입이 필요한가요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">모든 도안은 회원가입 없이 무료로 인쇄, PDF 저장, 이미지 다운로드할 수 있습니다. 가정, 학교, 어린이집 등 비영리 교육 목적으로 자유롭게 이용할 수 있습니다.</p></details>
         <details class="group border-b border-zinc-200 py-3"><summary class="cursor-pointer list-none flex items-center justify-between font-semibold text-zinc-900"><span>온라인으로 바로 색칠할 수 있나요?</span><span class="text-zinc-400 group-open:rotate-45 transition-transform">+</span></summary><p class="mt-2 text-zinc-600 leading-relaxed">네. 도안의 &quot;색칠하기&quot; 버튼을 누르면 PC와 모바일(터치)에서 바로 색칠할 수 있습니다. 24색 기본 팔레트와 36색 추가 팔레트, 펜 두께·투명도 조절, 지우개를 지원하며 완성본은 컬러로 인쇄하거나 이미지로 다운로드할 수 있습니다.</p></details>
@@ -1196,7 +1196,7 @@
         });
       } else {
         // 폴백 기본 수치
-        totalCount = 62244;
+        totalCount = 64720;
       }
 
       if (titleEl) titleEl.textContent = geo.title;
@@ -1222,7 +1222,7 @@
 
       if (faqTitleEl) faqTitleEl.textContent = geo.faqTitle;
 
-      const totalNum = ((typeof items !== 'undefined' && items && items.length > 0) ? items.length : 62244).toLocaleString();
+      const totalNum = ((typeof items !== 'undefined' && items && items.length > 0) ? items.length : 64720).toLocaleString();
       let html = '';
       (geo.faqs || []).forEach(f => {
         const q = f.q;
@@ -2262,6 +2262,12 @@
       renderPopularSearches(lang);
       renderGeoGuide(lang);
       renderFaqs(lang);
+      const elFootPop = document.getElementById('footerPopularThemes');
+      if (elFootPop) {
+        const popLabels = { ko: '인기 테마 도안 모음', en: 'Popular Themes', ja: '人気テーマ一覧', zh: '热门主题分类' };
+        elFootPop.textContent = popLabels[lang] || popLabels.en;
+        elFootPop.setAttribute('href', lang === 'ko' ? '/pages/' : `/${lang}/pages/`);
+      }
 
       renderNav();
       renderCards();
@@ -3176,7 +3182,7 @@
       const dict = i18n[currentLang];
       infoEl.innerHTML = `
         <span class="font-bold text-zinc-900">${(startIndex + 1).toLocaleString()} - ${endIndex.toLocaleString()}</span>
-        / 총 <span class="font-bold text-zinc-900">${totalItems.toLocaleString()}</span>${dict.itemCountLabel}
+        / ${ { ko: '총', en: 'Total', ja: '全', zh: '共' }[currentLang] || 'Total' } <span class="font-bold text-zinc-900">${totalItems.toLocaleString()}</span> ${dict.itemCountLabel}
         (${dict.page} <span class="font-bold text-zinc-900">${currentPage}</span> / ${totalPages.toLocaleString()})
       `;
 
