@@ -1892,11 +1892,17 @@
     ];
 
     const R2_CDN_BASE = 'https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/';
+    const IMG_CACHE_VERSION = '20261215';
     function formatItemImageSrc(it) {
       if (!it || !it.imageSrc) return it;
       const clean = it.imageSrc.replace(/^\/+/, '');
       if (clean.startsWith('sheets/library/') || clean.startsWith('sheets/images/')) {
-        it.imageSrc = R2_CDN_BASE + clean;
+        const fullUrl = R2_CDN_BASE + clean;
+        if (clean.startsWith('sheets/library/') && /\/mm_[^/?]+\.png$/i.test(clean) && !fullUrl.includes('?')) {
+          it.imageSrc = `${fullUrl}?v=${IMG_CACHE_VERSION}`;
+        } else {
+          it.imageSrc = fullUrl;
+        }
       }
       return it;
     }
