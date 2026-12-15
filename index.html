@@ -2868,22 +2868,35 @@
       }
     }
 
+    const RELATED_TOGGLE_I18N = {
+      ko: { hide: '추천 도안 숨기기', show: '추천 도안 보기', tip: '추천 도안 접기/펼치기' },
+      en: { hide: 'Hide Recommendations', show: 'Show Recommendations', tip: 'Toggle recommendations' },
+      ja: { hide: 'おすすめを隠す', show: 'おすすめを表示', tip: 'おすすめの表示切替' },
+      zh: { hide: '隐藏推荐图纸', show: '显示推荐图纸', tip: '折叠/展开推荐图纸' }
+    };
+
+    function updateRelatedToggleLabel() {
+      const text = document.getElementById('toggleRelatedText');
+      const btn = document.getElementById('btnToggleRelated');
+      const t = RELATED_TOGGLE_I18N[currentLang] || RELATED_TOGGLE_I18N.ko;
+      if (text) text.textContent = isRelatedCollapsed ? t.show : t.hide;
+      if (btn) btn.title = t.tip;
+    }
+
     let isRelatedCollapsed = false;
     function toggleModalRecommendations() {
       const grid = document.getElementById('modalRelatedGrid');
-      const text = document.getElementById('toggleRelatedText');
       const icon = document.getElementById('toggleRelatedIcon');
       if (!grid) return;
       isRelatedCollapsed = !isRelatedCollapsed;
       if (isRelatedCollapsed) {
         grid.style.display = 'none';
-        if (text) text.textContent = '추천 도안 보기';
         if (icon) icon.style.transform = 'rotate(180deg)';
       } else {
         grid.style.display = 'flex';
-        if (text) text.textContent = '추천 도안 숨기기';
         if (icon) icon.style.transform = 'rotate(0deg)';
       }
+      updateRelatedToggleLabel();
       setTimeout(() => {
         resizeDrawingCanvas();
       }, 50);
