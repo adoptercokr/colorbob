@@ -2252,6 +2252,7 @@
       // Modal Related Recommendations Translation
       const elRelTitle = document.getElementById('modalRelatedTitle');
       if (elRelTitle) elRelTitle.textContent = dict.modalRelatedTitle || '추천 도안';
+      if (typeof updateRelatedToggleLabel === 'function') updateRelatedToggleLabel();
       const elRelSub = document.getElementById('modalRelatedSub');
       if (elRelSub) elRelSub.textContent = dict.modalRelatedSub || '· 클릭 시 바로 색칠하기';
       const elRelRef = document.getElementById('modalRelatedRefresh');
