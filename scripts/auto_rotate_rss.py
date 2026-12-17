@@ -1,6 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-Self-contained 2-week Pinterest RSS rotator for GitHub Actions (reads deploy_dist/sheets/manifest_theme_*.json)
+4-Topic Pinterest RSS Rotator (25 items x 4 boards = 100 items total per run)
+Runs twice weekly (Mon & Thu 11:00 KST) via GitHub Actions.
+Feeds:
+  - rss-animals.xml    (animals, dinosaurs)
+  - rss-characters.xml (characters, anime, heroes)
+  - rss-holidays.xml   (holidays, seasons, santa, letters)
+  - rss-crafts.xml     (A4 paper crafts, keycaps, squishies, boxes, bookmarks, crowns + mandala)
 """
 import json
 import time
@@ -11,8 +17,66 @@ from xml.sax.saxutils import escape as xe
 ROOT = Path(__file__).resolve().parent.parent
 R2 = "https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/"
 HIST_PATH = ROOT / "scripts" / "pinterest_rss_history.json"
-RSS_PATH = ROOT / "pinterest-rss.xml"
-BATCH_SIZE = 100
+BATCH_PER_FEED = 25
+
+FEED_SPECS = [
+    (
+        "rss-animals.xml",
+        "ColorBob Dinosaur & Animal Coloring Pages",
+        "Free printable A4 dinosaur, puppy, cat, and animal coloring pages at colorbob.com.",
+        lambda x: x.get("theme") == "animals",
+    ),
+    (
+        "rss-characters.xml",
+        "ColorBob Anime & Character Coloring Pages",
+        "Free printable A4 anime, cartoon, and character coloring pages at colorbob.com.",
+        lambda x: x.get("theme") == "characters" and not x["id"].startswith("cb-objects-craft-"),
+    ),
+    (
+        "rss-holidays.xml",
+        "ColorBob Christmas & Holiday Coloring Pages",
+        "Free printable A4 Christmas, Santa letter, Halloween, and seasonal coloring pages at colorbob.com.",
+        lambda x: x.get("theme") == "holidays",
+    ),
+    (
+        "rss-crafts.xml",
+        "ColorBob Paper Crafts & Keycap Templates",
+        "Free printable A4 paper keycap, squishy, box, bookmark, crown crafts & mandalas at colorbob.com.",
+        lambda x: x["id"].startswith("cb-objects-craft-") or x["id"] == "cb-objects-keycap-9set" or x.get("theme") in ("mandala", "korea"),
+    ),
+]
+
+
+def build_feed_xml(title, desc, batch, pubdate):
+    xml_items = []
+    for x in batch:
+        t = x.get("title", {})
+        en = (t.get("en") or t.get("ko") or x["id"]).strip()
+        q = urllib.parse.quote(en.split()[0] if en.split() else "coloring")
+        img = R2 + x["imageSrc"].lstrip("/")
+        link = f"https://www.colorbob.com/?lang=en&q={q}"
+        item_desc = f"{en} - Free printable A4 sheet. Print or color online at colorbob.com."
+        xml_items.append(
+            "    <item>\n"
+            f"      <title>{xe(en + ' - Free Printable Sheet')}</title>\n"
+            f"      <link>{xe(link)}</link>\n"
+            f'      <guid isPermaLink="false">{xe(x["id"])}</guid>\n'
+            f"      <description>{xe(item_desc)}</description>\n"
+            f'      <enclosure url="{xe(img)}" type="image/png" length="50000" />\n'
+            f"      <pubDate>{pubdate}</pubDate>\n"
+            "    </item>"
+        )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n'
+        "  <channel>\n"
+        f"    <title>{xe(title)}</title>\n"
+        "    <link>https://www.colorbob.com/</link>\n"
+        f"    <description>{xe(desc)}</description>\n"
+        "    <language>en-us</language>\n"
+        + "\n".join(xml_items)
+        + "\n  </channel>\n</rss>\n"
+    )
 
 
 def main():
@@ -31,51 +95,22 @@ def main():
         except Exception:
             used_ids = set()
 
-    candidates = [x for x in approved if x["id"] not in used_ids]
-    candidates.sort(key=lambda x: (
-        0 if x["id"].startswith(("cb-", "korea-", "mandala-")) else (1 if x["id"].startswith("mm-") else 2),
-        0 if x.get("theme") in ("characters", "animals", "holidays") else 1,
-    ))
-    batch = candidates[:BATCH_SIZE]
-    if not batch:
-        used_ids.clear()
-        batch = approved[:BATCH_SIZE]
-
     pubdate = time.strftime("%a, %d %b %Y %H:%M:%S +0000", time.gmtime())
-    xml_items = []
-    for x in batch:
-        t = x.get("title", {})
-        en = (t.get("en") or t.get("ko") or x["id"]).strip()
-        q = urllib.parse.quote(en.split()[0] if en.split() else "coloring")
-        img = R2 + x["imageSrc"].lstrip("/")
-        link = f"https://www.colorbob.com/?lang=en&q={q}"
-        desc = f"{en} - Free printable A4 coloring page. Color online or print at colorbob.com."
-        xml_items.append(
-            "    <item>\n"
-            f"      <title>{xe(en + ' - Free Printable Coloring Page')}</title>\n"
-            f"      <link>{xe(link)}</link>\n"
-            f'      <guid isPermaLink="false">{xe(x["id"])}</guid>\n'
-            f"      <description>{xe(desc)}</description>\n"
-            f'      <enclosure url="{xe(img)}" type="image/png" length="50000" />\n'
-            f"      <pubDate>{pubdate}</pubDate>\n"
-            "    </item>"
-        )
+    for fname, title, desc, pred in FEED_SPECS:
+        pool = [x for x in approved if pred(x) and x["id"] not in used_ids]
+        if len(pool) < BATCH_PER_FEED:
+            # Top up from already-rotated pool only if exhausted
+            pool = [x for x in approved if pred(x)]
+        # Prefer crisp cb-/korea-/mandala- or mm- or sc-
+        pool.sort(key=lambda x: 0 if x["id"].startswith(("cb-", "mandala-")) else (1 if x["id"].startswith("mm-") else 2))
+        batch = pool[:BATCH_PER_FEED]
+        xml = build_feed_xml(title, desc, batch, pubdate)
+        (ROOT / fname).write_text(xml, encoding="utf-8")
+        used_ids.update(x["id"] for x in batch)
+        print(f"Updated {fname}: {len(batch)} items")
 
-    xml = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<rss version="2.0">\n'
-        "  <channel>\n"
-        "    <title>ColorBob Free Printable Coloring Pages</title>\n"
-        "    <link>https://www.colorbob.com/</link>\n"
-        "    <description>64,000+ free printable A4 coloring pages &amp; online coloring studio.</description>\n"
-        "    <language>en-us</language>\n"
-        + "\n".join(xml_items)
-        + "\n  </channel>\n</rss>\n"
-    )
-    RSS_PATH.write_text(xml, encoding="utf-8")
-    used_ids.update(x["id"] for x in batch)
     HIST_PATH.write_text(json.dumps(sorted(used_ids), ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Rotated pinterest-rss.xml with {len(batch)} fresh items (total history: {len(used_ids)})")
+    print(f"Total tracked history: {len(used_ids)}")
 
 
 if __name__ == "__main__":

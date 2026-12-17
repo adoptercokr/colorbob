@@ -1,9 +1,9 @@
-name: Rotate Pinterest RSS (Biweekly)
+name: Rotate 4-Topic Pinterest RSS (Twice Weekly)
 
 on:
   schedule:
-    # 매월 1일, 15일 02:00 UTC (한국 시간 오전 11:00) 자동 실행 — 2주 1회 100개 교체
-    - cron: '0 2 1,15 * *'
+    # 매주 월·목 02:00 UTC (한국 시간 오전 11:00) 자동 실행 — 4개 보드 각 25개(합계 100개) 누적 교체
+    - cron: '0 2 * * 1,4'
   workflow_dispatch: {}
 
 permissions:
@@ -21,14 +21,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Rotate pinterest-rss.xml (100 fresh items)
+      - name: Rotate 4 topic RSS feeds (25 x 4 = 100 fresh items)
         run: python scripts/auto_rotate_rss.py
 
-      - name: Commit and push updated RSS feed
+      - name: Commit and push updated RSS feeds
         run: |
           git config user.name "colorbob-bot"
           git config user.email "bot@colorbob.com"
-          git add pinterest-rss.xml scripts/pinterest_rss_history.json
+          git add rss-animals.xml rss-characters.xml rss-holidays.xml rss-crafts.xml scripts/pinterest_rss_history.json
           git diff --cached --quiet && echo "No changes" && exit 0
-          git commit -m "chore(pinterest): biweekly auto-rotate 100 fresh coloring pages"
+          git commit -m "chore(pinterest): twice-weekly auto-rotate 4 topic RSS feeds (25x4=100)"
           git push
