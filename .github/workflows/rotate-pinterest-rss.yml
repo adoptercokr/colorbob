@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "colorbob-bot"
           git config user.email "bot@colorbob.com"
-          git add rss-animals.xml rss-characters.xml rss-holidays.xml rss-crafts.xml scripts/pinterest_rss_history.json
+          git add rss-animals.xml rss-characters.xml rss-holidays.xml rss-crafts.xml rss-mandala-learning.xml scripts/pinterest_rss_history.json
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "chore(pinterest): twice-weekly auto-rotate 4 topic RSS feeds (25x4=100)"
           git push

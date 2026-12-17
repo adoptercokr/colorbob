@@ -17,7 +17,7 @@ from xml.sax.saxutils import escape as xe
 ROOT = Path(__file__).resolve().parent.parent
 R2 = "https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/"
 HIST_PATH = ROOT / "scripts" / "pinterest_rss_history.json"
-BATCH_PER_FEED = 25
+BATCH_PER_FEED = 20
 
 FEED_SPECS = [
     (
@@ -41,8 +41,14 @@ FEED_SPECS = [
     (
         "rss-crafts.xml",
         "ColorBob Paper Crafts & Keycap Templates",
-        "Free printable A4 paper keycap, squishy, box, bookmark, crown crafts & mandalas at colorbob.com.",
-        lambda x: x["id"].startswith("cb-objects-craft-") or x["id"] == "cb-objects-keycap-9set" or x.get("theme") in ("mandala", "korea"),
+        "Free printable A4 paper keycap, squishy, box, bookmark, and crown crafts at colorbob.com.",
+        lambda x: x["id"].startswith("cb-objects-craft-") or x["id"] == "cb-objects-keycap-9set" or x.get("theme") == "korea",
+    ),
+    (
+        "rss-mandala-learning.xml",
+        "ColorBob Mandala & Kids Learning Worksheets",
+        "Free printable A4 adult mandalas, alphabet, numbers, maze, and sudoku worksheets at colorbob.com.",
+        lambda x: x.get("theme") in ("mandala", "learning", "maze", "sudoku", "words"),
     ),
 ]
 
