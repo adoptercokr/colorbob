@@ -532,6 +532,11 @@
         </div>
       </a>
     </div>
+    <!-- 교육·미술 가이드 바 (무료 사진 도안 변환 배너 하단 슬림 노출) -->
+    <div id="guideStripSection" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-3 mt-3 border-t border-zinc-100 flex items-center gap-2 overflow-x-auto no-scrollbar text-[11px] sm:text-xs">
+      <span id="guideStripLabel" class="font-bold text-zinc-900 shrink-0">교육 가이드:</span>
+      <div id="guideStripLinks" class="flex items-center gap-1.5 shrink-0"></div>
+    </div>
   </section>
 
   <!-- [메인 페이지 좌측 고정 날개 배너 (160x600)] -->
@@ -893,6 +898,8 @@
     <!-- 법적 필수 메뉴 및 문의 안내 -->
     <div class="flex items-center justify-center gap-3 sm:gap-6 flex-wrap text-xs text-zinc-600 font-medium pt-2">
       <a href="/pages/" id="footerPopularThemes" class="hover:text-zinc-950 hover:underline transition-colors font-bold text-zinc-950">인기 테마 도안 모음</a>
+      <span class="text-zinc-300">|</span>
+      <a href="/guide/" id="footerGuidesLink" class="hover:text-zinc-950 hover:underline transition-colors font-bold text-zinc-950">교육 가이드</a>
       <span class="text-zinc-300">|</span>
       <a href="photo-to-coloring.html" id="footerPhotoConvert" class="hover:text-zinc-950 hover:underline transition-colors font-bold text-zinc-950">무료 사진 도안 변환</a>
       <span class="text-zinc-300">|</span>
@@ -2268,6 +2275,13 @@
         elFootPop.textContent = popLabels[lang] || popLabels.en;
         elFootPop.setAttribute('href', lang === 'ko' ? '/pages/' : `/${lang}/pages/`);
       }
+      const elFootGuide = document.getElementById('footerGuidesLink');
+      if (elFootGuide) {
+        const gLabels = { ko: '교육 가이드', en: 'Education Guides', ja: '教育ガイド', zh: '教育指南' };
+        elFootGuide.textContent = gLabels[lang] || gLabels.en;
+        elFootGuide.setAttribute('href', lang === 'ko' ? '/guide/' : '/en/guide/');
+      }
+      if (typeof renderGuideStrip === 'function') renderGuideStrip(lang);
 
       renderNav();
       renderCards();
@@ -2727,16 +2741,23 @@
       const weights = REGION_THEME_WEIGHTS[lang] || REGION_THEME_WEIGHTS.ko;
       let score = weights[item.theme] || 10;
 
-      // 1. 고해상도·굵고 선명한 선화 소스 최우선 가산 (mm-, cb-, masterpiece-, korea-, mandala- 위주, 저해상도 sc- 감산)
+      // 1. 고해상도·굵고 선명한 선화 + 자체 제작·교육 도안(애드센스 안전형) 최우선 가산
       const id = (item.id || '').toLowerCase();
-      if (id.startsWith('mm-') || id.startsWith('cb-') || id.startsWith('masterpiece-')) {
-        score += 120;
+      if (id.startsWith('cb-objects-craft-') || id === 'cb-objects-keycap-9set') {
+        score += 145;
+      } else if (id.startsWith('cb-') || id.startsWith('masterpiece-')) {
+        score += 130;
       } else if (id.startsWith('korea-') || id.startsWith('mandala-')) {
-        score += 80;
+        score += 105;
+      } else if (id.startsWith('mm-')) {
+        score += 95;
       } else if (id.startsWith('kw-')) {
         score += 15;
       } else if (id.startsWith('sc-')) {
         score -= 40;
+      }
+      if (['animals', 'objects', 'learning', 'mandala', 'korea'].includes(item.theme)) {
+        score += 25;
       }
 
       // 2. 현재 월 시즌 키워드 가산점 (국가별 비중 반영)
@@ -2872,6 +2893,80 @@
       if (selectedItem) {
         renderModalRecommendations(selectedItem);
       }
+    }
+
+    const GUIDE_STRIP_DATA = {
+      ko: {
+        label: '교육 가이드:',
+        all: '전체 보기 →',
+        base: '/guide',
+        items: [
+          ['age-coloring', '연령별 난이도'],
+          ['paper-craft-diy', '키캡·스퀴시 만들기'],
+          ['a4-print-tips', 'A4 인쇄 팁'],
+          ['brain-puzzles', '숫자색칠·미로·스도쿠'],
+          ['photo-to-coloring-guide', '사진 변환법'],
+          ['mandala-relax', '만다라 배색'],
+          ['classroom-copyright', '교실·저작권 안내'],
+          ['seasonal-homeschool', '계절 홈스쿨링']
+        ]
+      },
+      en: {
+        label: 'Guides:',
+        all: 'All Guides →',
+        base: '/en/guide',
+        items: [
+          ['age-coloring', 'Coloring by Age'],
+          ['paper-craft-diy', 'DIY Keycaps & Squishies'],
+          ['a4-print-tips', 'A4 Print Tips'],
+          ['brain-puzzles', 'Mazes & Sudoku'],
+          ['photo-to-coloring-guide', 'Photo Converter'],
+          ['mandala-relax', 'Mandala Palettes'],
+          ['classroom-copyright', 'Classroom Use'],
+          ['seasonal-homeschool', 'Seasonal Crafts']
+        ]
+      },
+      ja: {
+        label: '教育ガイド:',
+        all: '一覧 →',
+        base: '/en/guide',
+        items: [
+          ['age-coloring', '年齢別の選び方'],
+          ['paper-craft-diy', '工作・キーキャップ'],
+          ['a4-print-tips', 'A4印刷設定'],
+          ['brain-puzzles', '迷路・数独'],
+          ['photo-to-coloring-guide', '写真変換ガイド'],
+          ['mandala-relax', '曼荼羅配色'],
+          ['classroom-copyright', '教室・著作権'],
+          ['seasonal-homeschool', '季節の遊び']
+        ]
+      },
+      zh: {
+        label: '教育指南:',
+        all: '全部指南 →',
+        base: '/en/guide',
+        items: [
+          ['age-coloring', '分龄涂色指南'],
+          ['paper-craft-diy', '手工键帽捏捏乐'],
+          ['a4-print-tips', 'A4打印技巧'],
+          ['brain-puzzles', '迷宫与数独'],
+          ['photo-to-coloring-guide', '照片转线稿'],
+          ['mandala-relax', '曼陀罗配色'],
+          ['classroom-copyright', '课堂与版权'],
+          ['seasonal-homeschool', '四季亲子手工']
+        ]
+      }
+    };
+
+    function renderGuideStrip(lang) {
+      const cfg = GUIDE_STRIP_DATA[lang] || GUIDE_STRIP_DATA.en;
+      const lbl = document.getElementById('guideStripLabel');
+      const box = document.getElementById('guideStripLinks');
+      if (lbl) lbl.textContent = cfg.label;
+      if (!box) return;
+      box.innerHTML = cfg.items.map(([slug, title]) =>
+        `<a href="${cfg.base}/${slug}" class="px-2.5 py-1 rounded-full bg-zinc-50 hover:bg-zinc-900 hover:text-white border border-zinc-200 text-zinc-700 font-medium transition whitespace-nowrap">${title}</a>`
+      ).join('') + `<a href="${cfg.base}/" class="px-2.5 py-1 rounded-full bg-zinc-900 text-white font-bold transition whitespace-nowrap hover:bg-zinc-700">${cfg.all}</a>`;
     }
 
     const RELATED_TOGGLE_I18N = {
