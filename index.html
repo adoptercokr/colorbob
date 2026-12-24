@@ -532,9 +532,9 @@
         </div>
       </a>
     </div>
-    <!-- 교육·미술 가이드 바 (무료 사진 도안 변환 배너 하단 슬림 노출) -->
+    <!-- 인기 주제별 모아보기 바 (무료 사진 도안 변환 배너 하단 슬림 노출) -->
     <div id="guideStripSection" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-3 mt-3 border-t border-zinc-100 flex items-center gap-2 overflow-x-auto no-scrollbar text-[11px] sm:text-xs">
-      <span id="guideStripLabel" class="font-bold text-zinc-900 shrink-0">교육 가이드:</span>
+      <span id="guideStripLabel" class="font-bold text-zinc-900 shrink-0">주제별 모음:</span>
       <div id="guideStripLinks" class="flex items-center gap-1.5 shrink-0"></div>
     </div>
   </section>
@@ -2897,63 +2897,63 @@
 
     const GUIDE_STRIP_DATA = {
       ko: {
-        label: '교육 가이드:',
-        all: '전체 보기 →',
-        base: '/guide',
+        label: '주제별 모음:',
+        all: '전체 테마 →',
+        base: '/pages',
         items: [
-          ['age-coloring', '연령별 난이도'],
-          ['paper-craft-diy', '키캡·스퀴시 만들기'],
-          ['a4-print-tips', 'A4 인쇄 팁'],
-          ['brain-puzzles', '숫자색칠·미로·스도쿠'],
-          ['photo-to-coloring-guide', '사진 변환법'],
-          ['mandala-relax', '만다라 배색'],
-          ['classroom-copyright', '교실·저작권 안내'],
-          ['seasonal-homeschool', '계절 홈스쿨링']
+          ['dinosaur-coloring', '공룡 · 티라노'],
+          ['pokemon-coloring', '포켓몬 · 피카츄'],
+          ['sanrio-coloring', '산리오 · 시나모롤'],
+          ['/?q=%ED%82%A4%EC%BA%A1', '키캡 · 스퀴시 만들기'],
+          ['christmas-coloring', '크리스마스 · 산타'],
+          ['mandala-coloring', '성인 만다라'],
+          ['korean-alphabet-coloring', '한글 · 알파벳'],
+          ['car-coloring', '자동차 · 탈것']
         ]
       },
       en: {
-        label: 'Guides:',
-        all: 'All Guides →',
-        base: '/en/guide',
+        label: 'Topics:',
+        all: 'All Themes →',
+        base: '/en/pages',
         items: [
-          ['age-coloring', 'Coloring by Age'],
-          ['paper-craft-diy', 'DIY Keycaps & Squishies'],
-          ['a4-print-tips', 'A4 Print Tips'],
-          ['brain-puzzles', 'Mazes & Sudoku'],
-          ['photo-to-coloring-guide', 'Photo Converter'],
-          ['mandala-relax', 'Mandala Palettes'],
-          ['classroom-copyright', 'Classroom Use'],
-          ['seasonal-homeschool', 'Seasonal Crafts']
+          ['dinosaur-coloring', 'Dinosaurs'],
+          ['pokemon-coloring', 'Pokemon'],
+          ['sanrio-coloring', 'Sanrio'],
+          ['/?lang=en&q=Craft', 'DIY Keycaps & Squishies'],
+          ['christmas-coloring', 'Christmas'],
+          ['mandala-coloring', 'Mandalas'],
+          ['alphabet-coloring', 'Alphabet'],
+          ['car-coloring', 'Cars & Trucks']
         ]
       },
       ja: {
-        label: '教育ガイド:',
-        all: '一覧 →',
-        base: '/en/guide',
+        label: 'テーマ別:',
+        all: '全テーマ →',
+        base: '/ja/pages',
         items: [
-          ['age-coloring', '年齢別の選び方'],
-          ['paper-craft-diy', '工作・キーキャップ'],
-          ['a4-print-tips', 'A4印刷設定'],
-          ['brain-puzzles', '迷路・数独'],
-          ['photo-to-coloring-guide', '写真変換ガイド'],
-          ['mandala-relax', '曼荼羅配色'],
-          ['classroom-copyright', '教室・著作権'],
-          ['seasonal-homeschool', '季節の遊び']
+          ['dinosaur-coloring', '恐竜'],
+          ['pokemon-coloring', 'ポケモン'],
+          ['sanrio-coloring', 'サンリオ'],
+          ['/?lang=ja&q=Craft', 'ペーパークラフト'],
+          ['christmas-coloring', 'クリスマス'],
+          ['mandala-coloring', '曼荼羅'],
+          ['alphabet-coloring', '文字・知育'],
+          ['car-coloring', '車・乗り物']
         ]
       },
       zh: {
-        label: '教育指南:',
-        all: '全部指南 →',
-        base: '/en/guide',
+        label: '热门主题:',
+        all: '全部主题 →',
+        base: '/zh/pages',
         items: [
-          ['age-coloring', '分龄涂色指南'],
-          ['paper-craft-diy', '手工键帽捏捏乐'],
-          ['a4-print-tips', 'A4打印技巧'],
-          ['brain-puzzles', '迷宫与数独'],
-          ['photo-to-coloring-guide', '照片转线稿'],
-          ['mandala-relax', '曼陀罗配色'],
-          ['classroom-copyright', '课堂与版权'],
-          ['seasonal-homeschool', '四季亲子手工']
+          ['dinosaur-coloring', '恐龙'],
+          ['pokemon-coloring', '宝可梦'],
+          ['sanrio-coloring', '三丽鸥'],
+          ['/?lang=zh&q=Craft', '手工折纸'],
+          ['christmas-coloring', '圣诞节'],
+          ['mandala-coloring', '曼陀罗'],
+          ['alphabet-coloring', '字母学习'],
+          ['car-coloring', '汽车交通']
         ]
       }
     };
@@ -2964,9 +2964,10 @@
       const box = document.getElementById('guideStripLinks');
       if (lbl) lbl.textContent = cfg.label;
       if (!box) return;
-      box.innerHTML = cfg.items.map(([slug, title]) =>
-        `<a href="${cfg.base}/${slug}" class="px-2.5 py-1 rounded-full bg-zinc-50 hover:bg-zinc-900 hover:text-white border border-zinc-200 text-zinc-700 font-medium transition whitespace-nowrap">${title}</a>`
-      ).join('') + `<a href="${cfg.base}/" class="px-2.5 py-1 rounded-full bg-zinc-900 text-white font-bold transition whitespace-nowrap hover:bg-zinc-700">${cfg.all}</a>`;
+      box.innerHTML = cfg.items.map(([slug, title]) => {
+        const href = slug.startsWith('/?') ? slug : `${cfg.base}/${slug}`;
+        return `<a href="${href}" class="px-2.5 py-1 rounded-full bg-zinc-50 hover:bg-zinc-900 hover:text-white border border-zinc-200 text-zinc-700 font-medium transition whitespace-nowrap">${title}</a>`;
+      }).join('') + `<a href="${cfg.base}/" class="px-2.5 py-1 rounded-full bg-zinc-900 text-white font-bold transition whitespace-nowrap hover:bg-zinc-700">${cfg.all}</a>`;
     }
 
     const RELATED_TOGGLE_I18N = {

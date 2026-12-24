@@ -15,7 +15,7 @@
   <style>
     .article-prose p { font-size: 16px; line-height: 1.8; color: #27272a; margin: 1rem 0; }
     .article-prose h2 { font-size: 1.2rem; font-weight: 800; color: #09090b; margin: 2rem 0 0.75rem; }
-    .article-prose ul, .article-prose ol { padding-left: 1.25rem; margin: 0.75rem 0; space-y: 0.5rem; color: #27272a; line-height: 1.75; }
+    .article-prose ul, .article-prose ol { padding-left: 1.25rem; margin: 0.75rem 0; color: #27272a; line-height: 1.75; }
     .article-prose ul { list-style: disc; }
     .article-prose ol { list-style: decimal; }
     .article-prose li { margin: 0.4rem 0; }
@@ -25,14 +25,36 @@
   </style>
 </head>
 <body class="bg-zinc-50 text-zinc-900 min-h-screen flex flex-col">
-  <header class="bg-white border-b border-zinc-200 sticky top-0 z-20">
-    <div class="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between text-xs font-bold">
-      <a href="/" class="text-base font-black text-zinc-950">ColorBob</a>
-      <nav class="flex items-center gap-4">
-        <a href="/" class="text-zinc-600 hover:text-zinc-950">도안 홈</a>
-        <a href="/guide/" class="text-zinc-950 underline underline-offset-4">교육 가이드 목록</a>
-        <a href="/en/guide/classroom-copyright" class="px-2.5 py-1 rounded-lg border border-zinc-200 text-zinc-700 hover:bg-zinc-100">English</a>
-      </nav>
+  <header class="bg-white/95 backdrop-blur-md border-b border-zinc-200 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-0 sm:h-20 flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-4">
+      <div class="flex items-center justify-between sm:justify-start shrink-0">
+        <a href="/" class="flex items-center gap-2 sm:gap-3 group">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-zinc-950 flex items-center justify-center shadow-sm">
+            <span class="text-white font-black text-base sm:text-xl leading-none">C</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-base sm:text-xl font-black tracking-tight text-zinc-950 leading-none">ColorBob</span>
+            <span class="text-[9px] sm:text-[11px] font-bold text-zinc-400 tracking-wide mt-0.5">colorbob.com</span>
+          </div>
+        </a>
+        <div class="flex sm:hidden items-center gap-2">
+          <a href="/pages/" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold text-zinc-700 bg-zinc-100">인기 테마</a>
+          <a href="/en/guide/classroom-copyright" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold border border-zinc-200 text-zinc-700">English</a>
+        </div>
+      </div>
+      <div class="w-full sm:flex-1 sm:max-w-lg sm:mx-3 md:mx-6">
+        <form action="/" method="get" onsubmit="event.preventDefault(); const v=this.q.value.trim(); location.href='/?' + (v ? 'q='+encodeURIComponent(v) : '') + '';" class="flex items-center gap-1.5 sm:gap-2">
+          <input type="search" name="q" placeholder="도안 검색 (공룡, 강아지, 자동차, 공주, 호랑이 등)..." class="w-full px-3.5 py-2 text-xs sm:text-sm bg-zinc-50 hover:bg-zinc-100 focus:bg-white focus:outline-none focus:ring-2 focus:ring-zinc-900 border border-zinc-200 rounded-xl transition" />
+          <button type="submit" class="px-3.5 py-2 rounded-xl bg-zinc-950 text-white text-xs sm:text-sm font-bold shrink-0 hover:bg-zinc-800 transition">검색</button>
+        </form>
+      </div>
+      <div class="hidden sm:flex items-center gap-2 shrink-0">
+        <a href="/pages/" class="px-3 py-1.5 rounded-xl text-xs font-bold text-zinc-700 hover:bg-zinc-100 transition">인기 테마</a>
+        <a href="/guide/" class="px-3 py-1.5 rounded-xl text-xs font-bold text-zinc-950 bg-zinc-100 transition">교육 가이드</a>
+        <a href="/photo-to-coloring" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-zinc-950 text-white hover:bg-zinc-800 transition whitespace-nowrap">무료 사진 도안 변환</a>
+        <a href="/contact" class="px-3 py-1.5 rounded-xl text-xs font-bold text-zinc-700 bg-zinc-100 hover:bg-zinc-200 transition whitespace-nowrap">문의하기</a>
+        <a href="/en/guide/classroom-copyright" class="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-zinc-200 text-zinc-700 hover:bg-zinc-50 transition">English</a>
+      </div>
     </div>
   </header>
 
@@ -70,8 +92,19 @@
     </section>
   </main>
 
-  <footer class="bg-white border-t border-zinc-200 py-6 text-center text-xs text-zinc-500">
-    &copy; 2026 ColorBob (colorbob.com) &middot; Free Printable A4 Coloring Pages &amp; Education Guides
+  <footer class="bg-white border-t border-zinc-200 py-10 px-4 text-center text-xs sm:text-sm text-zinc-500 space-y-4">
+    <div class="text-zinc-950 font-bold text-base tracking-tight">Color Bob<span class="text-zinc-400 font-normal text-xs ml-1.5">colorbob.com</span></div>
+    <p class="text-zinc-600 max-w-xl mx-auto">100% 무료 도안이며 가정, 개인 및 교육 목적으로 자유롭게 이용 가능합니다.</p>
+    <div class="flex items-center justify-center gap-3 sm:gap-6 flex-wrap text-xs text-zinc-600 font-medium pt-2">
+      <a href="/pages/" class="hover:text-zinc-950 hover:underline font-bold text-zinc-950">인기 테마 도안 모음</a>
+      <span class="text-zinc-300">|</span>
+      <a href="/guide/" class="hover:text-zinc-950 hover:underline font-bold text-zinc-950">교육 가이드</a>
+      <span class="text-zinc-300">|</span>
+      <a href="/photo-to-coloring" class="hover:text-zinc-950 hover:underline font-bold text-zinc-950">무료 사진 도안 변환</a>
+      <span class="text-zinc-300">|</span>
+      <a href="/contact" class="hover:text-zinc-950 hover:underline font-medium">문의하기</a>
+    </div>
+    <p class="text-[11px] text-zinc-400 pt-2">&copy; 2026 ColorBob (colorbob.com). All rights reserved.</p>
   </footer>
 </body>
 </html>
