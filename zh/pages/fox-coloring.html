@@ -14,21 +14,179 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <script src="https://cdn.tailwindcss.com"></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "这些卡通狐狸在远足装备涂色画可以免费打印吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以！ColorBob所有图纸均免注册100%免费供家庭和教学A4打印使用。"}}, {"@type": "Question", "name": "支持在线直接涂色吗？", "acceptedAnswer": {"@type": "Answer", "text": "支持。点击任意图纸即可在浏览器中使用画笔和油漆桶工具在线涂色。"}}]}</script>
+  <style>.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none}</style>
 </head>
 <body class="bg-zinc-50 text-zinc-900 min-h-screen flex flex-col">
-  <header class="bg-white border-b border-zinc-200 sticky top-0 z-20">
-    <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-4">
-      <a href="/?lang=zh" class="font-black text-lg tracking-tight text-zinc-950">ColorBob</a>
-      <nav class="flex items-center gap-3 text-xs font-bold">
-        <a href="/?lang=zh" class="text-zinc-600 hover:text-zinc-950">首页</a>
-        <a href="/zh/pages/" class="text-zinc-600 hover:text-zinc-950">热门主题分类</a>
-        <a href="/pages/fox-coloring" class="text-zinc-400 hover:text-zinc-900">KO</a>
-        <a href="/en/pages/fox-coloring" class="text-zinc-400 hover:text-zinc-900">EN</a>
-        <a href="/ja/pages/fox-coloring" class="text-zinc-400 hover:text-zinc-900">JA</a>
-        <a href="/zh/pages/fox-coloring" class="text-zinc-400 hover:text-zinc-900">ZH</a>
-      </nav>
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-zinc-200 no-print">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2 sm:py-0">
+      
+      <!-- 모바일: 세로 2단 구성 / 데스크톱: 가로 1단 h-20 정렬 -->
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between sm:h-20 gap-2 sm:gap-4">
+        
+        <!-- 1행 좌측: 로고 (모바일에서는 같은 행 우측에 [사진 변환] + [언어선택] 즉시 노출) -->
+        <div class="flex items-center justify-between w-full sm:w-auto shrink-0">
+          <a href="/?lang=zh" onclick="handleLogoClick(event)" class="flex items-center gap-2.5 sm:gap-3.5 cursor-pointer select-none" title="ColorBob 홈으로 이동">
+            <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-zinc-950 text-white flex items-center justify-center font-black text-xs sm:text-sm tracking-widest shadow-xs">
+              CB
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5 sm:gap-2">
+                <span id="brandName" class="font-black text-lg sm:text-2xl tracking-tight text-zinc-950">
+                  Color Bob
+                </span>
+                <span class="text-[9px] sm:text-[11px] font-black text-white bg-zinc-950 px-1.5 sm:px-2 py-0.5 rounded-md tracking-wider shadow-2xs">
+                  FREE
+                </span>
+              </div>
+              <p id="brandTagline" class="text-xs sm:text-sm text-zinc-500 hidden sm:block tracking-normal font-medium">
+                무료 색칠공부 & 교육 워크시트 라이브러리
+              </p>
+            </div>
+          </a>
+
+          <!-- 모바일 전용 상단 우측 액션: [사진 변환] + [국기 언어선택] -->
+          <div class="flex sm:hidden items-center gap-1.5">
+            <a href="/photo-to-coloring" id="navPhotoConvertMobile" class="px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-zinc-950 text-white hover:bg-zinc-800 transition whitespace-nowrap shadow-2xs">
+              사진 변환
+            </a>
+            <!-- 모바일 언어 스위처 -->
+            <div id="langSwitcherMobile" class="relative">
+              <button type="button" onclick="toggleLangMenu(event, 'mobile')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
+                class="inline-flex items-center gap-1 px-2 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
+                <span data-active-flag="zh" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#de2910"/><circle cx="5" cy="5" r="1.8" fill="#ffde00"/></svg></span>
+                <svg id="langChevronMobile" class="w-3 h-3 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </button>
+              <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
+                <button type="button" onclick="location.href='/pages/fox-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                </button>
+                <button type="button" onclick="location.href='/en/pages/fox-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
+                </button>
+                <button type="button" onclick="location.href='/ja/pages/fox-coloring'" data-lang="ja" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ja"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4" fill="#bc002d"/></svg></span><span>日本語</span>
+                </button>
+                <button type="button" onclick="location.href='/zh/pages/fox-coloring'" data-lang="zh" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="zh"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#de2910"/><circle cx="5" cy="5" r="1.8" fill="#ffde00"/></svg></span><span>中文</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2행 중앙: 검색창 & 검색 버튼 (모바일: 시원한 100% 전폭 / 데스크톱: 중앙 max-w-lg) -->
+        <div class="w-full sm:flex-1 sm:max-w-lg sm:mx-3 md:mx-6">
+          <form onsubmit="event.preventDefault(); const v=document.getElementById('searchInput').value.trim(); location.href='/?'+(v?'q='+encodeURIComponent(v):'')+'&lang=zh';" class="flex items-center gap-1.5 sm:gap-2">
+            <div class="relative flex-1">
+              <svg class="w-4 h-4 text-zinc-400 absolute left-3.5 sm:left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+                spellcheck="false"
+                enterkeyhint="search"
+                onclick="event.stopPropagation()"
+                ontouchend="event.stopPropagation()"
+                
+                placeholder="搜索图纸 (恐龙, 小狗, 汽车, 公主, 曼陀罗)..."
+                class="w-full pl-10 sm:pl-11 pr-8 sm:pr-9 py-2 sm:py-2.5 text-xs sm:text-base bg-zinc-50 hover:bg-zinc-100 focus:bg-white focus:outline-none focus:ring-2 focus:ring-zinc-900 border border-zinc-200 rounded-xl transition-all shadow-2xs"
+              />
+              <button
+                type="button"
+                id="searchClearBtn"
+                onclick="clearSearchInput()"
+                class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-zinc-200 hover:bg-zinc-300 text-zinc-600 hover:text-zinc-900 flex items-center justify-center text-[10px] font-bold cursor-pointer transition select-none"
+                title="검색어 지우기"
+              >✕</button>
+            </div>
+            <button
+              type="submit"
+              class="px-3.5 sm:px-4 py-2 sm:py-2.5 bg-zinc-950 hover:bg-zinc-800 text-white text-xs sm:text-sm font-bold rounded-xl transition-all shadow-xs flex items-center gap-1 shrink-0 active:scale-95"
+            >
+              <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+              <span id="btnSearchLabel">搜索</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- 3열 우측 (데스크톱 전용 액션바): 무료 사진 도안 변환 + 문의하기 + 언어 스위처 -->
+        <div class="hidden sm:flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+          <a href="/photo-to-coloring" id="navPhotoConvert" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-zinc-950 text-white hover:bg-zinc-800 transition whitespace-nowrap shadow-2xs">
+            무료 사진 도안 변환
+          </a>
+          <a href="/contact" id="navGeneralContact" class="px-3 py-1.5 rounded-xl text-xs font-bold text-zinc-700 bg-zinc-100 hover:bg-zinc-200 transition whitespace-nowrap">
+            문의하기
+          </a>
+
+          <!-- 데스크톱 컴팩트 국기 드롭다운 언어 스위처 -->
+          <div id="langSwitcher" class="relative">
+            <button type="button" id="langDropdownBtn" onclick="toggleLangMenu(event, 'desktop')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
+              <span id="currentLangFlag" data-active-flag="zh" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#de2910"/><circle cx="5" cy="5" r="1.8" fill="#ffde00"/></svg></span>
+              <svg id="langChevron" class="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
+              <button type="button" onclick="location.href='/pages/fox-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+              </button>
+              <button type="button" onclick="location.href='/en/pages/fox-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
+              </button>
+              <button type="button" onclick="location.href='/ja/pages/fox-coloring'" data-lang="ja" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ja"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4" fill="#bc002d"/></svg></span><span>日本語</span>
+              </button>
+              <button type="button" onclick="location.href='/zh/pages/fox-coloring'" data-lang="zh" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="zh"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#de2910"/><circle cx="5" cy="5" r="1.8" fill="#ffde00"/></svg></span><span>中文 (中国)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
   </header>
+<script>
+function toggleLangMenu(e, mode) {
+  e && e.stopPropagation();
+  var id = mode === 'mobile' ? 'langDropdownMenuMobile' : 'langDropdownMenu';
+  var m = document.getElementById(id);
+  if (m) m.classList.toggle('hidden');
+}
+document.addEventListener('click', function() {
+  ['langDropdownMenu', 'langDropdownMenuMobile'].forEach(function(id) {
+    var m = document.getElementById(id);
+    if (m && !m.classList.contains('hidden')) m.classList.add('hidden');
+  });
+});
+</script>
+<nav class="bg-white/95 backdrop-blur-md border-b border-zinc-200/80 py-2 sm:py-3 px-2 sm:px-6 lg:px-8 no-print sticky top-[92px] sm:top-20 z-30 shadow-2xs">
+    <div class="max-w-7xl mx-auto flex flex-nowrap overflow-x-auto no-scrollbar items-center gap-1.5 sm:gap-2 py-0.5 px-1 sm:px-0 sm:flex-wrap sm:justify-center" id="themeFilterBar">
+      <a href="/?lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">全部图纸</a>
+      <a href="/?theme=objects&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">物品交通</a>
+      <a href="/?theme=animals&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition bg-zinc-950 text-white shadow-2xs">动物恐龙</a>
+      <a href="/?theme=characters&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">动漫角色</a>
+      <a href="/?theme=people&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">人物职业</a>
+      <a href="/?theme=holidays&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">节日季节</a>
+      <a href="/?theme=learning&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">学习启蒙</a>
+      <a href="/?theme=mandala&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">曼陀罗</a>
+      <a href="/?theme=sports&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">体育运动</a>
+      <a href="/?theme=korea&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">韩国传统</a>
+      <a href="/?theme=colornumber&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">数字填色</a>
+      <a href="/?theme=maze&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">迷宫</a>
+      <a href="/?theme=sudoku&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">数独</a>
+      <a href="/?theme=words&lang=zh" class="px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-zinc-100 hover:bg-zinc-200 text-zinc-700">找词游戏</a>
+    </div>
+  </nav>
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-8 space-y-8">
     <section class="bg-white border border-zinc-200 rounded-2xl p-6 text-center space-y-3">
       <h1 class="text-2xl sm:text-4xl font-black text-zinc-950">卡通狐狸在远足装备 免费涂色画</h1>
@@ -157,8 +315,42 @@
       <div><h3 class="font-bold text-zinc-900">支持在线直接涂色吗？</h3><p class="text-zinc-600 text-xs mt-1">支持。点击任意图纸即可在浏览器中使用画笔和油漆桶工具在线涂色。</p></div>
     </section>
   </main>
-  <footer class="bg-white border-t border-zinc-200 py-6 text-center text-xs text-zinc-500">
-    &copy; 2026 ColorBob (colorbob.com) &middot; Free Printable A4 Coloring Pages
+<footer class="bg-white border-t border-zinc-200 py-10 px-4 text-center text-xs sm:text-sm text-zinc-500 space-y-4 no-print">
+    <div class="text-zinc-950 font-bold text-base tracking-tight">Color Bob<span class="text-zinc-400 font-normal text-xs ml-1.5">colorbob.com</span></div>
+    <p id="footerDescEl" class="text-zinc-600 max-w-xl mx-auto">100%免费涂色图纸，可供家庭和教育用途自由打印使用。</p>
+    
+    <!-- 법적 필수 메뉴 및 문의 안내 -->
+    <div class="flex items-center justify-center gap-3 sm:gap-6 flex-wrap text-xs text-zinc-600 font-medium pt-2">
+      <a href="/zh/pages/" id="footerPopularThemes" class="hover:text-zinc-950 hover:underline transition-colors font-bold text-zinc-950">热门主题分类</a>
+      <span class="text-zinc-300">|</span>
+      <a href="/en/guide/" id="footerGuidesLink" class="hover:text-zinc-950 hover:underline transition-colors font-bold text-zinc-950">教育指南</a>
+      <span class="text-zinc-300">|</span>
+      <a href="/photo-to-coloring" id="footerPhotoConvert" class="hover:text-zinc-950 hover:underline transition-colors font-bold text-zinc-950">照片免费转线稿</a>
+      <span class="text-zinc-300">|</span>
+      <a href="/contact" id="footerContactGeneral" class="hover:text-zinc-950 hover:underline transition-colors font-medium">联系我们</a>
+      <span class="text-zinc-300">|</span>
+      <button onclick="location.href='/contact'" id="footerLinkTerms" class="hover:text-zinc-950 hover:underline transition-colors">服务条款</button>
+      <span class="text-zinc-300">|</span>
+      <button onclick="location.href='/contact'" id="footerLinkPrivacy" class="hover:text-zinc-950 hover:underline transition-colors">隐私政策</button>
+      <span class="text-zinc-300">|</span>
+      <button onclick="location.href='/contact'" id="footerLinkLicense" class="hover:text-zinc-950 hover:underline transition-colors">版权与使用许可</button>
+    </div>
+    
+    <!-- 캐릭터 저작권 및 비상업적 이용 면책 조항 (Legal Disclaimer) -->
+    <div class="max-w-3xl mx-auto p-4 rounded-2xl bg-zinc-50 border border-zinc-200 text-[11px] leading-relaxed text-zinc-500 text-left sm:text-center space-y-1.5">
+      <div id="footerDisclaimerTitle" class="font-semibold text-zinc-700">저작권 안내 및 공정이용 면책 조항 (CC0 및 창작물 안내)</div>
+      <p id="footerDisclaimerBody">본 웹사이트에 수록된 도안의 대부분은 국제 퍼블릭 도메인(CC0) 및 자유 이용 공공 라이선스를 기반으로 수집·제작되었습니다. 기타 일부 캐릭터 및 일러스트 이미지는 인터넷상에 공유된 원저작자를 알 수 없는 창작물들이 포함되어 있으며, 이는 영리 목적이 아닌 가정, 학교, 교육기관의 비영리 학습 및 개인적 창작 목적으로만 제공됩니다. 원저작자 또는 정당한 권리자가 요청할 경우 확인 즉시 수정 또는 삭제 처리됩니다.</p>
+      <div class="pt-1 flex items-center justify-center gap-1.5 text-zinc-400 text-xs">
+        <span id="footerDisclaimerContact">저작권 관련 문의:</span>
+        <a href="contact.html?type=copyright" id="footerDisclaimerContactBtn" class="text-zinc-500 hover:text-zinc-900 underline underline-offset-2 ml-0.5">
+          <span id="footerDisclaimerBtnLabel">문의</span>
+        </a>
+      </div>
+    </div>
+    
+    <div class="text-zinc-400 text-[11px] pt-1">
+      &copy; 2026 ColorBob (colorbob.com). All rights reserved. Free for education and personal projects.
+    </div>
   </footer>
 </body>
 </html>
