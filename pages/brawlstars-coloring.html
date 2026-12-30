@@ -67,14 +67,14 @@
             <div id="langSwitcherMobile" class="relative">
               <button type="button" onclick="toggleLangMenu(event, 'mobile')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
                 class="inline-flex items-center gap-1 px-2 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
                 <svg id="langChevronMobile" class="w-3 h-3 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -144,14 +144,14 @@
           <div id="langSwitcher" class="relative">
             <button type="button" id="langDropdownBtn" onclick="toggleLangMenu(event, 'desktop')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
               class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
               <svg id="langChevron" class="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -233,33 +233,22 @@ document.addEventListener('click', function() {
       </div>
     </section>
 
-    <!-- 도안 미리보기 그리드 -->
+    <!-- 도안 전체 그리드 + 테마 내 검색/더보기 -->
     <section class="space-y-4">
-      <div class="flex items-center justify-between">
-        <h2 class="text-lg sm:text-xl font-black text-zinc-950">추천 브롤스타즈 색칠공부 도안 (16종)</h2>
-        <a href="/?q=브롤스타즈" class="text-xs font-bold text-zinc-600 hover:text-zinc-950 underline">더 많은 도안 보기</a>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <h2 class="text-lg sm:text-xl font-black text-zinc-950">브롤스타즈 색칠공부 도안 모음</h2>
+          <span id="seoTotalBadge" class="px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs font-bold">총 183종</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <input id="seoLocalFilter" type="search" placeholder="이 테마 내 검색 (예: 브롤스타즈)"
+            class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium text-zinc-900 focus:outline-none focus:border-zinc-900" />
+          <a href="/?q=브롤스타즈" class="shrink-0 px-3 py-1.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-xs font-bold text-zinc-800 transition">메인에서 보기</a>
+        </div>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <div id="seoSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
         
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_10001730336.png" alt="클랜시 브롤스타즈 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">클랜시 브롤스타즈</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_10001729587.png" alt="앰버 브롤스타즈 위키 팬덤 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">앰버 브롤스타즈 위키 팬덤</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=저주받은 해적 브롤스타즈 보트" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_4ddff2b243.png" alt="저주받은 해적 브롤스타즈 보트 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -268,7 +257,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 폭발 달리기 쉘리 콜트 포코" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_04dea53ba5.png" alt="브롤스타즈 폭발 달리기 쉘리 콜트 포코 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -277,7 +266,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 윌로우" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_5717979ca9.png" alt="브롤스타즈 윌로우 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -286,7 +275,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 엘 프리모 가리키는" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_7b7c3d65ae.png" alt="브롤스타즈 엘 프리모 가리키는 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -295,7 +284,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 달리기 스프라우트 로사" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_d40a6705dd.png" alt="브롤스타즈 달리기 스프라우트 로사 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -304,7 +293,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=저주받은 해적 브롤스타즈 검 무서운 배" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_8b2af94ccb.png" alt="저주받은 해적 브롤스타즈 검 무서운 배 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -313,7 +302,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 캐릭터 윌로우" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910356.png" alt="브롤스타즈 캐릭터 윌로우 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -322,25 +311,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910357.png" alt="브롤스타즈 보물상자 캐릭터 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 보물상자 캐릭터</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910359.png" alt="브롤스타즈 스프라우트와 로사 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 스프라우트와 로사</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 쉘리 스파이크 파이퍼 크로우 단체" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910360.png" alt="브롤스타즈 쉘리 스파이크 파이퍼 크로우 단체 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -349,7 +320,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 해적선 저주받은 해적 브롤러" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910361.png" alt="브롤스타즈 해적선 저주받은 해적 브롤러 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -358,16 +329,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910362.png" alt="브롤스타즈 터렛 공학자 제시 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 터렛 공학자 제시</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=마법 램프 소지 브롤스타즈 진" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910363.png" alt="마법 램프 소지 브롤스타즈 진 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -376,17 +338,299 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=브롤스타즈 불꽃 전사 앰버" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910364.png" alt="레이저 총 소지 브롤스타즈 8비트 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910365.png" alt="브롤스타즈 불꽃 전사 앰버 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">레이저 총 소지 브롤스타즈 8비트</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 불꽃 전사 앰버</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 캐릭터 올스타 포스터" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910372.png" alt="브롤스타즈 캐릭터 올스타 포스터 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 캐릭터 올스타 포스터</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 돌진 전사 불" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910373.png" alt="브롤스타즈 돌진 전사 불 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 돌진 전사 불</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 콜트 쉘리 포코 삼총사" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910376.png" alt="브롤스타즈 콜트 쉘리 포코 삼총사 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 콜트 쉘리 포코 삼총사</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 정글 전투 브롤러들" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910377.png" alt="브롤스타즈 정글 전투 브롤러들 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 정글 전투 브롤러들</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=보트 탄 브롤스타즈 해적 브롤러" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910378.png" alt="보트 탄 브롤스타즈 해적 브롤러 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">보트 탄 브롤스타즈 해적 브롤러</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=다이너마이트 소지 브롤스타즈 다이너마이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910379.png" alt="다이너마이트 소지 브롤스타즈 다이너마이크 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">다이너마이트 소지 브롤스타즈 다이너마이크</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 콜트와 동료 브롤러 단체" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910380.png" alt="브롤스타즈 콜트와 동료 브롤러 단체 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 콜트와 동료 브롤러 단체</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=클랜시 브롤스타즈" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_10001730336.png" alt="클랜시 브롤스타즈 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">클랜시 브롤스타즈</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=앰버 브롤스타즈 위키 팬덤" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_10001729587.png" alt="앰버 브롤스타즈 위키 팬덤 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">앰버 브롤스타즈 위키 팬덤</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 엠버 화염방사기 횃불소녀" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_90000001205.png" alt="브롤스타즈 엠버 화염방사기 횃불소녀 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 엠버 화염방사기 횃불소녀</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 클랜시 바닷가재갑옷 페인트볼탄환" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_90000001206.png" alt="브롤스타즈 클랜시 바닷가재갑옷 페인트볼탄환 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 클랜시 바닷가재갑옷 페인트볼탄환</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 알리 악어모자 늪지대암살자" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_90000001207.png" alt="브롤스타즈 알리 악어모자 늪지대암살자 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 알리 악어모자 늪지대암살자</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=브롤스타즈 아레나 전사 스파이크 별빛밤하늘 헬멧" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_10001730333.png" alt="브롤스타즈 아레나 전사 스파이크 별빛밤하늘 헬멧 브롤스타즈 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">브롤스타즈 아레나 전사 스파이크 별빛밤하늘 헬멧</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
       </div>
+      <div id="seoLoadMoreWrap" class="pt-4 flex flex-col items-center gap-2">
+        <button id="seoLoadMoreBtn" type="button" onclick="loadMoreSeoSheets()"
+          class="px-6 py-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+          더 많은 브롤스타즈 색칠공부 도안 불러오기 (48개씩)
+        </button>
+        <p id="seoLoadStatus" class="text-[11px] text-zinc-400">현재 24종 표시 중 · 전체 도안을 바로 펼쳐볼 수 있습니다</p>
+      </div>
     </section>
+
+    <script>
+    (function() {
+      const THEME = "characters";
+      const TERMS = ["브롤스타즈", "brawl"];
+      const SSR_IDS = new Set(["mm-characters-4ddff2b243", "mm-characters-04dea53ba5", "mm-characters-5717979ca9", "mm-characters-7b7c3d65ae", "mm-characters-d40a6705dd", "mm-characters-8b2af94ccb", "mm-characters-9910356", "mm-characters-9910360", "mm-characters-9910361", "mm-characters-9910363", "mm-characters-9910365", "mm-characters-9910372", "mm-characters-9910373", "mm-characters-9910376", "mm-characters-9910377", "mm-characters-9910378", "mm-characters-9910379", "mm-characters-9910380", "sc-characters-10001730336", "sc-characters-10001729587", "sc-characters-90000001205", "sc-characters-90000001206", "sc-characters-90000001207", "sc-characters-10001730333"]);
+      const R2_BASE = "https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob";
+      const CRAFT_NOISE = ['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW_CRAFT = TERMS.some(t => CRAFT_NOISE.some(c => t.includes(c)));
+      let allMatched = null;
+      let filtered = [];
+      let renderedCount = 24;
+      let loading = false;
+
+      function getTitle(it) {
+        return (it.title && (it.title.ko || it.title.en)) || '색칠공부 도안';
+      }
+      function getImg(it) {
+        const s = (it.imageSrc || '').replace(/^\/+/, '');
+        return (s.startsWith('sheets/library/') || s.startsWith('sheets/images/')) ? (R2_BASE + '/' + s) : ('/' + s);
+      }
+      function esc(s) {
+        return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      async function ensureLoaded() {
+        if (allMatched !== null) return allMatched;
+        loading = true;
+        const btn = document.getElementById('seoLoadMoreBtn');
+        if (btn) btn.textContent = '도안 목록 불러오는 중...';
+        try {
+          const res = await fetch('/sheets/manifest_theme_' + THEME + '.json');
+          const arr = await res.json();
+          const scored = [];
+          for (const it of arr) {
+            if (it.reviewStatus === 'pending' || it.status === 'pending' || it.status === 'rejected') continue;
+            const tKo = getTitle(it);
+            const tEn = (it.title && it.title.en) || '';
+            const tags = Array.isArray(it.tags) ? it.tags.join(' ') : '';
+            const blob = (tKo + ' ' + tEn + ' ' + tags).toLowerCase();
+            const titleBlob = (tKo + ' ' + tEn).toLowerCase();
+            let hitTitle = 0, hitAny = 0;
+            for (const kw of TERMS) {
+              if (titleBlob.includes(kw)) hitTitle++;
+              if (blob.includes(kw)) hitAny++;
+            }
+            if (hitAny === 0) continue;
+            let sc = hitTitle * 120 + hitAny * 40;
+            const iid = it.id || '';
+            if ((iid.startsWith('mm-') || iid.startsWith('cb-')) && !iid.includes('craft')) sc += 40;
+            else if (iid.startsWith('sc-')) sc += 25;
+            if (!ALLOW_CRAFT && (iid.includes('craft') || CRAFT_NOISE.some(w => blob.includes(w)))) sc -= 600;
+            scored.push([sc, it]);
+          }
+          scored.sort((a, b) => b[0] - a[0]);
+          allMatched = scored.map(x => x[1]);
+        } catch (e) {
+          console.error(e);
+          allMatched = [];
+        }
+        loading = false;
+        return allMatched;
+      }
+
+      function renderBatch(items, reset) {
+        const grid = document.getElementById('seoSheetGrid');
+        if (!grid) return;
+        if (reset) {
+          grid.innerHTML = '';
+          renderedCount = 0;
+        }
+        const next = items.slice(renderedCount, renderedCount + 48);
+        const frag = document.createDocumentFragment();
+        for (const it of next) {
+          const t = getTitle(it);
+          const a = document.createElement('a');
+          a.href = '/?q=' + encodeURIComponent(t);
+          a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+          a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+            + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+            + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+            + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+            + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+          frag.appendChild(a);
+        }
+        grid.appendChild(frag);
+        renderedCount += next.length;
+        updateFooter(items.length);
+      }
+
+      function updateFooter(total) {
+        const btn = document.getElementById('seoLoadMoreBtn');
+        const st = document.getElementById('seoLoadStatus');
+        const badge = document.getElementById('seoTotalBadge');
+        if (badge && total > 0) badge.textContent = '총 ' + total.toLocaleString() + '종';
+        if (st) st.textContent = '현재 ' + renderedCount.toLocaleString() + ' / ' + total.toLocaleString() + '종 표시 중';
+        if (btn) {
+          if (renderedCount >= total) {
+            btn.classList.add('hidden');
+          } else {
+            btn.classList.remove('hidden');
+            btn.textContent = '도안 더 보기 (' + Math.min(48, total - renderedCount) + '개 추가 · 남은 ' + (total - renderedCount).toLocaleString() + '종)';
+          }
+        }
+      }
+
+      window.loadMoreSeoSheets = async function() {
+        if (loading) return;
+        const firstLoad = (allMatched === null);
+        const list = await ensureLoaded();
+        if (firstLoad) {
+          const q = (document.getElementById('seoLocalFilter')?.value || '').trim().toLowerCase();
+          filtered = q ? list.filter(it => (getTitle(it) + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+          const rest = filtered.filter(it => !SSR_IDS.has(it.id));
+          if (!q && rest.length > 0) {
+            const grid = document.getElementById('seoSheetGrid');
+            const next = rest.slice(0, 48);
+            const frag = document.createDocumentFragment();
+            for (const it of next) {
+              const t = getTitle(it);
+              const a = document.createElement('a');
+              a.href = '/?q=' + encodeURIComponent(t);
+              a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+              a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+                + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+                + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+                + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+                + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+              frag.appendChild(a);
+            }
+            grid.appendChild(frag);
+            allMatched = list.filter(it => SSR_IDS.has(it.id)).concat(rest);
+            filtered = allMatched;
+            renderedCount = 24 + next.length;
+            updateFooter(filtered.length);
+            return;
+          }
+          renderBatch(filtered, true);
+          return;
+        }
+        renderBatch(filtered, false);
+      };
+
+      const filterEl = document.getElementById('seoLocalFilter');
+      if (filterEl) {
+        let timer = null;
+        filterEl.addEventListener('input', () => {
+          clearTimeout(timer);
+          timer = setTimeout(async () => {
+            const list = await ensureLoaded();
+            const q = filterEl.value.trim().toLowerCase();
+            filtered = q ? list.filter(it => (getTitle(it) + ' ' + ((it.title && it.title.en) || '') + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+            renderBatch(filtered, true);
+          }, 220);
+        });
+      }
+    })();
+    </script>
 
     <!-- 교육적 활용 팁 & FAQ -->
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6">

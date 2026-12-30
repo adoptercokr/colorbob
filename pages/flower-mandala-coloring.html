@@ -67,14 +67,14 @@
             <div id="langSwitcherMobile" class="relative">
               <button type="button" onclick="toggleLangMenu(event, 'mobile')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
                 class="inline-flex items-center gap-1 px-2 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
                 <svg id="langChevronMobile" class="w-3 h-3 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -144,14 +144,14 @@
           <div id="langSwitcher" class="relative">
             <button type="button" id="langDropdownBtn" onclick="toggleLangMenu(event, 'desktop')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
               class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
               <svg id="langChevron" class="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -233,60 +233,31 @@ document.addEventListener('click', function() {
       </div>
     </section>
 
-    <!-- 도안 미리보기 그리드 -->
+    <!-- 도안 전체 그리드 + 테마 내 검색/더보기 -->
     <section class="space-y-4">
-      <div class="flex items-center justify-between">
-        <h2 class="text-lg sm:text-xl font-black text-zinc-950">추천 꽃 만다라 색칠공부 도안 (16종)</h2>
-        <a href="/?q=꽃만다라" class="text-xs font-bold text-zinc-600 hover:text-zinc-950 underline">더 많은 도안 보기</a>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <h2 class="text-lg sm:text-xl font-black text-zinc-950">꽃 만다라 색칠공부 도안 모음</h2>
+          <span id="seoTotalBadge" class="px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs font-bold">총 298종</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <input id="seoLocalFilter" type="search" placeholder="이 테마 내 검색 (예: 꽃만다라)"
+            class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium text-zinc-900 focus:outline-none focus:border-zinc-900" />
+          <a href="/?q=꽃만다라" class="shrink-0 px-3 py-1.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-xs font-bold text-zinc-800 transition">메인에서 보기</a>
+        </div>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <div id="seoSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
         
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=꽃잎 대칭원형 플로럴 꽃만다라 연꽃" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_58cbdbca06.png" alt="수련 잎과 연꽃 주위 헤엄치는 잉어 물고기 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_427033.png" alt="꽃잎 대칭원형 플로럴 꽃만다라 연꽃 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">수련 잎과 연꽃 주위 헤엄치는 잉어 물고기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">꽃잎 대칭원형 플로럴 꽃만다라 연꽃</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_604426e316.png" alt="태양과 달이 연꽃 음양 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">태양과 달이 연꽃 음양</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_5f35b67114.png" alt="연꽃 주위 헤엄치는 세 마리 잉어 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">연꽃 주위 헤엄치는 세 마리 잉어</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_2fe3977a22.png" alt="연꽃 잎 개구리 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">연꽃 잎 개구리</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_flowermandala_e76739.png" alt="만다라 플라워 보태니컬 연꽃 문양 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">만다라 플라워 보태니컬 연꽃 문양</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=꽃잎 대칭원형 플로럴 꽃만다라 꽃송이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_10001627478.png" alt="꽃잎 대칭원형 플로럴 꽃만다라 꽃송이 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -295,61 +266,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_357393.png" alt="기하학 다각형 대칭문양 만다라 꽃무늬 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기하학 다각형 대칭문양 만다라 꽃무늬</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097359.png" alt="기하학 다각형 대칭문양 만다라 꽃무늬 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기하학 다각형 대칭문양 만다라 꽃무늬</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097335.png" alt="기하학 다각형 대칭문양 만다라 연꽃 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기하학 다각형 대칭문양 만다라 연꽃</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097358.png" alt="기하학 다각형 대칭문양 만다라 연꽃 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기하학 다각형 대칭문양 만다라 연꽃</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097346.png" alt="기하학 다각형 대칭문양 연꽃 덩굴무늬 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기하학 다각형 대칭문양 연꽃 덩굴무늬</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097341.png" alt="기하학 다각형 대칭문양 원형 꽃무늬 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기하학 다각형 대칭문양 원형 꽃무늬</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=꽃잎 대칭원형 플로럴 꽃만다라 꽃송이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_355749.png" alt="꽃잎 대칭원형 플로럴 꽃만다라 꽃송이 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -358,16 +275,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_357374.png" alt="나비날개 대칭문양 플로럴 나비만다라 물결 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">나비날개 대칭문양 플로럴 나비만다라 물결</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=꽃잎 대칭원형 플로럴 꽃만다라 태양" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_427035.png" alt="꽃잎 대칭원형 플로럴 꽃만다라 태양 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -376,17 +284,353 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=꽃만다라" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=꽃잎 대칭원형 플로럴 꽃만다라 나뭇잎" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_408047.png" alt="고대유럽 매듭무늬 켈틱문양 만다라 연꽃 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_389820.png" alt="꽃잎 대칭원형 플로럴 꽃만다라 나뭇잎 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">고대유럽 매듭무늬 켈틱문양 만다라 연꽃</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">꽃잎 대칭원형 플로럴 꽃만다라 나뭇잎</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=꽃잎 대칭원형 플로럴 꽃만다라 창살" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_389899.png" alt="꽃잎 대칭원형 플로럴 꽃만다라 창살 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">꽃잎 대칭원형 플로럴 꽃만다라 창살</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=연꽃 관음보살 연화문양 플로럴" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/images/mandala/sc-mandala-2257160.png" alt="연꽃 관음보살 연화문양 플로럴 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">연꽃 관음보살 연화문양 플로럴</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 중심 포커스 기하학" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097307.png" alt="플로럴꽃무늬 중심 포커스 기하학 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 중심 포커스 기하학</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=연꽃 상세 플로럴 무늬" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_744094.png" alt="연꽃 상세 플로럴 무늬 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">연꽃 상세 플로럴 무늬</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 도심 모양 디자인" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574292.png" alt="플로럴꽃무늬 도심 모양 디자인 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 도심 모양 디자인</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 전경 도면 모양" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574414.png" alt="플로럴꽃무늬 전경 도면 모양 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 전경 도면 모양</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 상세 외관 모양" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574415.png" alt="플로럴꽃무늬 상세 외관 모양 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 상세 외관 모양</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 컬러링 디자인 외관" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574416.png" alt="플로럴꽃무늬 컬러링 디자인 외관 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 컬러링 디자인 외관</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 컬러링 전경 스케치" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_387580.png" alt="플로럴꽃무늬 컬러링 전경 스케치 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 컬러링 전경 스케치</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 컬러링 도심 도면" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_661365.png" alt="플로럴꽃무늬 컬러링 도심 도면 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 컬러링 도심 도면</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 라인 구조 디자인" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2743880.png" alt="플로럴꽃무늬 라인 구조 디자인 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 라인 구조 디자인</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 집중 구도 외관" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2112144.png" alt="플로럴꽃무늬 집중 구도 외관 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 집중 구도 외관</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 균형미 레이아웃 상세" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2121950.png" alt="플로럴꽃무늬 균형미 레이아웃 상세 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 균형미 레이아웃 상세</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 고전적인 모양 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2127628.png" alt="플로럴꽃무늬 고전적인 모양 도안 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 고전적인 모양 도안</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=플로럴꽃무늬 섬세한 필선 모양" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2129690.png" alt="플로럴꽃무늬 섬세한 필선 모양 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">플로럴꽃무늬 섬세한 필선 모양</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=수련 잎과 연꽃 주위 헤엄치는 잉어 물고기" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_58cbdbca06.png" alt="수련 잎과 연꽃 주위 헤엄치는 잉어 물고기 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">수련 잎과 연꽃 주위 헤엄치는 잉어 물고기</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=태양과 달이 연꽃 음양" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_604426e316.png" alt="태양과 달이 연꽃 음양 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">태양과 달이 연꽃 음양</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=연꽃 주위 헤엄치는 세 마리 잉어" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_5f35b67114.png" alt="연꽃 주위 헤엄치는 세 마리 잉어 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">연꽃 주위 헤엄치는 세 마리 잉어</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=연꽃 잎 개구리" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_2fe3977a22.png" alt="연꽃 잎 개구리 꽃 만다라 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">연꽃 잎 개구리</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
       </div>
+      <div id="seoLoadMoreWrap" class="pt-4 flex flex-col items-center gap-2">
+        <button id="seoLoadMoreBtn" type="button" onclick="loadMoreSeoSheets()"
+          class="px-6 py-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+          더 많은 꽃 만다라 색칠공부 도안 불러오기 (48개씩)
+        </button>
+        <p id="seoLoadStatus" class="text-[11px] text-zinc-400">현재 24종 표시 중 · 전체 도안을 바로 펼쳐볼 수 있습니다</p>
+      </div>
     </section>
+
+    <script>
+    (function() {
+      const THEME = "mandala";
+      const TERMS = ["꽃만다라", "연꽃", "꽃무늬", "플로럴"];
+      const SSR_IDS = new Set(["sc-mandala-427033", "sc-mandala-10001627478", "sc-mandala-355749", "sc-mandala-427035", "sc-mandala-389820", "sc-mandala-389899", "sc-mandala-2257160", "sc-mandala-2097307", "sc-learning-744094", "sc-objects-2574292", "sc-objects-2574414", "sc-objects-2574415", "sc-objects-2574416", "sc-objects-387580", "sc-objects-661365", "sc-objects-2743880", "sc-objects-2112144", "sc-objects-2121950", "sc-objects-2127628", "sc-objects-2129690", "mm-mandala-58cbdbca06", "mm-mandala-604426e316", "mm-mandala-5f35b67114", "mm-mandala-2fe3977a22"]);
+      const R2_BASE = "https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob";
+      const CRAFT_NOISE = ['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW_CRAFT = TERMS.some(t => CRAFT_NOISE.some(c => t.includes(c)));
+      let allMatched = null;
+      let filtered = [];
+      let renderedCount = 24;
+      let loading = false;
+
+      function getTitle(it) {
+        return (it.title && (it.title.ko || it.title.en)) || '색칠공부 도안';
+      }
+      function getImg(it) {
+        const s = (it.imageSrc || '').replace(/^\/+/, '');
+        return (s.startsWith('sheets/library/') || s.startsWith('sheets/images/')) ? (R2_BASE + '/' + s) : ('/' + s);
+      }
+      function esc(s) {
+        return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      async function ensureLoaded() {
+        if (allMatched !== null) return allMatched;
+        loading = true;
+        const btn = document.getElementById('seoLoadMoreBtn');
+        if (btn) btn.textContent = '도안 목록 불러오는 중...';
+        try {
+          const res = await fetch('/sheets/manifest_theme_' + THEME + '.json');
+          const arr = await res.json();
+          const scored = [];
+          for (const it of arr) {
+            if (it.reviewStatus === 'pending' || it.status === 'pending' || it.status === 'rejected') continue;
+            const tKo = getTitle(it);
+            const tEn = (it.title && it.title.en) || '';
+            const tags = Array.isArray(it.tags) ? it.tags.join(' ') : '';
+            const blob = (tKo + ' ' + tEn + ' ' + tags).toLowerCase();
+            const titleBlob = (tKo + ' ' + tEn).toLowerCase();
+            let hitTitle = 0, hitAny = 0;
+            for (const kw of TERMS) {
+              if (titleBlob.includes(kw)) hitTitle++;
+              if (blob.includes(kw)) hitAny++;
+            }
+            if (hitAny === 0) continue;
+            let sc = hitTitle * 120 + hitAny * 40;
+            const iid = it.id || '';
+            if ((iid.startsWith('mm-') || iid.startsWith('cb-')) && !iid.includes('craft')) sc += 40;
+            else if (iid.startsWith('sc-')) sc += 25;
+            if (!ALLOW_CRAFT && (iid.includes('craft') || CRAFT_NOISE.some(w => blob.includes(w)))) sc -= 600;
+            scored.push([sc, it]);
+          }
+          scored.sort((a, b) => b[0] - a[0]);
+          allMatched = scored.map(x => x[1]);
+        } catch (e) {
+          console.error(e);
+          allMatched = [];
+        }
+        loading = false;
+        return allMatched;
+      }
+
+      function renderBatch(items, reset) {
+        const grid = document.getElementById('seoSheetGrid');
+        if (!grid) return;
+        if (reset) {
+          grid.innerHTML = '';
+          renderedCount = 0;
+        }
+        const next = items.slice(renderedCount, renderedCount + 48);
+        const frag = document.createDocumentFragment();
+        for (const it of next) {
+          const t = getTitle(it);
+          const a = document.createElement('a');
+          a.href = '/?q=' + encodeURIComponent(t);
+          a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+          a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+            + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+            + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+            + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+            + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+          frag.appendChild(a);
+        }
+        grid.appendChild(frag);
+        renderedCount += next.length;
+        updateFooter(items.length);
+      }
+
+      function updateFooter(total) {
+        const btn = document.getElementById('seoLoadMoreBtn');
+        const st = document.getElementById('seoLoadStatus');
+        const badge = document.getElementById('seoTotalBadge');
+        if (badge && total > 0) badge.textContent = '총 ' + total.toLocaleString() + '종';
+        if (st) st.textContent = '현재 ' + renderedCount.toLocaleString() + ' / ' + total.toLocaleString() + '종 표시 중';
+        if (btn) {
+          if (renderedCount >= total) {
+            btn.classList.add('hidden');
+          } else {
+            btn.classList.remove('hidden');
+            btn.textContent = '도안 더 보기 (' + Math.min(48, total - renderedCount) + '개 추가 · 남은 ' + (total - renderedCount).toLocaleString() + '종)';
+          }
+        }
+      }
+
+      window.loadMoreSeoSheets = async function() {
+        if (loading) return;
+        const firstLoad = (allMatched === null);
+        const list = await ensureLoaded();
+        if (firstLoad) {
+          const q = (document.getElementById('seoLocalFilter')?.value || '').trim().toLowerCase();
+          filtered = q ? list.filter(it => (getTitle(it) + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+          const rest = filtered.filter(it => !SSR_IDS.has(it.id));
+          if (!q && rest.length > 0) {
+            const grid = document.getElementById('seoSheetGrid');
+            const next = rest.slice(0, 48);
+            const frag = document.createDocumentFragment();
+            for (const it of next) {
+              const t = getTitle(it);
+              const a = document.createElement('a');
+              a.href = '/?q=' + encodeURIComponent(t);
+              a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+              a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+                + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+                + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+                + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+                + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+              frag.appendChild(a);
+            }
+            grid.appendChild(frag);
+            allMatched = list.filter(it => SSR_IDS.has(it.id)).concat(rest);
+            filtered = allMatched;
+            renderedCount = 24 + next.length;
+            updateFooter(filtered.length);
+            return;
+          }
+          renderBatch(filtered, true);
+          return;
+        }
+        renderBatch(filtered, false);
+      };
+
+      const filterEl = document.getElementById('seoLocalFilter');
+      if (filterEl) {
+        let timer = null;
+        filterEl.addEventListener('input', () => {
+          clearTimeout(timer);
+          timer = setTimeout(async () => {
+            const list = await ensureLoaded();
+            const q = filterEl.value.trim().toLowerCase();
+            filtered = q ? list.filter(it => (getTitle(it) + ' ' + ((it.title && it.title.en) || '') + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+            renderBatch(filtered, true);
+          }, 220);
+        });
+      }
+    })();
+    </script>
 
     <!-- 교육적 활용 팁 & FAQ -->
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6">

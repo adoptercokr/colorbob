@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/flower-mandala-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/flower-mandala-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/flower-mandala-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/flower-mandala-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000+张免费涂色画 · A4打印 · 在线填色</p>
       <a href="/?lang=zh&q=꽃만다라" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">查看全部曼陀罗图纸 &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">曼陀罗 <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">298</span></div>
+        <input id="gLocalFilter" type="search" placeholder="在此主题内搜索..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=zh&q=曼陀罗 繁花对称花卉曼陀罗 莲花 枝叶纹样 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_427033.png" alt="曼陀罗 繁花对称花卉曼陀罗 莲花 枝叶纹样 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">曼陀罗 繁花对称花卉曼陀罗 莲花 枝叶纹样 涂色图</div>
         </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=식물 Lotus Mandala 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_744094.png" alt="식물 Lotus Mandala 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">식물 Lotus Mandala 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=静心曼陀罗 繁花似锦 花卉植物纹样 涂色本 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097307.png" alt="静心曼陀罗 繁花似锦 花卉植物纹样 涂色本 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">静心曼陀罗 繁花似锦 花卉植物纹样 涂色本 核心聚焦</div>
+        </a>
+        <a href="/?lang=zh&q=莲华圣座 观音宝相佛教图样 涂色图 曼陀罗" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/images/mandala/sc-mandala-2257160.png" alt="莲华圣座 观音宝相佛教图样 涂色图 曼陀罗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">莲华圣座 观音宝相佛教图样 涂色图 曼陀罗</div>
+        </a>
+        <a href="/?lang=zh&q=曼陀罗 繁花对称花卉曼陀罗 窗格 格纹图案 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_10001627478.png" alt="曼陀罗 繁花对称花卉曼陀罗 窗格 格纹图案 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">曼陀罗 繁花对称花卉曼陀罗 窗格 格纹图案 涂色图</div>
+        </a>
+        <a href="/?lang=zh&q=曼陀罗 繁花对称花卉曼陀罗 圆形 对称纹样 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_355749.png" alt="曼陀罗 繁花对称花卉曼陀罗 圆形 对称纹样 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">曼陀罗 繁花对称花卉曼陀罗 圆形 对称纹样 涂色图</div>
+        </a>
+        <a href="/?lang=zh&q=曼陀罗 繁花对称花卉曼陀罗 太阳 光芒纹样 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_427035.png" alt="曼陀罗 繁花对称花卉曼陀罗 太阳 光芒纹样 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">曼陀罗 繁花对称花卉曼陀罗 太阳 光芒纹样 涂色图</div>
+        </a>
+        <a href="/?lang=zh&q=曼陀罗 繁花对称花卉曼陀罗 树叶 藤蔓纹样 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_389820.png" alt="曼陀罗 繁花对称花卉曼陀罗 树叶 藤蔓纹样 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">曼陀罗 繁花对称花卉曼陀罗 树叶 藤蔓纹样 涂色图</div>
+        </a>
+        <a href="/?lang=zh&q=曼陀罗 繁花对称花卉曼陀罗 窗格 格纹图案 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_389899.png" alt="曼陀罗 繁花对称花卉曼陀罗 窗格 格纹图案 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">曼陀罗 繁花对称花卉曼陀罗 窗格 格纹图案 涂色图</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 涂色卡 外观" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574292.png" alt="繁花似锦 花卉植物纹样 涂色卡 外观" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 涂色卡 外观</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 涂色卡 物品" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574414.png" alt="繁花似锦 花卉植物纹样 涂色卡 物品" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 涂色卡 物品</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 涂色卡 外观" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574415.png" alt="繁花似锦 花卉植物纹样 涂色卡 外观" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 涂色卡 外观</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 填色 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2574416.png" alt="繁花似锦 花卉植物纹样 填色 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 填色 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 填色 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_387580.png" alt="繁花似锦 花卉植物纹样 填色 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 填色 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 填色 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_661365.png" alt="繁花似锦 花卉植物纹样 填色 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 填色 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 趣味 细腻线条" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2743880.png" alt="繁花似锦 花卉植物纹样 趣味 细腻线条" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 趣味 细腻线条</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 焦点构图 线稿" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2112144.png" alt="繁花似锦 花卉植物纹样 焦点构图 线稿" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 焦点构图 线稿</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 均衡排版 线稿" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2121950.png" alt="繁花似锦 花卉植物纹样 均衡排版 线稿" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 均衡排版 线稿</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 填色 典雅造型" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2127628.png" alt="繁花似锦 花卉植物纹样 填色 典雅造型" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 填色 典雅造型</div>
+        </a>
+        <a href="/?lang=zh&q=繁花似锦 花卉植物纹样 涂色本 精致笔触" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2129690.png" alt="繁花似锦 花卉植物纹样 涂色本 精致笔触" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">繁花似锦 花卉植物纹样 涂色本 精致笔触</div>
+        </a>
+        <a href="/?lang=zh&q=锦鲤在睡莲和莲花周围游泳的俯视图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_58cbdbca06.png" alt="锦鲤在睡莲和莲花周围游泳的俯视图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">锦鲤在睡莲和莲花周围游泳的俯视图</div>
         </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=带日月图案的阴阳莲花" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_604426e316.png" alt="带日月图案的阴阳莲花" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">带日月图案的阴阳莲花</div>
         </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=三条锦鲤在莲花间游动的画面" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_5f35b67114.png" alt="三条锦鲤在莲花间游动的画面" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">三条锦鲤在莲花间游动的画面</div>
         </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=青蛙坐在睡莲叶上" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_2fe3977a22.png" alt="青蛙坐在睡莲叶上" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">青蛙坐在睡莲叶上</div>
         </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910552.png" alt="流行歌手 碧昂丝 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">流行歌手 碧昂丝 涂色卡</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920141.png" alt="复杂的逆戟鲸曼陀罗与装饰莲花图案 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">复杂的逆戟鲸曼陀罗与装饰莲花图案 涂色卡</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920422.png" alt="天鹅与莲花和阳光 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">天鹅与莲花和阳光 涂色卡</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_f325149970.png" alt="禅宗水豚坐在花曼陀罗中" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">禅宗水豚坐在花曼陀罗中</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_2f7b75479c.png" alt="美丽的美人鱼在花曼陀罗的中心" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">美丽的美人鱼在花曼陀罗的中心</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/korea/cb_korea_trad_007.png" alt="韩国传统丹青莲花纹 1" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">韩国传统丹青莲花纹 1</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/korea/cb_korea_trad_015.png" alt="韩国传统丹青莲花纹 2" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">韩国传统丹青莲花纹 2</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/korea/cb_korea_trad_023.png" alt="韩国传统丹青莲花纹 3" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">韩国传统丹青莲花纹 3</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_462b50a25b.png" alt="带有蜻蜓的花卉衬线字母" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">带有蜻蜓的花卉衬线字母</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_e3c34e5bca.png" alt="花卉火烈鸟曼陀罗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">花卉火烈鸟曼陀罗</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_50b1d09ff8.png" alt="花曼陀罗蟹" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">花曼陀罗蟹</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_42542d82b7.png" alt="林地作坊里的仙女缝制花鞋" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">林地作坊里的仙女缝制花鞋</div>
-        </a>
-        <a href="/?lang=zh&q=꽃만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_a05187940e.png" alt="以鳄梨为中心的复杂花卉曼陀罗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">以鳄梨为中心的复杂花卉曼陀罗</div>
-        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">加载更多 (24 / 298)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="zh", THEME="mandala", TERMS=["꽃만다라", "연꽃", "꽃무늬", "플로럴"], SSR=new Set(["sc-mandala-427033", "sc-learning-744094", "sc-mandala-2097307", "sc-mandala-2257160", "sc-mandala-10001627478", "sc-mandala-355749", "sc-mandala-427035", "sc-mandala-389820", "sc-mandala-389899", "sc-objects-2574292", "sc-objects-2574414", "sc-objects-2574415", "sc-objects-2574416", "sc-objects-387580", "sc-objects-661365", "sc-objects-2743880", "sc-objects-2112144", "sc-objects-2121950", "sc-objects-2127628", "sc-objects-2129690", "mm-mandala-58cbdbca06", "mm-mandala-604426e316", "mm-mandala-5f35b67114", "mm-mandala-2fe3977a22"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="\u52a0\u8f7d\u66f4\u591a"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">相关热门主题</h2>
       <div class="flex flex-wrap gap-2"><a href="/zh/pages/mandala-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">만다라 색칠공부</a></div>

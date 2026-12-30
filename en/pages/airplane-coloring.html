@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/airplane-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/airplane-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/airplane-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/airplane-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000+ free coloring pages · A4 print · Online brush coloring</p>
       <a href="/?lang=en&q=비행기" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">Browse &amp; Print All Airplane &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_e0b331fc15.png" alt="Happy President s Day Air Force One airplane" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Happy President s Day Air Force One airplane</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_b9e4c75fe6.png" alt="Baby In A Toy Airplane" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Baby In A Toy Airplane</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_7b4fb032c6.png" alt="Baby Holding A Paper Airplane" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Baby Holding A Paper Airplane</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_3856cead6d.png" alt="Back to School Outdoor Playground with Paper Airplane and Children" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Back to School Outdoor Playground with Paper Airplane and Children</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_4d761d9170.png" alt="Of Lego Indiana Jones Fighter airplane Chase" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Of Lego Indiana Jones Fighter airplane Chase</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_d4370a3a16.png" alt="King Kong On Empire State Building Fighting Airplanes" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">King Kong On Empire State Building Fighting Airplanes</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_8ad8d94758.png" alt="Kawaii Baby King Kong Sitting on the Empire State Building While Playing with Airplane" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Kawaii Baby King Kong Sitting on the Empire State Building While Playing with Airplane</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_10d315da44.png" alt="King Kong Playing with Real Airplane in the City" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">King Kong Playing with Real Airplane in the City</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_9920355.png" alt="Kawaii Baby King Kong Sitting On The Empire State Building While Playing With Airplane Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Kawaii Baby King Kong Sitting On The Empire State Building While Playing With Airplane Coloring Page</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_9920356.png" alt="King Kong On Empire State Building Fighting Airplanes Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">King Kong On Empire State Building Fighting Airplanes Coloring Page</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_9920365.png" alt="King Kong Playing With Real Airplane In The City Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">King Kong Playing With Real Airplane In The City Coloring Page</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_4041cca3e3.png" alt="of Little Boy Riding An Airplane" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">of Little Boy Riding An Airplane</div>
-        </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">Airplane <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">499</span></div>
+        <input id="gLocalFilter" type="search" placeholder="Filter in this theme..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=en&q=Arriving Passenger Airplane Touching Down" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2157151.png" alt="Arriving Passenger Airplane Touching Down" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Arriving Passenger Airplane Touching Down</div>
         </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613873.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
         </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613878.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
         </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613859.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
         </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613874.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
         </a>
-        <a href="/?lang=en&q=비행기" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613872.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
         </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001626969.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001626906.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001626836.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001626924.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613876.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001626913.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001626845.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613858.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001613857.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_3116926.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=High Sky Passenger Airplane Aircraft" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2139955.png" alt="High Sky Passenger Airplane Aircraft" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">High Sky Passenger Airplane Aircraft</div>
+        </a>
+        <a href="/?lang=en&q=Modern Commercial Passenger Jet Airplane" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2112950.png" alt="Modern Commercial Passenger Jet Airplane" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Modern Commercial Passenger Jet Airplane</div>
+        </a>
+        <a href="/?lang=en&q=Sky Soaring Commercial Passenger Airplane" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2133661.png" alt="Sky Soaring Commercial Passenger Airplane" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Sky Soaring Commercial Passenger Airplane</div>
+        </a>
+        <a href="/?lang=en&q=Private Jet Airplane Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_10001626819.png" alt="Private Jet Airplane Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Private Jet Airplane Line Art</div>
+        </a>
+        <a href="/?lang=en&q=931 Small Airplane Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2157153.png" alt="931 Small Airplane Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">931 Small Airplane Coloring Page</div>
+        </a>
+        <a href="/?lang=en&q=Cartoon Airplane With Boy Pilot Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2090274.png" alt="Cartoon Airplane With Boy Pilot Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Cartoon Airplane With Boy Pilot Coloring Page</div>
+        </a>
+        <a href="/?lang=en&q=Airplane In Sky Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_345195.png" alt="Airplane In Sky Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Airplane In Sky Coloring Page</div>
+        </a>
+        <a href="/?lang=en&q=Santa In Airplane Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_343663.png" alt="Santa In Airplane Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Santa In Airplane Coloring Page</div>
+        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">Load More (24 / 499)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="en", THEME="objects", TERMS=["비행기", "여객기", "제트기", "airplane"], SSR=new Set(["sc-objects-2157151", "sc-animals-10001613873", "sc-animals-10001613878", "sc-animals-10001613859", "sc-animals-10001613874", "sc-animals-10001613872", "sc-animals-10001626969", "sc-animals-10001626906", "sc-animals-10001626836", "sc-animals-10001626924", "sc-animals-10001613876", "sc-animals-10001626913", "sc-animals-10001626845", "sc-animals-10001613858", "sc-animals-10001613857", "sc-animals-3116926", "sc-animals-2139955", "sc-objects-2112950", "sc-objects-2133661", "sc-objects-10001626819", "sc-objects-2157153", "sc-objects-2090274", "sc-objects-345195", "sc-objects-343663"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="Load More"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">Related Coloring Themes</h2>
       <div class="flex flex-wrap gap-2"><a href="/en/pages/car-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Car &amp; Vehicle</a><a href="/en/pages/firetruck-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Fire Truck</a><a href="/en/pages/police-car-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Police Car</a><a href="/en/pages/train-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Train &amp; Locomotive</a><a href="/en/pages/ship-submarine-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Ship &amp; Submarine</a><a href="/en/pages/robot-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Robot</a><a href="/en/pages/space-rocket-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Space &amp; Rocket</a><a href="/en/pages/fruit-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Fruits</a></div>

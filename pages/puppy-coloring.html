@@ -67,14 +67,14 @@
             <div id="langSwitcherMobile" class="relative">
               <button type="button" onclick="toggleLangMenu(event, 'mobile')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
                 class="inline-flex items-center gap-1 px-2 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
                 <svg id="langChevronMobile" class="w-3 h-3 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -144,14 +144,14 @@
           <div id="langSwitcher" class="relative">
             <button type="button" id="langDropdownBtn" onclick="toggleLangMenu(event, 'desktop')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
               class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
               <svg id="langChevron" class="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -233,160 +233,404 @@ document.addEventListener('click', function() {
       </div>
     </section>
 
-    <!-- 도안 미리보기 그리드 -->
+    <!-- 도안 전체 그리드 + 테마 내 검색/더보기 -->
     <section class="space-y-4">
-      <div class="flex items-center justify-between">
-        <h2 class="text-lg sm:text-xl font-black text-zinc-950">추천 강아지 색칠공부 도안 (16종)</h2>
-        <a href="/?q=강아지" class="text-xs font-bold text-zinc-600 hover:text-zinc-950 underline">더 많은 도안 보기</a>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <h2 class="text-lg sm:text-xl font-black text-zinc-950">강아지 색칠공부 도안 모음</h2>
+          <span id="seoTotalBadge" class="px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs font-bold">총 1,330종</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <input id="seoLocalFilter" type="search" placeholder="이 테마 내 검색 (예: 강아지)"
+            class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium text-zinc-900 focus:outline-none focus:border-zinc-900" />
+          <a href="/?q=강아지" class="shrink-0 px-3 py-1.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-xs font-bold text-zinc-800 transition">메인에서 보기</a>
+        </div>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <div id="seoSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
         
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 겨울 축하 카드" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_b6e1181331.png" alt="개 모양 풍선 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/images/animals/sc-animals-626964.png" alt="강아지 개 반려견 겨울 축하 카드 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">개 모양 풍선</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 겨울 축하 카드</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 아기 반려견 자연 풍경 컬러링 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_4996585bc5.png" alt="풍선 개 만드는 광대 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001717361.png" alt="강아지 개 아기 반려견 자연 풍경 컬러링 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">풍선 개 만드는 광대</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 아기 반려견 자연 풍경 컬러링 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 외관 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_63f39925b0.png" alt="웰시코기 카페 자전거로 커피 배달하는 코기 거리 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2052436.png" alt="강아지 개 반려견 외관 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">웰시코기 카페 자전거로 커피 배달하는 코기 거리</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 외관 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 외관 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_466ea80cd1.png" alt="개집 앞 빙고 코코멜론 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_356136.png" alt="강아지 개 반려견 외관 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">개집 앞 빙고 코코멜론</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 외관 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 모양 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_54be3557bd.png" alt="아보카도 옷 입은 강아지 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_353360.png" alt="강아지 개 반려견 모양 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">아보카도 옷 입은 강아지</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 모양 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 모습 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_865600a066.png" alt="강아지 웰시코기 검 기사 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_2117918.png" alt="강아지 개 반려견 모습 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 검 기사 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 모습 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 모습 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_61668a6f53.png" alt="웰시코기 사랑 하트 배경 스플린팅하는 만화 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2129736.png" alt="강아지 개 반려견 모습 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">웰시코기 사랑 하트 배경 스플린팅하는 만화 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 모습 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 모습 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_5f159ff1fb.png" alt="강아지 웰시코기 달리며 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_588715.png" alt="강아지 개 반려견 모습 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 달리며 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 모습 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 외관 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_8cac984717.png" alt="웰시코기 개 코기가 상 받는 모습 보여주세요 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2816216.png" alt="강아지 개 반려견 외관 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">웰시코기 개 코기가 상 받는 모습 보여주세요</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 외관 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=롤리 강아지 개 친구들" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_8da6c62a59.png" alt="강아지 웰시코기 손 흔드는 우주 비행사 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001737068.png" alt="롤리 강아지 개 친구들 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 손 흔드는 우주 비행사 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">롤리 강아지 개 친구들</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=크리스마스 강아지 개 친구들" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_0a1a519591.png" alt="강아지 웰시코기 혀 내밀고 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001737067.png" alt="크리스마스 강아지 개 친구들 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 혀 내밀고 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">크리스마스 강아지 개 친구들</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=크리스마스 강아지 개 친구들" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_0a470db5e0.png" alt="강아지 웰시코기 새 분수 옆 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001737066.png" alt="크리스마스 강아지 개 친구들 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 새 분수 옆 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">크리스마스 강아지 개 친구들</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 친구들" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_73dac63ad8.png" alt="강아지 웰시코기 복잡한 코기 만다라 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_10001737071.png" alt="강아지 개 친구들 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 복잡한 코기 만다라</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 친구들</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 반려 클로즈업 표정 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_3799de8bcf.png" alt="웰시코기 숲 속 모험 즐기는 코기 하이킹 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/images/animals/sc-animals-374136.png" alt="강아지 개 반려견 반려 클로즈업 표정 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">웰시코기 숲 속 모험 즐기는 코기 하이킹</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 반려 클로즈업 표정 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 모험 얼굴 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_838acf7a88.png" alt="강아지 웰시코기 해변 서핑하는 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/images/animals/sc-animals-422399.png" alt="강아지 개 반려견 모험 얼굴 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 해변 서핑하는 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 모험 얼굴 도안</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=강아지" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=뒷마당 강아지 프렌치 불독" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_12320ce88e.png" alt="강아지 웰시코기 현관 우편물 나르는 코기 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_0f602a4df4.png" alt="뒷마당 강아지 프렌치 불독 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">강아지 웰시코기 현관 우편물 나르는 코기</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">뒷마당 강아지 프렌치 불독</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
+        <a href="/?q=개집 앞의 강아지 클리포드" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_d7d4e96c5a.png" alt="개집 앞의 강아지 클리포드 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">개집 앞의 강아지 클리포드</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=강아지 토퍼와 발 텍스트가 개 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_28ed1c2a7b.png" alt="강아지 토퍼와 발 텍스트가 개 케이크 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 토퍼와 발 텍스트가 개 케이크</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=강아지 개 공원 아기 저먼 셰퍼드 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920674.png" alt="강아지 개 공원 아기 저먼 셰퍼드 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 공원 아기 저먼 셰퍼드 도안</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=강아지 개 농장 지킴이 반려견 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9910769.png" alt="강아지 개 농장 지킴이 반려견 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 농장 지킴이 반려견 도안</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=강아지 개 반려견 아기 닥스훈트 도안" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910842.png" alt="강아지 개 반려견 아기 닥스훈트 도안 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 아기 닥스훈트 도안</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=강아지 개 반려견 통통한 귀 요람" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_b1k_animals_10001735851_9980185.png" alt="강아지 개 반려견 통통한 귀 요람 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 통통한 귀 요람</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=강아지 개 반려견 아기 꼬똥 드 툴레아" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001736151_9980356.png" alt="강아지 개 반려견 아기 꼬똥 드 툴레아 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 아기 꼬똥 드 툴레아</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=충성스러운 반려견 강아지 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_dogcolorbynumber_ae2bbb.png" alt="충성스러운 반려견 강아지 번호 색칠놀이 강아지 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">충성스러운 반려견 강아지 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+      </div>
+      <div id="seoLoadMoreWrap" class="pt-4 flex flex-col items-center gap-2">
+        <button id="seoLoadMoreBtn" type="button" onclick="loadMoreSeoSheets()"
+          class="px-6 py-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+          더 많은 강아지 색칠공부 도안 불러오기 (48개씩)
+        </button>
+        <p id="seoLoadStatus" class="text-[11px] text-zinc-400">현재 24종 표시 중 · 전체 도안을 바로 펼쳐볼 수 있습니다</p>
       </div>
     </section>
+
+    <script>
+    (function() {
+      const THEME = "animals";
+      const TERMS = ["강아지", "반려견", "puppy", "dog"];
+      const SSR_IDS = new Set(["sc-animals-626964", "sc-animals-10001717361", "sc-animals-2052436", "sc-animals-356136", "sc-animals-353360", "sc-holidays-2117918", "sc-objects-2129736", "sc-animals-588715", "sc-animals-2816216", "sc-animals-10001737068", "sc-animals-10001737067", "sc-animals-10001737066", "sc-animals-10001737071", "sc-animals-374136", "sc-animals-422399", "mm-animals-0f602a4df4", "mm-animals-d7d4e96c5a", "mm-animals-28ed1c2a7b", "mm-animals-9920674", "mm-animals-9910769", "mm-mandala-9910842", "sc-b1k-animals-10001735851-9980185", "sc-b1k-objects-10001736151-9980356", "sc-learning-dogcolorbynumber-ae2bbb"]);
+      const R2_BASE = "https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob";
+      const CRAFT_NOISE = ['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW_CRAFT = TERMS.some(t => CRAFT_NOISE.some(c => t.includes(c)));
+      let allMatched = null;
+      let filtered = [];
+      let renderedCount = 24;
+      let loading = false;
+
+      function getTitle(it) {
+        return (it.title && (it.title.ko || it.title.en)) || '색칠공부 도안';
+      }
+      function getImg(it) {
+        const s = (it.imageSrc || '').replace(/^\/+/, '');
+        return (s.startsWith('sheets/library/') || s.startsWith('sheets/images/')) ? (R2_BASE + '/' + s) : ('/' + s);
+      }
+      function esc(s) {
+        return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      async function ensureLoaded() {
+        if (allMatched !== null) return allMatched;
+        loading = true;
+        const btn = document.getElementById('seoLoadMoreBtn');
+        if (btn) btn.textContent = '도안 목록 불러오는 중...';
+        try {
+          const res = await fetch('/sheets/manifest_theme_' + THEME + '.json');
+          const arr = await res.json();
+          const scored = [];
+          for (const it of arr) {
+            if (it.reviewStatus === 'pending' || it.status === 'pending' || it.status === 'rejected') continue;
+            const tKo = getTitle(it);
+            const tEn = (it.title && it.title.en) || '';
+            const tags = Array.isArray(it.tags) ? it.tags.join(' ') : '';
+            const blob = (tKo + ' ' + tEn + ' ' + tags).toLowerCase();
+            const titleBlob = (tKo + ' ' + tEn).toLowerCase();
+            let hitTitle = 0, hitAny = 0;
+            for (const kw of TERMS) {
+              if (titleBlob.includes(kw)) hitTitle++;
+              if (blob.includes(kw)) hitAny++;
+            }
+            if (hitAny === 0) continue;
+            let sc = hitTitle * 120 + hitAny * 40;
+            const iid = it.id || '';
+            if ((iid.startsWith('mm-') || iid.startsWith('cb-')) && !iid.includes('craft')) sc += 40;
+            else if (iid.startsWith('sc-')) sc += 25;
+            if (!ALLOW_CRAFT && (iid.includes('craft') || CRAFT_NOISE.some(w => blob.includes(w)))) sc -= 600;
+            scored.push([sc, it]);
+          }
+          scored.sort((a, b) => b[0] - a[0]);
+          allMatched = scored.map(x => x[1]);
+        } catch (e) {
+          console.error(e);
+          allMatched = [];
+        }
+        loading = false;
+        return allMatched;
+      }
+
+      function renderBatch(items, reset) {
+        const grid = document.getElementById('seoSheetGrid');
+        if (!grid) return;
+        if (reset) {
+          grid.innerHTML = '';
+          renderedCount = 0;
+        }
+        const next = items.slice(renderedCount, renderedCount + 48);
+        const frag = document.createDocumentFragment();
+        for (const it of next) {
+          const t = getTitle(it);
+          const a = document.createElement('a');
+          a.href = '/?q=' + encodeURIComponent(t);
+          a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+          a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+            + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+            + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+            + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+            + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+          frag.appendChild(a);
+        }
+        grid.appendChild(frag);
+        renderedCount += next.length;
+        updateFooter(items.length);
+      }
+
+      function updateFooter(total) {
+        const btn = document.getElementById('seoLoadMoreBtn');
+        const st = document.getElementById('seoLoadStatus');
+        const badge = document.getElementById('seoTotalBadge');
+        if (badge && total > 0) badge.textContent = '총 ' + total.toLocaleString() + '종';
+        if (st) st.textContent = '현재 ' + renderedCount.toLocaleString() + ' / ' + total.toLocaleString() + '종 표시 중';
+        if (btn) {
+          if (renderedCount >= total) {
+            btn.classList.add('hidden');
+          } else {
+            btn.classList.remove('hidden');
+            btn.textContent = '도안 더 보기 (' + Math.min(48, total - renderedCount) + '개 추가 · 남은 ' + (total - renderedCount).toLocaleString() + '종)';
+          }
+        }
+      }
+
+      window.loadMoreSeoSheets = async function() {
+        if (loading) return;
+        const firstLoad = (allMatched === null);
+        const list = await ensureLoaded();
+        if (firstLoad) {
+          const q = (document.getElementById('seoLocalFilter')?.value || '').trim().toLowerCase();
+          filtered = q ? list.filter(it => (getTitle(it) + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+          const rest = filtered.filter(it => !SSR_IDS.has(it.id));
+          if (!q && rest.length > 0) {
+            const grid = document.getElementById('seoSheetGrid');
+            const next = rest.slice(0, 48);
+            const frag = document.createDocumentFragment();
+            for (const it of next) {
+              const t = getTitle(it);
+              const a = document.createElement('a');
+              a.href = '/?q=' + encodeURIComponent(t);
+              a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+              a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+                + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+                + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+                + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+                + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+              frag.appendChild(a);
+            }
+            grid.appendChild(frag);
+            allMatched = list.filter(it => SSR_IDS.has(it.id)).concat(rest);
+            filtered = allMatched;
+            renderedCount = 24 + next.length;
+            updateFooter(filtered.length);
+            return;
+          }
+          renderBatch(filtered, true);
+          return;
+        }
+        renderBatch(filtered, false);
+      };
+
+      const filterEl = document.getElementById('seoLocalFilter');
+      if (filterEl) {
+        let timer = null;
+        filterEl.addEventListener('input', () => {
+          clearTimeout(timer);
+          timer = setTimeout(async () => {
+            const list = await ensureLoaded();
+            const q = filterEl.value.trim().toLowerCase();
+            filtered = q ? list.filter(it => (getTitle(it) + ' ' + ((it.title && it.title.en) || '') + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+            renderBatch(filtered, true);
+          }, 220);
+        });
+      }
+    })();
+    </script>
 
     <!-- 교육적 활용 팁 & FAQ -->
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6">

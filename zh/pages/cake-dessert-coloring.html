@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/cake-dessert-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/cake-dessert-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/cake-dessert-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/cake-dessert-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000+张免费涂色画 · A4打印 · 在线填色</p>
       <a href="/?lang=zh&q=케이크" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">查看全部甜甜圈纸杯蛋糕图纸 &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">甜甜圈纸杯蛋糕 <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">922</span></div>
+        <input id="gLocalFilter" type="search" placeholder="在此主题内搜索..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=zh&q=甜甜圈纸杯蛋糕 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_9920843.png" alt="甜甜圈纸杯蛋糕 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">甜甜圈纸杯蛋糕 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=甜品 点燃生日蜡烛的双层节日奶油蛋糕 涂色卡 设计" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910792.png" alt="生日煎饼堆与派对帽子糖浆微笑和五彩纸屑 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_768726.png" alt="甜品 点燃生日蜡烛的双层节日奶油蛋糕 涂色卡 设计" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">生日煎饼堆与派对帽子糖浆微笑和五彩纸屑 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">甜品 点燃生日蜡烛的双层节日奶油蛋糕 涂色卡 设计</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=甜品 线条层次丰富的禅绕花式蛋糕 涂色卡 设计" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910793.png" alt="高大的煎饼塔，配浆果和糖浆 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_735254.png" alt="甜品 线条层次丰富的禅绕花式蛋糕 涂色卡 设计" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">高大的煎饼塔，配浆果和糖浆 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">甜品 线条层次丰富的禅绕花式蛋糕 涂色卡 设计</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=甜品 笔触细腻花纹曼妙的装饰艺术纸杯蛋糕 涂色卡 物品" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910796.png" alt="在舒适的早餐餐厅里淋上糖浆的香蕉煎饼 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_735265.png" alt="甜品 笔触细腻花纹曼妙的装饰艺术纸杯蛋糕 涂色卡 物品" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">在舒适的早餐餐厅里淋上糖浆的香蕉煎饼 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">甜品 笔触细腻花纹曼妙的装饰艺术纸杯蛋糕 涂色卡 物品</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Birthday Cake 涂色卡 结构" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910797.png" alt="浆果煎饼堆在花园里与蝴蝶 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2129577.png" alt="Birthday Cake 涂色卡 结构" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">浆果煎饼堆在花园里与蝴蝶 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Birthday Cake 涂色卡 结构</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Cake 涂色卡 外观 设计" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910798.png" alt="海滩上的热带煎饼堆与菠萝柑橘 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2460101.png" alt="Cake 涂色卡 外观 设计" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">海滩上的热带煎饼堆与菠萝柑橘 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Cake 涂色卡 外观 设计</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Chocolate Cake 涂色卡 设计" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910799.png" alt="草莓煎饼堆在盘子上，阳光明媚 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1496985.png" alt="Chocolate Cake 涂色卡 设计" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">草莓煎饼堆在盘子上，阳光明媚 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Chocolate Cake 涂色卡 设计</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Birthday Cake 涂色卡 物品" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910801.png" alt="滴着糖浆的果味煎饼塔 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2157431.png" alt="Birthday Cake 涂色卡 物品" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">滴着糖浆的果味煎饼塔 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Birthday Cake 涂色卡 物品</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Birthday Cake 涂色卡 线稿" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910804.png" alt="黄油糖浆和星空的煎饼塔 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2143706.png" alt="Birthday Cake 涂色卡 线稿" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">黄油糖浆和星空的煎饼塔 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Birthday Cake 涂色卡 线稿</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Birthday Cake 填色 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910805.png" alt="松软的煎饼配草莓蓝莓和糖浆 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2143705.png" alt="Birthday Cake 填色 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">松软的煎饼配草莓蓝莓和糖浆 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Birthday Cake 填色 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Cake Pattern 涂色卡 线稿" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910806.png" alt="书呆子煎饼，眼镜书和苹果在书桌上 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_388887.png" alt="Cake Pattern 涂色卡 线稿" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">书呆子煎饼，眼镜书和苹果在书桌上 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Cake Pattern 涂色卡 线稿</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=First Birthday Cake 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910807.png" alt="草莓煎饼堆在可爱的咖啡馆里，有心和叉子 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2119034.png" alt="First Birthday Cake 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">草莓煎饼堆在可爱的咖啡馆里，有心和叉子 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">First Birthday Cake 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Bunk Cake 涂色卡 结构" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910808.png" alt="无花果和蜂蜜煎饼堆与葡萄园景观和葡萄藤 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1496989.png" alt="Bunk Cake 涂色卡 结构" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">无花果和蜂蜜煎饼堆与葡萄园景观和葡萄藤 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Bunk Cake 涂色卡 结构</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Fish Cake Swirl 填色 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910809.png" alt="幻想煎饼王子与糖浆皇冠在魔法森林 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2157453.png" alt="Fish Cake Swirl 填色 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">幻想煎饼王子与糖浆皇冠在魔法森林 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Fish Cake Swirl 填色 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Piece Cake Candle 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910810.png" alt="舒适的煎饼堆裹着毯子与冬季小屋 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_825593.png" alt="Piece Cake Candle 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">舒适的煎饼堆裹着毯子与冬季小屋 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Piece Cake Candle 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Cupcake 涂色卡 线稿 物品" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910811.png" alt="带有笑脸和舒适房间装饰的舒适食品煎饼 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2466553.png" alt="Cupcake 涂色卡 线稿 物品" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">带有笑脸和舒适房间装饰的舒适食品煎饼 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Cupcake 涂色卡 线稿 物品</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Witch Treats Children Cakes Ice Creams Candies 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910812.png" alt="水果煎饼堆草莓橙子和卡哇伊领结 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_675387.png" alt="Witch Treats Children Cakes Ice Creams Candies 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">水果煎饼堆草莓橙子和卡哇伊领结 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Witch Treats Children Cakes Ice Creams Candies 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=케이크" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=圣诞节 涂色卡 结构 线稿" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910813.png" alt="经典煎饼早餐，盘上有糖浆和香肠 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2364394.png" alt="圣诞节 涂色卡 结构 线稿" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">经典煎饼早餐，盘上有糖浆和香肠 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">圣诞节 涂色卡 结构 线稿</div>
         </a>
+        <a href="/?lang=zh&q=Kawaii Cake Slice 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2544354.png" alt="Kawaii Cake Slice 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Kawaii Cake Slice 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=万圣节 涂色卡 设计 结构" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2360821.png" alt="万圣节 涂色卡 设计 结构" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">万圣节 涂色卡 设计 结构</div>
+        </a>
+        <a href="/?lang=zh&q=Fancy Cupcake 涂色卡 线稿" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_376497.png" alt="Fancy Cupcake 涂色卡 线稿" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Fancy Cupcake 涂色卡 线稿</div>
+        </a>
+        <a href="/?lang=zh&q=Muffin Cupcake 涂色卡 物品" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_755063.png" alt="Muffin Cupcake 涂色卡 物品" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Muffin Cupcake 涂色卡 物品</div>
+        </a>
+        <a href="/?lang=zh&q=Cupcake 填色 涂色卡 结构" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2466554.png" alt="Cupcake 填色 涂色卡 结构" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Cupcake 填色 涂色卡 结构</div>
+        </a>
+        <a href="/?lang=zh&q=Chocolate Cake 涂色卡 线稿" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1496984.png" alt="Chocolate Cake 涂色卡 线稿" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Chocolate Cake 涂色卡 线稿</div>
+        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">加载更多 (24 / 922)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="zh", THEME="objects", TERMS=["케이크", "디저트", "아이스크림", "도넛", "cake"], SSR=new Set(["mm-objects-9920843", "sc-objects-768726", "sc-objects-735254", "sc-objects-735265", "sc-objects-2129577", "sc-objects-2460101", "sc-objects-1496985", "sc-objects-2157431", "sc-objects-2143706", "sc-objects-2143705", "sc-objects-388887", "sc-objects-2119034", "sc-objects-1496989", "sc-objects-2157453", "sc-objects-825593", "sc-objects-2466553", "sc-objects-675387", "sc-objects-2364394", "sc-objects-2544354", "sc-objects-2360821", "sc-objects-376497", "sc-objects-755063", "sc-objects-2466554", "sc-objects-1496984"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="\u52a0\u8f7d\u66f4\u591a"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">相关热门主题</h2>
       <div class="flex flex-wrap gap-2"><a href="/zh/pages/car-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">자동차 색칠공부</a><a href="/zh/pages/firetruck-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">소방차 색칠공부</a><a href="/zh/pages/police-car-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">경찰차 색칠공부</a><a href="/zh/pages/airplane-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">비행기 색칠공부</a><a href="/zh/pages/train-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">기차 색칠공부</a><a href="/zh/pages/ship-submarine-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">배·잠수함 색칠공부</a><a href="/zh/pages/robot-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">로봇 색칠공부</a><a href="/zh/pages/space-rocket-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">우주·로켓 색칠공부</a></div>

@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/doctor-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/doctor-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/doctor-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/doctor-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000+张免费涂色画 · A4打印 · 在线填色</p>
       <a href="/?lang=zh&q=의사" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">查看全部黑医生图纸 &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">黑医生 <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">221</span></div>
+        <input id="gLocalFilter" type="search" placeholder="在此主题内搜索..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=zh&q=黑医生 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_9920779.png" alt="黑医生 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">黑医生 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_9920768.png" alt="医生黑人女孩举起听诊器 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">医生黑人女孩举起听诊器 涂色卡</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_4c73e550ae.png" alt="巫医与哈利猎人和" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">巫医与哈利猎人和</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_ed5b98e7d2.png" alt="穿外套的卡哇伊医生" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">穿外套的卡哇伊医生</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_c3ca248f57.png" alt="急诊室医生的严重黑人女孩男孩" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">急诊室医生的严重黑人女孩男孩</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_cd03e36138.png" alt="医生的黑人女孩男孩" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">医生的黑人女孩男孩</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_459fd14eda.png" alt="拿着听诊器的医生的社区助手" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">拿着听诊器的医生的社区助手</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_7f5ae5fd2e.png" alt="角色涂色" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">角色涂色</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_4f089d9379.png" alt="社区助手老师、警察和医生" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">社区助手老师、警察和医生</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_f966bed583.png" alt="凯蒂猫医生带着早日康复的气球" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">凯蒂猫医生带着早日康复的气球</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Doctor 涂色卡 人物 职业" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_2929404.png" alt="Doctor 涂色卡 人物 职业" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Doctor 涂色卡 人物 职业</div>
         </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Doctor 涂色卡 肖像 制服" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_2455029.png" alt="Doctor 涂色卡 肖像 制服" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Doctor 涂色卡 肖像 制服</div>
         </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Doctor Animal 1 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_1433936.png" alt="Doctor Animal 1 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Doctor Animal 1 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_373948.png" alt="人物职业 医院医生与护士 服装 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">人物职业 医院医生与护士 服装 涂色图</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_373944.png" alt="人物职业 医院医生与护士 涂色图 制服" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">人物职业 医院医生与护士 涂色图 制服</div>
-        </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=人物职业 医院医生与护士 皇宫 礼服 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_10001732773.png" alt="人物职业 医院医生与护士 皇宫 礼服 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">人物职业 医院医生与护士 皇宫 礼服 涂色图</div>
         </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=人物职业 牙科诊所牙医 服装 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_350141.png" alt="人物职业 牙科诊所牙医 服装 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">人物职业 牙科诊所牙医 服装 涂色图</div>
         </a>
-        <a href="/?lang=zh&q=의사" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=兽医 听诊器 诊治小兔 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/kw_people_1433932.png" alt="兽医 听诊器 诊治小兔 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">兽医 听诊器 诊治小兔 涂色图</div>
         </a>
+        <a href="/?lang=zh&q=医生 白大褂 听诊器 门诊医疗" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_344409.png" alt="医生 白大褂 听诊器 门诊医疗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">医生 白大褂 听诊器 门诊医疗</div>
+        </a>
+        <a href="/?lang=zh&q=医生 医院诊疗 数字填色" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_2817611.png" alt="医生 医院诊疗 数字填色" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">医生 医院诊疗 数字填色</div>
+        </a>
+        <a href="/?lang=zh&q=医生黑人女孩举起听诊器 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_9920768.png" alt="医生黑人女孩举起听诊器 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">医生黑人女孩举起听诊器 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=巫医与哈利猎人和" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_4c73e550ae.png" alt="巫医与哈利猎人和" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">巫医与哈利猎人和</div>
+        </a>
+        <a href="/?lang=zh&q=穿外套的卡哇伊医生" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_ed5b98e7d2.png" alt="穿外套的卡哇伊医生" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">穿外套的卡哇伊医生</div>
+        </a>
+        <a href="/?lang=zh&q=急诊室医生的严重黑人女孩男孩" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_c3ca248f57.png" alt="急诊室医生的严重黑人女孩男孩" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">急诊室医生的严重黑人女孩男孩</div>
+        </a>
+        <a href="/?lang=zh&q=医生的黑人女孩男孩" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_cd03e36138.png" alt="医生的黑人女孩男孩" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">医生的黑人女孩男孩</div>
+        </a>
+        <a href="/?lang=zh&q=拿着听诊器的医生的社区助手" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_459fd14eda.png" alt="拿着听诊器的医生的社区助手" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">拿着听诊器的医生的社区助手</div>
+        </a>
+        <a href="/?lang=zh&q=角色涂色" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_7f5ae5fd2e.png" alt="角色涂色" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">角色涂色</div>
+        </a>
+        <a href="/?lang=zh&q=社区助手老师、警察和医生" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_4f089d9379.png" alt="社区助手老师、警察和医生" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">社区助手老师、警察和医生</div>
+        </a>
+        <a href="/?lang=zh&q=凯蒂猫医生带着早日康复的气球" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/mm_people_f966bed583.png" alt="凯蒂猫医生带着早日康复的气球" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">凯蒂猫医生带着早日康复的气球</div>
+        </a>
+        <a href="/?lang=zh&q=人物职业 医院医生与护士 服装 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_373948.png" alt="人物职业 医院医生与护士 服装 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">人物职业 医院医生与护士 服装 涂色图</div>
+        </a>
+        <a href="/?lang=zh&q=人物职业 医院医生与护士 涂色图 制服" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_373944.png" alt="人物职业 医院医生与护士 涂色图 制服" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">人物职业 医院医生与护士 涂色图 制服</div>
+        </a>
+        <a href="/?lang=zh&q=海底总动员 小丑鱼 尼莫 医生 白大褂 形象 涂色图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_people_354990.png" alt="海底总动员 小丑鱼 尼莫 医生 白大褂 形象 涂色图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">海底总动员 小丑鱼 尼莫 医生 白大褂 形象 涂色图</div>
+        </a>
+        <a href="/?lang=zh&q=职业 Kind Caring Medical Doctor 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1433932.png" alt="职业 Kind Caring Medical Doctor 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">职业 Kind Caring Medical Doctor 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=职业 Kind Caring Medical Doctor 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1433935.png" alt="职业 Kind Caring Medical Doctor 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">职业 Kind Caring Medical Doctor 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=职业 Kind Caring Medical Doctor 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1433934.png" alt="职业 Kind Caring Medical Doctor 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">职业 Kind Caring Medical Doctor 涂色卡</div>
+        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">加载更多 (24 / 221)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="zh", THEME="people", TERMS=["의사", "병원", "doctor"], SSR=new Set(["mm-people-9920779", "sc-people-2929404", "sc-people-2455029", "sc-people-1433936", "sc-people-10001732773", "sc-people-350141", "sc-people-55014", "sc-people-344409", "sc-people-2817611", "mm-people-9920768", "mm-people-4c73e550ae", "mm-people-ed5b98e7d2", "mm-people-c3ca248f57", "mm-people-cd03e36138", "mm-people-459fd14eda", "mm-people-7f5ae5fd2e", "mm-people-4f089d9379", "mm-people-f966bed583", "sc-people-373948", "sc-people-373944", "sc-people-354990", "sc-animals-1433932", "sc-animals-1433935", "sc-animals-1433934"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="\u52a0\u8f7d\u66f4\u591a"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">相关热门主题</h2>
       <div class="flex flex-wrap gap-2"><a href="/zh/pages/astronaut-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">우주비행사 색칠공부</a><a href="/zh/pages/firefighter-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">소방관 색칠공부</a><a href="/zh/pages/police-officer-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">경찰관 색칠공부</a><a href="/zh/pages/ballerina-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">발레리나 색칠공부</a></div>

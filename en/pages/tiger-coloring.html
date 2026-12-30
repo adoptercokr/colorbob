@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/tiger-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/tiger-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/tiger-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/tiger-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000+ free coloring pages · A4 print · Online brush coloring</p>
       <a href="/?lang=en&q=호랑이" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">Browse &amp; Print All Tiger &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
-          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/cb_squishy_animals_016.png" alt="Baby Tiger Paper Squishy Cube Net" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
-          </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Baby Tiger Paper Squishy Cube Net</div>
-        </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">Tiger <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">266</span></div>
+        <input id="gLocalFilter" type="search" placeholder="Filter in this theme..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=en&q=Crash Bandicoot Of Tiny Tiger Holding A Trident" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_827e8e99dd.png" alt="Crash Bandicoot Of Tiny Tiger Holding A Trident" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Crash Bandicoot Of Tiny Tiger Holding A Trident</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Kawaii Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_f32e0fc5a8.png" alt="Kawaii Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Kawaii Tiger</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Eeyore With Pooh, Rue, Tiger, And Piglet In The Hundred Acre Wood" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_af7f02ef88.png" alt="Eeyore With Pooh, Rue, Tiger, And Piglet In The Hundred Acre Wood" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Eeyore With Pooh, Rue, Tiger, And Piglet In The Hundred Acre Wood</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Zootopia Of Officer Tiger Holding Mug" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_82eb769d8f.png" alt="Zootopia Of Officer Tiger Holding Mug" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Zootopia Of Officer Tiger Holding Mug</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Coloring Page Of Rajah Tiger And Jasmine" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910383.png" alt="Coloring Page Of Rajah Tiger And Jasmine" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Coloring Page Of Rajah Tiger And Jasmine</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Rajah Tiger Coloring Page For Kids" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910389.png" alt="Rajah Tiger Coloring Page For Kids" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Rajah Tiger Coloring Page For Kids</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger Lily And Tribe Around A Campfire In Neverland Coloring Page For Kids" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9920080.png" alt="Tiger Lily And Tribe Around A Campfire In Neverland Coloring Page For Kids" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Lily And Tribe Around A Campfire In Neverland Coloring Page For Kids</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger Lily Surrounded By Trees And Clouds In Neverland Forest Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9920081.png" alt="Tiger Lily Surrounded By Trees And Clouds In Neverland Forest Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Lily Surrounded By Trees And Clouds In Neverland Forest Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Two Kawaii Tigers Standing On Grass" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_acad5e76b6.png" alt="Two Kawaii Tigers Standing On Grass" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Two Kawaii Tigers Standing On Grass</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_827e8e99dd.png" alt="Crash Bandicoot Of Tiny Tiger Holding A Trident Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2130049.png" alt="Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Crash Bandicoot Of Tiny Tiger Holding A Trident Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_af44b15d79.png" alt="Kawaii White Tiger Beanie Boo" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_362721.png" alt="Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Kawaii White Tiger Beanie Boo</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger Shark" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_a8e30b187a.png" alt="Peter Pan of Tiger Lily Surrounded by Trees and Clouds in Neverland Forest" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_356909.png" alt="Tiger Shark" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Peter Pan of Tiger Lily Surrounded by Trees and Clouds in Neverland Forest</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Shark</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_221bdee710.png" alt="Peter Pan of Tiger Lily and Tribe around a Campfire in Neverland" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1405532.png" alt="Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Peter Pan of Tiger Lily and Tribe around a Campfire in Neverland</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_e4c68fa99a.png" alt="Daniel Tiger of With Katerina Kittycat" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2929355.png" alt="Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Daniel Tiger of With Katerina Kittycat</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Roaring Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_659c5e8ea6.png" alt="Daniel Tiger Waving Hand" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_424634.png" alt="Roaring Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Daniel Tiger Waving Hand</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Roaring Tiger</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Sad Looking Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_5c97cd5e02.png" alt="Daniel Tiger of Prince Wendesday" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2111726.png" alt="Sad Looking Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Daniel Tiger of Prince Wendesday</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Sad Looking Tiger</div>
         </a>
-        <a href="/?lang=en&q=호랑이" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Tiger Paws" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_119411437b.png" alt="Daniel Tiger of Prince Wednesday, O The Owl, And Daniel Tiger Waving" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2930674.png" alt="Tiger Paws" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Daniel Tiger of Prince Wednesday, O The Owl, And Daniel Tiger Waving</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Paws</div>
         </a>
+        <a href="/?lang=en&q=Tiger Art Line" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_342812.png" alt="Tiger Art Line" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Art Line</div>
+        </a>
+        <a href="/?lang=en&q=Tiger Head" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_525872.png" alt="Tiger Head" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Head</div>
+        </a>
+        <a href="/?lang=en&q=Tiger Portrait" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_425767.png" alt="Tiger Portrait" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Portrait</div>
+        </a>
+        <a href="/?lang=en&q=Cute Tiger Cap" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_752350.png" alt="Cute Tiger Cap" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Cute Tiger Cap</div>
+        </a>
+        <a href="/?lang=en&q=Tiger Shark" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2351655.png" alt="Tiger Shark" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Shark</div>
+        </a>
+        <a href="/?lang=en&q=Tiger Tattoo" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_553050.png" alt="Tiger Tattoo" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tiger Tattoo</div>
+        </a>
+        <a href="/?lang=en&q=Cute Baby Tiger" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_2544394.png" alt="Cute Baby Tiger" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Cute Baby Tiger</div>
+        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">Load More (24 / 266)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="en", THEME="animals", TERMS=["호랑이", "tiger"], SSR=new Set(["mm-animals-827e8e99dd", "mm-animals-f32e0fc5a8", "mm-animals-af7f02ef88", "mm-animals-82eb769d8f", "mm-characters-9910383", "mm-characters-9910389", "mm-characters-9920080", "mm-characters-9920081", "mm-objects-acad5e76b6", "sc-animals-2130049", "sc-animals-362721", "sc-animals-356909", "sc-animals-1405532", "sc-animals-2929355", "sc-animals-424634", "sc-animals-2111726", "sc-animals-2930674", "sc-animals-342812", "sc-animals-525872", "sc-animals-425767", "sc-animals-752350", "sc-animals-2351655", "sc-animals-553050", "sc-animals-2544394"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="Load More"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">Related Coloring Themes</h2>
       <div class="flex flex-wrap gap-2"><a href="/en/pages/dinosaur-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Dinosaur</a><a href="/en/pages/tyrannosaurus-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">T-Rex Dinosaur</a><a href="/en/pages/triceratops-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Triceratops</a><a href="/en/pages/puppy-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Puppy &amp; Dog</a><a href="/en/pages/cat-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Cat &amp; Kitten</a><a href="/en/pages/rabbit-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Rabbit &amp; Bunny</a><a href="/en/pages/lion-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Lion</a><a href="/en/pages/elephant-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Elephant</a></div>

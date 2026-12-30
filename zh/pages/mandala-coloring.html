@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/mandala-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/mandala-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/mandala-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/mandala-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000+张免费涂色画 · A4打印 · 在线填色</p>
       <a href="/?lang=zh&q=만다라" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">查看全部复杂的椰子曼陀罗图纸 &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">复杂的椰子曼陀罗 <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">2,362</span></div>
+        <input id="gLocalFilter" type="search" placeholder="在此主题内搜索..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=zh&q=复杂的椰子曼陀罗 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_9910593.png" alt="复杂的椰子曼陀罗 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">复杂的椰子曼陀罗 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Star Mandala 涂色卡 曼陀罗" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_9910598.png" alt="椰子主题曼陀罗，热带树叶和旋转花瓣 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_389853.png" alt="Star Mandala 涂色卡 曼陀罗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">椰子主题曼陀罗，热带树叶和旋转花瓣 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Star Mandala 涂色卡 曼陀罗</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=Ornamental Mandala 自然场景 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_9910601.png" alt="节日椰子，叶子内有复杂的曼陀罗 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_2097384.png" alt="Ornamental Mandala 自然场景 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">节日椰子，叶子内有复杂的曼陀罗 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Ornamental Mandala 自然场景 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 静心意象 曼陀罗 细腻线条" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_9910674.png" alt="复杂的曼陀罗，以栖息的欧洲知更鸟为特色 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_389833.png" alt="几何对称 静心意象 曼陀罗 细腻线条" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">复杂的曼陀罗，以栖息的欧洲知更鸟为特色 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 静心意象 曼陀罗 细腻线条</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=迷幻几何图案 曼陀罗 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_fa83c0288f.png" alt="海滩曼陀罗与贝壳" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_401347.png" alt="迷幻几何图案 曼陀罗 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">海滩曼陀罗与贝壳</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">迷幻几何图案 曼陀罗 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=迷幻几何图案 曼陀罗 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_5646482ef3.png" alt="大波浪的海滩曼陀罗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_401098.png" alt="迷幻几何图案 曼陀罗 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">大波浪的海滩曼陀罗</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">迷幻几何图案 曼陀罗 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=迷幻几何图案 曼陀罗 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_cde9c5bf4b.png" alt="错综复杂的南瓜鬼脸曼陀罗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_401092.png" alt="迷幻几何图案 曼陀罗 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">错综复杂的南瓜鬼脸曼陀罗</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">迷幻几何图案 曼陀罗 涂色卡</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 静心意象 曼陀罗 外轮廓花纹" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_d3e5b650bd.png" alt="复杂的基督教万圣节十字曼陀罗与南瓜和葫芦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_633897.png" alt="几何对称 静心意象 曼陀罗 外轮廓花纹" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">复杂的基督教万圣节十字曼陀罗与南瓜和葫芦</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 静心意象 曼陀罗 外轮廓花纹</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 静心意象 曼陀罗 焦点构图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_7ce936dbe1.png" alt="错综复杂的圣诞侏儒曼陀罗" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_407440.png" alt="几何对称 静心意象 曼陀罗 焦点构图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">错综复杂的圣诞侏儒曼陀罗</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 静心意象 曼陀罗 焦点构图</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 旋律韵律 曼陀罗 焦点构图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_0afc764522.png" alt="带有美国国旗、星星和鲜花的曼陀罗阵亡将士纪念日" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_633901.png" alt="几何对称 旋律韵律 曼陀罗 焦点构图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">带有美国国旗、星星和鲜花的曼陀罗阵亡将士纪念日</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 旋律韵律 曼陀罗 焦点构图</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 丰收图腾 曼陀罗 焦点构图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_e3d56a41a7.png" alt="曼陀罗内戴圆形眼镜的巫师" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_780767.png" alt="几何对称 丰收图腾 曼陀罗 焦点构图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">曼陀罗内戴圆形眼镜的巫师</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 丰收图腾 曼陀罗 焦点构图</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 智慧之结 曼陀罗 焦点构图" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_0943d3998f.png" alt="具有装饰性曼陀罗鳞片的扇尾金鱼" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_780769.png" alt="几何对称 智慧之结 曼陀罗 焦点构图" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">具有装饰性曼陀罗鳞片的扇尾金鱼</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 智慧之结 曼陀罗 焦点构图</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 圆形三角 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_52f8eed561.png" alt="优雅的金鱼曼陀罗与叶状图案的鱼" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_885184.png" alt="几何对称 圆形三角 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">优雅的金鱼曼陀罗与叶状图案的鱼</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 圆形三角 曼陀罗 核心聚焦</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 传统护盾 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920046.png" alt="骆驼与曼陀罗鞍 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_371065.png" alt="几何对称 传统护盾 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">骆驼与曼陀罗鞍 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 传统护盾 曼陀罗 核心聚焦</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 花苞螺旋 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920052.png" alt="花曼陀罗前的大骆驼 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097311.png" alt="几何对称 花苞螺旋 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">花曼陀罗前的大骆驼 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 花苞螺旋 曼陀罗 核心聚焦</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 太阳轮辐 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920141.png" alt="复杂的逆戟鲸曼陀罗与装饰莲花图案 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097381.png" alt="几何对称 太阳轮辐 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">复杂的逆戟鲸曼陀罗与装饰莲花图案 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 太阳轮辐 曼陀罗 核心聚焦</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 月华环形 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920571.png" alt="优雅的吉娃娃曼陀罗与花卉图案 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_389826.png" alt="几何对称 月华环形 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">优雅的吉娃娃曼陀罗与花卉图案 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 月华环形 曼陀罗 核心聚焦</div>
         </a>
-        <a href="/?lang=zh&q=만다라" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=zh&q=几何对称 宝石多面切工 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/mm_animals_9920624.png" alt="简单的花卉曼陀罗内的胡须龙 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097391.png" alt="几何对称 宝石多面切工 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">简单的花卉曼陀罗内的胡须龙 涂色卡</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 宝石多面切工 曼陀罗 核心聚焦</div>
         </a>
+        <a href="/?lang=zh&q=几何对称 对称叶脉 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_389825.png" alt="几何对称 对称叶脉 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 对称叶脉 曼陀罗 核心聚焦</div>
+        </a>
+        <a href="/?lang=zh&q=几何对称 永恒圆环 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097305.png" alt="几何对称 永恒圆环 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 永恒圆环 曼陀罗 核心聚焦</div>
+        </a>
+        <a href="/?lang=zh&q=几何对称 水晶多面体 曼陀罗 核心聚焦" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_2097304.png" alt="几何对称 水晶多面体 曼陀罗 核心聚焦" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 水晶多面体 曼陀罗 核心聚焦</div>
+        </a>
+        <a href="/?lang=zh&q=几何对称 核心光芒 曼陀罗 典雅造型" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_753929.png" alt="几何对称 核心光芒 曼陀罗 典雅造型" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">几何对称 核心光芒 曼陀罗 典雅造型</div>
+        </a>
+        <a href="/?lang=zh&q=迷幻几何图案 曼陀罗 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_401102.png" alt="迷幻几何图案 曼陀罗 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">迷幻几何图案 曼陀罗 涂色卡</div>
+        </a>
+        <a href="/?lang=zh&q=迷幻几何图案 曼陀罗 涂色卡" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/sc_mandala_401106.png" alt="迷幻几何图案 曼陀罗 涂色卡" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">迷幻几何图案 曼陀罗 涂色卡</div>
+        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">加载更多 (24 / 2,362)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="zh", THEME="mandala", TERMS=["만다라", "mandala", "대칭"], SSR=new Set(["mm-objects-9910593", "sc-learning-389853", "sc-learning-2097384", "sc-mandala-389833", "sc-mandala-401347", "sc-mandala-401098", "sc-mandala-401092", "sc-mandala-633897", "sc-mandala-407440", "sc-mandala-633901", "sc-mandala-780767", "sc-mandala-780769", "sc-mandala-885184", "sc-mandala-371065", "sc-mandala-2097311", "sc-mandala-2097381", "sc-mandala-389826", "sc-mandala-2097391", "sc-mandala-389825", "sc-mandala-2097305", "sc-mandala-2097304", "sc-mandala-753929", "sc-mandala-401102", "sc-mandala-401106"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="\u52a0\u8f7d\u66f4\u591a"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">相关热门主题</h2>
       <div class="flex flex-wrap gap-2"><a href="/zh/pages/flower-mandala-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">꽃 만다라 색칠공부</a></div>

@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/santa-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/santa-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/santa-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/santa-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000枚以上の無料塗り絵 · A4印刷 · オンライン塗り絵</p>
       <a href="/?lang=ja&q=산타" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">サンタと雪だるまのをすべて見る・印刷 &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">サンタと雪だるまの <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">634</span></div>
+        <input id="gLocalFilter" type="search" placeholder="このテーマ内で検索..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=ja&q=サンタと雪だるまの" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_eca661c03e.png" alt="サンタと雪だるまの" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタと雪だるまの</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマスの挨拶の下で雪だるまと笑顔のサンタ" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_a8324996a7.png" alt="クリスマスの挨拶の下で雪だるまと笑顔のサンタ" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマスの挨拶の下で雪だるまと笑顔のサンタ</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=雪だるまとサンタがやってくる" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_92e3484dba.png" alt="雪だるまとサンタがやってくる" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">雪だるまとサンタがやってくる</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=サンタと雪だるまの飾りとプレゼント" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_eed6f83a7d.png" alt="サンタと雪だるまの飾りとプレゼント" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタと雪だるまの飾りとプレゼント</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=サンタと雪だるまとクリスマスツリー" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_8c70bb00fd.png" alt="サンタと雪だるまとクリスマスツリー" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
           <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタと雪だるまとクリスマスツリー</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_5dba6ce909.png" alt="親愛なるサンタさんへの描画セクション付きワークシート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_1405522.png" alt="クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">親愛なるサンタさんへの描画セクション付きワークシート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_134a00add7.png" alt="点線のガイド線と描画ボックスを備えた親愛なるサンタ テンプレート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_1405397.png" alt="クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">点線のガイド線と描画ボックスを備えた親愛なるサンタ テンプレート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_8609ba294a.png" alt="サンタへの空白の手紙テンプレート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_2365590.png" alt="クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタへの空白の手紙テンプレート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_0130e79f4c.png" alt="サンタへの黒と白の手紙テンプレート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_1540090.png" alt="クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタへの黒と白の手紙テンプレート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ 風景 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_903ac1e807.png" alt="チェック ボックス付きの親愛なるサンタ テンプレート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_804716.png" alt="クリスマス 赤鼻のトナカイ ルドルフ 風景 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">チェック ボックス付きの親愛なるサンタ テンプレート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ 風景 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_59e72ed454.png" alt="サンタさんへの手紙ワークシート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_809636.png" alt="クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタさんへの手紙ワークシート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_a1057d9049.png" alt="親愛なるサンタさんへの記入用テンプレート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_807231.png" alt="クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">親愛なるサンタさんへの記入用テンプレート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_3ef8bdad22.png" alt="親愛なるサンタ テンプレートと描画ボックス" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_814539.png" alt="クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">親愛なるサンタ テンプレートと描画ボックス</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ カラーリング カラーリング カラーリング 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ ポーズ 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_cd8fa635fe.png" alt="ぬりえテンプレートのクリスマス要素を持つサンタへの手紙" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_962280.png" alt="クリスマス 赤鼻のトナカイ ルドルフ ポーズ 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">ぬりえテンプレートのクリスマス要素を持つサンタへの手紙</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ ポーズ 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=トナカイ 塗り絵 記念日 祭り" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_82df017a02.png" alt="親愛なるサンタさんへの大きな文字のワークシート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_2364570.png" alt="トナカイ 塗り絵 記念日 祭り" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">親愛なるサンタさんへの大きな文字のワークシート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">トナカイ 塗り絵 記念日 祭り</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=トナカイ 塗り絵 プレゼント 装飾" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_950494c319.png" alt="サンタへのお祝いの手紙の書き方テンプレート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_1419097.png" alt="トナカイ 塗り絵 プレゼント 装飾" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタへのお祝いの手紙の書き方テンプレート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">トナカイ 塗り絵 プレゼント 装飾</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=Santa Sleigh Silver Jingle Bell 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/mm_objects_ef9f3cb37a.png" alt="サンタさんへの手紙の書き方ワークシート" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2112803.png" alt="Santa Sleigh Silver Jingle Bell 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">サンタさんへの手紙の書き方ワークシート</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Santa Sleigh Silver Jingle Bell 塗り絵</div>
         </a>
-        <a href="/?lang=ja&q=산타" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=ja&q=クリスマス サンタ 聖夜 贈り物 笑顔 表情" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910166.png" alt="冥王星がクリスマスにサンタに宛てた噛む手紙 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_santagivesagiftt_9941691.png" alt="クリスマス サンタ 聖夜 贈り物 笑顔 表情" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">冥王星がクリスマスにサンタに宛てた噛む手紙 塗り絵</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス サンタ 聖夜 贈り物 笑顔 表情</div>
         </a>
+        <a href="/?lang=ja&q=クリスマス サンタクロース 白髭 贈り物 ソリ 表情" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_santaclausriding_9942616.png" alt="クリスマス サンタクロース 白髭 贈り物 ソリ 表情" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス サンタクロース 白髭 贈り物 ソリ 表情</div>
+        </a>
+        <a href="/?lang=ja&q=クリスマス サンタクロース 白髭 贈り物 ソリ 表情" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_santaclaus_9942617.png" alt="クリスマス サンタクロース 白髭 贈り物 ソリ 表情" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス サンタクロース 白髭 贈り物 ソリ 表情</div>
+        </a>
+        <a href="/?lang=ja&q=クリスマス サンタ 聖夜 贈り物 笑顔 散歩" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_santa_9942635.png" alt="クリスマス サンタ 聖夜 贈り物 笑顔 散歩" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス サンタ 聖夜 贈り物 笑顔 散歩</div>
+        </a>
+        <a href="/?lang=ja&q=クリスマス サンタクロース 白髭 贈り物 ソリ 散歩" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_santaclausholdin_9942650.png" alt="クリスマス サンタクロース 白髭 贈り物 ソリ 散歩" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス サンタクロース 白髭 贈り物 ソリ 散歩</div>
+        </a>
+        <a href="/?lang=ja&q=クリスマス サンタ 聖夜 贈り物 笑顔 表情" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_santa_9942666.png" alt="クリスマス サンタ 聖夜 贈り物 笑顔 表情" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス サンタ 聖夜 贈り物 笑顔 表情</div>
+        </a>
+        <a href="/?lang=ja&q=クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_357182.png" alt="クリスマス 赤鼻のトナカイ ルドルフ 塗り絵" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">クリスマス 赤鼻のトナカイ ルドルフ 塗り絵</div>
+        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">もっと見る (24 / 634)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="ja", THEME="holidays", TERMS=["산타", "루돌프", "눈사람", "santa"], SSR=new Set(["mm-objects-eca661c03e", "mm-objects-a8324996a7", "mm-objects-92e3484dba", "mm-objects-eed6f83a7d", "mm-objects-8c70bb00fd", "sc-holidays-1405522", "sc-holidays-1405397", "sc-holidays-2365590", "sc-holidays-1540090", "sc-holidays-804716", "sc-holidays-809636", "sc-holidays-807231", "sc-holidays-814539", "sc-holidays-962280", "sc-holidays-2364570", "sc-holidays-1419097", "sc-objects-2112803", "sc-holidays-santagivesagiftt-9941691", "sc-holidays-santaclausriding-9942616", "sc-holidays-santaclaus-9942617", "sc-holidays-santa-9942635", "sc-holidays-santaclausholdin-9942650", "sc-holidays-santa-9942666", "sc-animals-357182"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="\u3082\u3063\u3068\u898b\u308b"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">関連テーマの塗り絵</h2>
       <div class="flex flex-wrap gap-2"><a href="/ja/pages/christmas-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">크리스마스 색칠공부</a><a href="/ja/pages/halloween-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">할로윈 색칠공부</a><a href="/ja/pages/easter-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">부활절 색칠공부</a><a href="/ja/pages/birthday-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">생일 축하 색칠공부</a></div>

@@ -67,14 +67,14 @@
             <div id="langSwitcherMobile" class="relative">
               <button type="button" onclick="toggleLangMenu(event, 'mobile')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
                 class="inline-flex items-center gap-1 px-2 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
                 <svg id="langChevronMobile" class="w-3 h-3 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -144,14 +144,14 @@
           <div id="langSwitcher" class="relative">
             <button type="button" id="langDropdownBtn" onclick="toggleLangMenu(event, 'desktop')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
               class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
               <svg id="langChevron" class="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -233,15 +233,31 @@ document.addEventListener('click', function() {
       </div>
     </section>
 
-    <!-- 도안 미리보기 그리드 -->
+    <!-- 도안 전체 그리드 + 테마 내 검색/더보기 -->
     <section class="space-y-4">
-      <div class="flex items-center justify-between">
-        <h2 class="text-lg sm:text-xl font-black text-zinc-950">추천 생일 축하 색칠공부 도안 (16종)</h2>
-        <a href="/?q=생일" class="text-xs font-bold text-zinc-600 hover:text-zinc-950 underline">더 많은 도안 보기</a>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <h2 class="text-lg sm:text-xl font-black text-zinc-950">생일 축하 색칠공부 도안 모음</h2>
+          <span id="seoTotalBadge" class="px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs font-bold">총 942종</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <input id="seoLocalFilter" type="search" placeholder="이 테마 내 검색 (예: 생일)"
+            class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium text-zinc-900 focus:outline-none focus:border-zinc-900" />
+          <a href="/?q=생일" class="shrink-0 px-3 py-1.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-xs font-bold text-zinc-800 transition">메인에서 보기</a>
+        </div>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <div id="seoSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
         
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=발론 생일 선물 상자 파티" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2365529.png" alt="발론 생일 선물 상자 파티 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">발론 생일 선물 상자 파티</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=파워레인저 생일 파티" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001734908.png" alt="파워레인저 생일 파티 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -250,143 +266,371 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=강아지 개 반려견 생일파티 꼬깔모자 뼈다귀 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_2156998.png" alt="1030 파티 포퍼 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1405749.png" alt="강아지 개 반려견 생일파티 꼬깔모자 뼈다귀 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">1030 파티 포퍼</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">강아지 개 반려견 생일파티 꼬깔모자 뼈다귀 케이크</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=남자아이 생일파티 풍선 촛불 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_545635.png" alt="아빠 생일 축하해요 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1405753.png" alt="남자아이 생일파티 풍선 촛불 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">아빠 생일 축하해요</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">남자아이 생일파티 풍선 촛불 케이크</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=꼬깔모자 곰인형 생일선물 케이크 촛불" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_545632.png" alt="생일 축하해요 엄마 낙서 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1447313.png" alt="꼬깔모자 곰인형 생일선물 케이크 촛불 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하해요 엄마 낙서</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">꼬깔모자 곰인형 생일선물 케이크 촛불</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=생일 축하 모임 선물" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_1391760.png" alt="생일 패턴 2 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001724464.png" alt="생일 축하 모임 선물 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">생일 패턴 2</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 모임 선물</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=디즈니 릴로 스티치 생일 선물" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_1391759.png" alt="생일 패턴 3 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001717500.png" alt="디즈니 릴로 스티치 생일 선물 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">생일 패턴 3</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">디즈니 릴로 스티치 생일 선물</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=산리오 생일 나의 마이멜로디 선물" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001735300_9980090.png" alt="아이스 에이지 빙하기 크리스마스 트리 선물 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001717323.png" alt="산리오 생일 나의 마이멜로디 선물 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">아이스 에이지 빙하기 크리스마스 트리 선물</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">산리오 생일 나의 마이멜로디 선물</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=산리오 시나모롤 생일 선물 기념일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001734431_9980315.png" alt="못말리는 아델 크리스마스 선물 폭탄 장난 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001717285.png" alt="산리오 시나모롤 생일 선물 기념일 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">못말리는 아델 크리스마스 선물 폭탄 장난</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">산리오 시나모롤 생일 선물 기념일</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=라부부 생일 선물 스케치" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001735011_9980549.png" alt="와칸다 블랙 팬서 크리스마스 선물 상자 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001713614.png" alt="라부부 생일 선물 스케치 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">와칸다 블랙 팬서 크리스마스 선물 상자</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">라부부 생일 선물 스케치</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=생일 축하 피크닉 파티" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001734099_9980912.png" alt="크리스마스 사탕 지팡이 선물 자루 그린치 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_10001708064.png" alt="생일 축하 피크닉 파티 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">크리스마스 사탕 지팡이 선물 자루 그린치</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 피크닉 파티</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=축하 생일 파티 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001733123_9980919.png" alt="러시아 애니 부바 할로윈 유령 호박 파티 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1433869.png" alt="축하 생일 파티 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">러시아 애니 부바 할로윈 유령 호박 파티</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">축하 생일 파티 케이크</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=축하 생일 파티 케이크 일러스트" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001733127_9980929.png" alt="러시아 애니 부바 크리스마스 선물 상자 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1433871.png" alt="축하 생일 파티 케이크 일러스트 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">러시아 애니 부바 크리스마스 선물 상자</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">축하 생일 파티 케이크 일러스트</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=축하 생일 파티 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_b1k_objects_10001734085_9980989.png" alt="발렌타인데이 하트 선물 그린치 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1433866.png" alt="축하 생일 파티 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">발렌타인데이 하트 선물 그린치</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">축하 생일 파티 케이크</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=축하 생일 파티 케이크 컬러링" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/sc_characters_2257260.png" alt="산타클로스 크리스마스 파티 선물 파티 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1433868.png" alt="축하 생일 파티 케이크 컬러링 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">산타클로스 크리스마스 파티 선물 파티</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">축하 생일 파티 케이크 컬러링</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=축하 생일 파티 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_cartoonsanta_43a303.png" alt="기념일 산타클로스 선물 축제 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1433870.png" alt="축하 생일 파티 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기념일 산타클로스 선물 축제</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">축하 생일 파티 케이크</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=생일" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=축하 생일 파티 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_holidaymashupwit_0f83b2.png" alt="기념일 산타클로스 선물 축제 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1433874.png" alt="축하 생일 파티 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
           <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">기념일 산타클로스 선물 축제</div>
+            <div class="text-xs font-bold text-zinc-900 truncate">축하 생일 파티 케이크</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=축하 생일 파티 케이크 모습" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1433865.png" alt="축하 생일 파티 케이크 모습 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">축하 생일 파티 케이크 모습</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=생일 축하 파티와 케이크 캐릭터" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1447302.png" alt="생일 축하 파티와 케이크 캐릭터 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 파티와 케이크 캐릭터</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=생일 축하 파티와 케이크 캐릭터" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_768725.png" alt="생일 축하 파티와 케이크 캐릭터 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 파티와 케이크 캐릭터</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=생일 축하 파티와 케이크 캐릭터" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1405753.png" alt="생일 축하 파티와 케이크 캐릭터 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 파티와 케이크 캐릭터</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=생일 축하 파티와 케이크 컬러링" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_1405754.png" alt="생일 축하 파티와 케이크 컬러링 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 파티와 케이크 컬러링</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=생일 축하 파티와 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1405743.png" alt="생일 축하 파티와 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 파티와 케이크</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=생일 축하 파티와 케이크" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/animals/sc_animals_1405741.png" alt="생일 축하 파티와 케이크 생일 축하 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">생일 축하 파티와 케이크</div>
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
       </div>
+      <div id="seoLoadMoreWrap" class="pt-4 flex flex-col items-center gap-2">
+        <button id="seoLoadMoreBtn" type="button" onclick="loadMoreSeoSheets()"
+          class="px-6 py-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+          더 많은 생일 축하 색칠공부 도안 불러오기 (48개씩)
+        </button>
+        <p id="seoLoadStatus" class="text-[11px] text-zinc-400">현재 24종 표시 중 · 전체 도안을 바로 펼쳐볼 수 있습니다</p>
+      </div>
     </section>
+
+    <script>
+    (function() {
+      const THEME = "holidays";
+      const TERMS = ["생일", "파티", "선물", "birthday"];
+      const SSR_IDS = new Set(["sc-objects-2365529", "sc-holidays-10001734908", "sc-holidays-54899", "sc-holidays-54900", "sc-animals-54902", "sc-holidays-10001724464", "sc-holidays-10001717500", "sc-holidays-10001717323", "sc-holidays-10001717285", "sc-holidays-10001713614", "sc-objects-10001708064", "sc-objects-1433869", "sc-objects-1433871", "sc-objects-1433866", "sc-objects-1433868", "sc-objects-1433870", "sc-animals-1433874", "sc-animals-1433865", "sc-objects-1447302", "sc-objects-768725", "sc-objects-1405753", "sc-objects-1405754", "sc-animals-1405743", "sc-animals-1405741"]);
+      const R2_BASE = "https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob";
+      const CRAFT_NOISE = ['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW_CRAFT = TERMS.some(t => CRAFT_NOISE.some(c => t.includes(c)));
+      let allMatched = null;
+      let filtered = [];
+      let renderedCount = 24;
+      let loading = false;
+
+      function getTitle(it) {
+        return (it.title && (it.title.ko || it.title.en)) || '색칠공부 도안';
+      }
+      function getImg(it) {
+        const s = (it.imageSrc || '').replace(/^\/+/, '');
+        return (s.startsWith('sheets/library/') || s.startsWith('sheets/images/')) ? (R2_BASE + '/' + s) : ('/' + s);
+      }
+      function esc(s) {
+        return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      async function ensureLoaded() {
+        if (allMatched !== null) return allMatched;
+        loading = true;
+        const btn = document.getElementById('seoLoadMoreBtn');
+        if (btn) btn.textContent = '도안 목록 불러오는 중...';
+        try {
+          const res = await fetch('/sheets/manifest_theme_' + THEME + '.json');
+          const arr = await res.json();
+          const scored = [];
+          for (const it of arr) {
+            if (it.reviewStatus === 'pending' || it.status === 'pending' || it.status === 'rejected') continue;
+            const tKo = getTitle(it);
+            const tEn = (it.title && it.title.en) || '';
+            const tags = Array.isArray(it.tags) ? it.tags.join(' ') : '';
+            const blob = (tKo + ' ' + tEn + ' ' + tags).toLowerCase();
+            const titleBlob = (tKo + ' ' + tEn).toLowerCase();
+            let hitTitle = 0, hitAny = 0;
+            for (const kw of TERMS) {
+              if (titleBlob.includes(kw)) hitTitle++;
+              if (blob.includes(kw)) hitAny++;
+            }
+            if (hitAny === 0) continue;
+            let sc = hitTitle * 120 + hitAny * 40;
+            const iid = it.id || '';
+            if ((iid.startsWith('mm-') || iid.startsWith('cb-')) && !iid.includes('craft')) sc += 40;
+            else if (iid.startsWith('sc-')) sc += 25;
+            if (!ALLOW_CRAFT && (iid.includes('craft') || CRAFT_NOISE.some(w => blob.includes(w)))) sc -= 600;
+            scored.push([sc, it]);
+          }
+          scored.sort((a, b) => b[0] - a[0]);
+          allMatched = scored.map(x => x[1]);
+        } catch (e) {
+          console.error(e);
+          allMatched = [];
+        }
+        loading = false;
+        return allMatched;
+      }
+
+      function renderBatch(items, reset) {
+        const grid = document.getElementById('seoSheetGrid');
+        if (!grid) return;
+        if (reset) {
+          grid.innerHTML = '';
+          renderedCount = 0;
+        }
+        const next = items.slice(renderedCount, renderedCount + 48);
+        const frag = document.createDocumentFragment();
+        for (const it of next) {
+          const t = getTitle(it);
+          const a = document.createElement('a');
+          a.href = '/?q=' + encodeURIComponent(t);
+          a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+          a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+            + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+            + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+            + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+            + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+          frag.appendChild(a);
+        }
+        grid.appendChild(frag);
+        renderedCount += next.length;
+        updateFooter(items.length);
+      }
+
+      function updateFooter(total) {
+        const btn = document.getElementById('seoLoadMoreBtn');
+        const st = document.getElementById('seoLoadStatus');
+        const badge = document.getElementById('seoTotalBadge');
+        if (badge && total > 0) badge.textContent = '총 ' + total.toLocaleString() + '종';
+        if (st) st.textContent = '현재 ' + renderedCount.toLocaleString() + ' / ' + total.toLocaleString() + '종 표시 중';
+        if (btn) {
+          if (renderedCount >= total) {
+            btn.classList.add('hidden');
+          } else {
+            btn.classList.remove('hidden');
+            btn.textContent = '도안 더 보기 (' + Math.min(48, total - renderedCount) + '개 추가 · 남은 ' + (total - renderedCount).toLocaleString() + '종)';
+          }
+        }
+      }
+
+      window.loadMoreSeoSheets = async function() {
+        if (loading) return;
+        const firstLoad = (allMatched === null);
+        const list = await ensureLoaded();
+        if (firstLoad) {
+          const q = (document.getElementById('seoLocalFilter')?.value || '').trim().toLowerCase();
+          filtered = q ? list.filter(it => (getTitle(it) + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+          const rest = filtered.filter(it => !SSR_IDS.has(it.id));
+          if (!q && rest.length > 0) {
+            const grid = document.getElementById('seoSheetGrid');
+            const next = rest.slice(0, 48);
+            const frag = document.createDocumentFragment();
+            for (const it of next) {
+              const t = getTitle(it);
+              const a = document.createElement('a');
+              a.href = '/?q=' + encodeURIComponent(t);
+              a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+              a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+                + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+                + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+                + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+                + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+              frag.appendChild(a);
+            }
+            grid.appendChild(frag);
+            allMatched = list.filter(it => SSR_IDS.has(it.id)).concat(rest);
+            filtered = allMatched;
+            renderedCount = 24 + next.length;
+            updateFooter(filtered.length);
+            return;
+          }
+          renderBatch(filtered, true);
+          return;
+        }
+        renderBatch(filtered, false);
+      };
+
+      const filterEl = document.getElementById('seoLocalFilter');
+      if (filterEl) {
+        let timer = null;
+        filterEl.addEventListener('input', () => {
+          clearTimeout(timer);
+          timer = setTimeout(async () => {
+            const list = await ensureLoaded();
+            const q = filterEl.value.trim().toLowerCase();
+            filtered = q ? list.filter(it => (getTitle(it) + ' ' + ((it.title && it.title.en) || '') + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+            renderBatch(filtered, true);
+          }, 220);
+        });
+      }
+    })();
+    </script>
 
     <!-- 교육적 활용 팁 & FAQ -->
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6">

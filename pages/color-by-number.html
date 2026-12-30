@@ -67,14 +67,14 @@
             <div id="langSwitcherMobile" class="relative">
               <button type="button" onclick="toggleLangMenu(event, 'mobile')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
                 class="inline-flex items-center gap-1 px-2 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+                <span data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
                 <svg id="langChevronMobile" class="w-3 h-3 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -144,14 +144,14 @@
           <div id="langSwitcher" class="relative">
             <button type="button" id="langDropdownBtn" onclick="toggleLangMenu(event, 'desktop')" aria-haspopup="true" aria-expanded="false" aria-label="Language selection"
               class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white hover:bg-zinc-50 border border-zinc-200 rounded-xl shadow-2xs transition cursor-pointer">
-              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span>
+              <span id="currentLangFlag" data-active-flag="ko" class="currentLangFlagSlot inline-flex items-center justify-center w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span>
               <svg id="langChevron" class="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/?lang=en'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -233,42 +233,22 @@ document.addEventListener('click', function() {
       </div>
     </section>
 
-    <!-- 도안 미리보기 그리드 -->
+    <!-- 도안 전체 그리드 + 테마 내 검색/더보기 -->
     <section class="space-y-4">
-      <div class="flex items-center justify-between">
-        <h2 class="text-lg sm:text-xl font-black text-zinc-950">추천 숫자 색칠공부 도안 (16종)</h2>
-        <a href="/?q=숫자색칠" class="text-xs font-bold text-zinc-600 hover:text-zinc-950 underline">더 많은 도안 보기</a>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <h2 class="text-lg sm:text-xl font-black text-zinc-950">숫자 색칠공부 도안 모음</h2>
+          <span id="seoTotalBadge" class="px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs font-bold">총 1,666종</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <input id="seoLocalFilter" type="search" placeholder="이 테마 내 검색 (예: 숫자색칠)"
+            class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium text-zinc-900 focus:outline-none focus:border-zinc-900" />
+          <a href="/?q=숫자색칠" class="shrink-0 px-3 py-1.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-xs font-bold text-zinc-800 transition">메인에서 보기</a>
+        </div>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <div id="seoSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
         
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_366639.png" alt="클래식 알파벳 숫자 차트 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">클래식 알파벳 숫자 차트</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/cb_squishy_learning_040.png" alt="종이접기 스퀴시 숫자 주사위 큐브 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">종이접기 스퀴시 숫자 주사위 큐브</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/objects/sc_objects_2747540.png" alt="숫자 6 도트 아트 점묘화 놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">숫자 6 도트 아트 점묘화 놀이</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=경찰관 순찰대 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/people/sc_people_2657579.png" alt="경찰관 순찰대 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -277,34 +257,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/maze/sc_maze_colorbynumbermin_5ac404.png" alt="놀이학습 색칠 신화 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 신화 번호 색칠놀이</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/maze/sc_maze_minotaurcolorbyn_e64454.png" alt="놀이학습 색칠 신화 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 신화 번호 색칠놀이</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/maze/sc_maze_pixelpacmancolor_558c51.png" alt="레트로 감성 픽셀 아트 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">레트로 감성 픽셀 아트 번호 색칠놀이</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=놀이학습 색칠 선긋기 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_treeoflifecolorb_e13cd6.png" alt="놀이학습 색칠 선긋기 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -313,7 +266,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=지혜로운 밤 부엉이 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_owlcolorbynumber_688183.png" alt="지혜로운 밤 부엉이 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -322,7 +275,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=아삭아삭 빨간 사과 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_appletreecolorby_4019d4.png" alt="아삭아삭 빨간 사과 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -331,7 +284,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=레트로 감성 픽셀 아트 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_pixelnumberscolo_de49bc.png" alt="레트로 감성 픽셀 아트 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -340,7 +293,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=놀이학습 색칠 선긋기 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_orchidcolorbynum_d98847.png" alt="놀이학습 색칠 선긋기 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -349,25 +302,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_number6_4fd590.png" alt="놀이학습 놀이 집중력 창의력 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 놀이 집중력 창의력</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
-          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_classicalphabetn_b42850.png" alt="놀이학습 선긋기 따라그리기 워크시트 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
-          </div>
-          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
-            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 선긋기 따라그리기 워크시트</div>
-            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
-          </div>
-        </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=놀이학습 색칠 선긋기 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_sunflowerscolorb_734686.png" alt="놀이학습 색칠 선긋기 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -376,7 +311,7 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
-        <a href="/?q=숫자색칠" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+        <a href="/?q=할로윈 축제 호박 파티 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
           <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
             <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_halloweensceneco_98a1a1.png" alt="할로윈 축제 호박 파티 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           </div>
@@ -385,8 +320,317 @@ document.addEventListener('click', function() {
             <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
           </div>
         </a>
+        <a href="/?q=놀이학습 색칠 따라그리기 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_winterscenecolor_52415b.png" alt="놀이학습 색칠 따라그리기 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 따라그리기 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 워크시트 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_wheatfieldcolorb_e2ed41.png" alt="놀이학습 색칠 워크시트 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 워크시트 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=화이트 크리스마스 축제 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_christmaswreathc_16c8b7.png" alt="화이트 크리스마스 축제 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">화이트 크리스마스 축제 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=무지개 뿔 전설의 유니콘 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_unicorncolorbynu_ed6330.png" alt="무지개 뿔 전설의 유니콘 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">무지개 뿔 전설의 유니콘 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 기초 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_pinguinscolorbyn_3e8524.png" alt="놀이학습 색칠 기초 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 기초 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 기초 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_dovescolorbynumb_03dfed.png" alt="놀이학습 색칠 기초 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 기초 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 완성 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_summerlandscapec_ec6ed1.png" alt="놀이학습 색칠 완성 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 완성 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=화이트 크리스마스 축제 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_christmasnativit_d2242a.png" alt="화이트 크리스마스 축제 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">화이트 크리스마스 축제 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 완성 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_oaktreecolorbynu_6e594c.png" alt="놀이학습 색칠 완성 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 완성 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 집중력 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_cupidangelcolorb_b91dcf.png" alt="놀이학습 색칠 집중력 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 집중력 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=물가 잠자리 투명 날개 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_dragonflycolorby_31164d.png" alt="물가 잠자리 투명 날개 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">물가 잠자리 투명 날개 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 집중력 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_turkeycolorbynum_b00759.png" alt="놀이학습 색칠 집중력 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 집중력 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 창의력 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_turkeycolorbynum_2068ea.png" alt="놀이학습 색칠 창의력 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 창의력 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 창의력 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_daisycolorbynumb_024920.png" alt="놀이학습 색칠 창의력 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 창의력 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 연습 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_flowergardencolo_11f05b.png" alt="놀이학습 색칠 연습 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 연습 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+        <a href="/?q=놀이학습 색칠 연습 번호 색칠놀이" class="group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col">
+          <div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/sc_learning_springcolorbynum_d021e2.png" alt="놀이학습 색칠 연습 번호 색칠놀이 숫자 색칠공부 무료 도안" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">
+            <div class="text-xs font-bold text-zinc-900 truncate">놀이학습 색칠 연습 번호 색칠놀이</div>
+            <div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div>
+          </div>
+        </a>
+      </div>
+      <div id="seoLoadMoreWrap" class="pt-4 flex flex-col items-center gap-2">
+        <button id="seoLoadMoreBtn" type="button" onclick="loadMoreSeoSheets()"
+          class="px-6 py-3 rounded-2xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+          더 많은 숫자 색칠공부 도안 불러오기 (48개씩)
+        </button>
+        <p id="seoLoadStatus" class="text-[11px] text-zinc-400">현재 24종 표시 중 · 전체 도안을 바로 펼쳐볼 수 있습니다</p>
       </div>
     </section>
+
+    <script>
+    (function() {
+      const THEME = "learning";
+      const TERMS = ["숫자색칠", "번호색칠", "숫자놀이", "number"];
+      const SSR_IDS = new Set(["sc-people-2657579", "sc-learning-treeoflifecolorb-e13cd6", "sc-learning-owlcolorbynumber-688183", "sc-learning-appletreecolorby-4019d4", "sc-learning-pixelnumberscolo-de49bc", "sc-learning-orchidcolorbynum-d98847", "sc-learning-sunflowerscolorb-734686", "sc-learning-halloweensceneco-98a1a1", "sc-learning-winterscenecolor-52415b", "sc-learning-wheatfieldcolorb-e2ed41", "sc-learning-christmaswreathc-16c8b7", "sc-learning-unicorncolorbynu-ed6330", "sc-learning-pinguinscolorbyn-3e8524", "sc-learning-dovescolorbynumb-03dfed", "sc-learning-summerlandscapec-ec6ed1", "sc-learning-christmasnativit-d2242a", "sc-learning-oaktreecolorbynu-6e594c", "sc-learning-cupidangelcolorb-b91dcf", "sc-learning-dragonflycolorby-31164d", "sc-learning-turkeycolorbynum-b00759", "sc-learning-turkeycolorbynum-2068ea", "sc-learning-daisycolorbynumb-024920", "sc-learning-flowergardencolo-11f05b", "sc-learning-springcolorbynum-d021e2"]);
+      const R2_BASE = "https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob";
+      const CRAFT_NOISE = ['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW_CRAFT = TERMS.some(t => CRAFT_NOISE.some(c => t.includes(c)));
+      let allMatched = null;
+      let filtered = [];
+      let renderedCount = 24;
+      let loading = false;
+
+      function getTitle(it) {
+        return (it.title && (it.title.ko || it.title.en)) || '색칠공부 도안';
+      }
+      function getImg(it) {
+        const s = (it.imageSrc || '').replace(/^\/+/, '');
+        return (s.startsWith('sheets/library/') || s.startsWith('sheets/images/')) ? (R2_BASE + '/' + s) : ('/' + s);
+      }
+      function esc(s) {
+        return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      async function ensureLoaded() {
+        if (allMatched !== null) return allMatched;
+        loading = true;
+        const btn = document.getElementById('seoLoadMoreBtn');
+        if (btn) btn.textContent = '도안 목록 불러오는 중...';
+        try {
+          const res = await fetch('/sheets/manifest_theme_' + THEME + '.json');
+          const arr = await res.json();
+          const scored = [];
+          for (const it of arr) {
+            if (it.reviewStatus === 'pending' || it.status === 'pending' || it.status === 'rejected') continue;
+            const tKo = getTitle(it);
+            const tEn = (it.title && it.title.en) || '';
+            const tags = Array.isArray(it.tags) ? it.tags.join(' ') : '';
+            const blob = (tKo + ' ' + tEn + ' ' + tags).toLowerCase();
+            const titleBlob = (tKo + ' ' + tEn).toLowerCase();
+            let hitTitle = 0, hitAny = 0;
+            for (const kw of TERMS) {
+              if (titleBlob.includes(kw)) hitTitle++;
+              if (blob.includes(kw)) hitAny++;
+            }
+            if (hitAny === 0) continue;
+            let sc = hitTitle * 120 + hitAny * 40;
+            const iid = it.id || '';
+            if ((iid.startsWith('mm-') || iid.startsWith('cb-')) && !iid.includes('craft')) sc += 40;
+            else if (iid.startsWith('sc-')) sc += 25;
+            if (!ALLOW_CRAFT && (iid.includes('craft') || CRAFT_NOISE.some(w => blob.includes(w)))) sc -= 600;
+            scored.push([sc, it]);
+          }
+          scored.sort((a, b) => b[0] - a[0]);
+          allMatched = scored.map(x => x[1]);
+        } catch (e) {
+          console.error(e);
+          allMatched = [];
+        }
+        loading = false;
+        return allMatched;
+      }
+
+      function renderBatch(items, reset) {
+        const grid = document.getElementById('seoSheetGrid');
+        if (!grid) return;
+        if (reset) {
+          grid.innerHTML = '';
+          renderedCount = 0;
+        }
+        const next = items.slice(renderedCount, renderedCount + 48);
+        const frag = document.createDocumentFragment();
+        for (const it of next) {
+          const t = getTitle(it);
+          const a = document.createElement('a');
+          a.href = '/?q=' + encodeURIComponent(t);
+          a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+          a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+            + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+            + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+            + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+            + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+          frag.appendChild(a);
+        }
+        grid.appendChild(frag);
+        renderedCount += next.length;
+        updateFooter(items.length);
+      }
+
+      function updateFooter(total) {
+        const btn = document.getElementById('seoLoadMoreBtn');
+        const st = document.getElementById('seoLoadStatus');
+        const badge = document.getElementById('seoTotalBadge');
+        if (badge && total > 0) badge.textContent = '총 ' + total.toLocaleString() + '종';
+        if (st) st.textContent = '현재 ' + renderedCount.toLocaleString() + ' / ' + total.toLocaleString() + '종 표시 중';
+        if (btn) {
+          if (renderedCount >= total) {
+            btn.classList.add('hidden');
+          } else {
+            btn.classList.remove('hidden');
+            btn.textContent = '도안 더 보기 (' + Math.min(48, total - renderedCount) + '개 추가 · 남은 ' + (total - renderedCount).toLocaleString() + '종)';
+          }
+        }
+      }
+
+      window.loadMoreSeoSheets = async function() {
+        if (loading) return;
+        const firstLoad = (allMatched === null);
+        const list = await ensureLoaded();
+        if (firstLoad) {
+          const q = (document.getElementById('seoLocalFilter')?.value || '').trim().toLowerCase();
+          filtered = q ? list.filter(it => (getTitle(it) + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+          const rest = filtered.filter(it => !SSR_IDS.has(it.id));
+          if (!q && rest.length > 0) {
+            const grid = document.getElementById('seoSheetGrid');
+            const next = rest.slice(0, 48);
+            const frag = document.createDocumentFragment();
+            for (const it of next) {
+              const t = getTitle(it);
+              const a = document.createElement('a');
+              a.href = '/?q=' + encodeURIComponent(t);
+              a.className = 'group bg-white border border-zinc-200 rounded-2xl overflow-hidden shadow-2xs hover:shadow-md hover:border-zinc-400 transition flex flex-col';
+              a.innerHTML = '<div class="aspect-[3/4] bg-white p-3 flex items-center justify-center overflow-hidden">'
+                + '<img src="' + esc(getImg(it)) + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />'
+                + '</div><div class="px-3 py-2.5 border-t border-zinc-100 bg-zinc-50/70">'
+                + '<div class="text-xs font-bold text-zinc-900 truncate">' + esc(t) + '</div>'
+                + '<div class="text-[11px] text-zinc-500 mt-0.5">A4 인쇄 · 온라인 색칠</div></div>';
+              frag.appendChild(a);
+            }
+            grid.appendChild(frag);
+            allMatched = list.filter(it => SSR_IDS.has(it.id)).concat(rest);
+            filtered = allMatched;
+            renderedCount = 24 + next.length;
+            updateFooter(filtered.length);
+            return;
+          }
+          renderBatch(filtered, true);
+          return;
+        }
+        renderBatch(filtered, false);
+      };
+
+      const filterEl = document.getElementById('seoLocalFilter');
+      if (filterEl) {
+        let timer = null;
+        filterEl.addEventListener('input', () => {
+          clearTimeout(timer);
+          timer = setTimeout(async () => {
+            const list = await ensureLoaded();
+            const q = filterEl.value.trim().toLowerCase();
+            filtered = q ? list.filter(it => (getTitle(it) + ' ' + ((it.title && it.title.en) || '') + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)) : list;
+            renderBatch(filtered, true);
+          }, 220);
+        });
+      }
+    })();
+    </script>
 
     <!-- 교육적 활용 팁 & FAQ -->
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6">

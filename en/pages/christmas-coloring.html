@@ -60,7 +60,7 @@
               </button>
               <div id="langDropdownMenuMobile" class="hidden absolute right-0 mt-2 w-36 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
                 <button type="button" onclick="location.href='/pages/christmas-coloring'" data-lang="ko" class="lang-btn w-full px-3 py-2 text-left text-xs font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2 transition">
-                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                  <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
                 </button>
                 <button type="button" onclick="location.href='/en/pages/christmas-coloring'" data-lang="en" class="lang-btn w-full px-3 py-2 text-left text-xs font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2 transition">
                   <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -137,7 +137,7 @@
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white border border-zinc-200 rounded-2xl shadow-lg py-1.5 z-50">
               <button type="button" onclick="location.href='/pages/christmas-coloring'" data-lang="ko" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-bold text-zinc-950 hover:bg-zinc-50 flex items-center gap-2.5 transition">
-                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="3.5" fill="#cd2e3a"/><path d="M12 8a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 12 8z" fill="#0047a0"/></svg></span><span>한국어</span>
+                <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="ko"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#fff"/><g stroke="#111" stroke-width="0.9"><path d="M3.5 4.2l2-2.2M4.3 5l2-2.2M5.1 5.8l2-2.2"/><path d="M16.9 2l2 2.2M17.7 2.8l2 2.2M18.5 3.6l2 2.2"/><path d="M3.5 11.8l2 2.2M4.3 11l2 2.2M5.1 10.2l2 2.2"/><path d="M16.9 14l2-2.2M17.7 13.2l2-2.2M18.5 12.4l2-2.2"/></g><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0z" fill="#0047a0"/></svg></span><span>한국어</span>
               </button>
               <button type="button" onclick="location.href='/en/pages/christmas-coloring'" data-lang="en" class="lang-btn w-full px-3.5 py-2 text-left text-xs sm:text-sm font-medium text-zinc-700 hover:bg-zinc-50 flex items-center gap-2.5 transition">
                 <span class="lang-flag-slot inline-flex w-5 h-3.5 rounded-[3px] overflow-hidden border border-zinc-200 shrink-0" data-flag="en"><svg viewBox="0 0 24 16" class="w-full h-full"><rect width="24" height="16" fill="#b22234"/><path d="M0 2h24M0 5h24M0 8h24M0 11h24M0 14h24" stroke="#fff" stroke-width="1.2"/><rect width="10" height="8" fill="#3c3b6e"/></svg></span><span>English</span>
@@ -194,117 +194,213 @@ document.addEventListener('click', function() {
       <p class="text-xs font-semibold text-zinc-400">64,000+ free coloring pages · A4 print · Online brush coloring</p>
       <a href="/?lang=en&q=크리스마스" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-zinc-950 text-white text-sm font-bold hover:bg-zinc-800 transition">Browse &amp; Print All Christmas &rarr;</a>
     </section>
-    <section class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-      
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm font-black text-zinc-950">Christmas <span id="gTotalBadge" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-zinc-950 text-white text-xs">1,950</span></div>
+        <input id="gLocalFilter" type="search" placeholder="Filter in this theme..." class="w-full sm:w-56 px-3 py-1.5 bg-white border border-zinc-200 rounded-xl text-xs font-medium focus:outline-none focus:border-zinc-900" />
+      </div>
+      <div id="gSheetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        
+        <a href="/?lang=en&q=Christmas Toothless Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910211.png" alt="Pusheen And Friends Decorating Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001724984.png" alt="Christmas Toothless Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Pusheen And Friends Decorating Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Toothless Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Tree Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910440.png" alt="Tenderheart Bear Decorating Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_2845876.png" alt="Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Tenderheart Bear Decorating Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Tree Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Santa Claus With Christmas Elves Are Choosing Presents For Children Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_9910458.png" alt="Coloring Page Of Cheer Bear Putting Star On Christmas Tree" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_479429.png" alt="Santa Claus With Christmas Elves Are Choosing Presents For Children Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Coloring Page Of Cheer Bear Putting Star On Christmas Tree</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Santa Claus With Christmas Elves Are Choosing Presents For Children Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Wreath With Santa Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_c24fa2b081.png" alt="Sanrio Of Friends Decorating Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_340025.png" alt="Christmas Wreath With Santa Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Sanrio Of Friends Decorating Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Wreath With Santa Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Nutcracker Puppet Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_6988bd94bd.png" alt="Pokemon Christmas Pikachu Waving From On Top Of A Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001626993.png" alt="Christmas Nutcracker Puppet Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Pokemon Christmas Pikachu Waving From On Top Of A Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Nutcracker Puppet Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Ugly Sweater With Sleigh Of Santa Claus Motif Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_d863c38c2d.png" alt="Pokemon Christmas Pikachu Decorating A Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_375085.png" alt="Christmas Ugly Sweater With Sleigh Of Santa Claus Motif Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Pokemon Christmas Pikachu Decorating A Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Ugly Sweater With Sleigh Of Santa Claus Motif Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Santa Claus In Chimney With Christmas Tree Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_481f046a8e.png" alt="Pokemon Christmas Charizard Eating Cookies In Front Of Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_10001627008.png" alt="Santa Claus In Chimney With Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Pokemon Christmas Charizard Eating Cookies In Front Of Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Santa Claus In Chimney With Christmas Tree Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Sleigh Coloring Page" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_622e01d31c.png" alt="Christmas Unicorn Decorating a Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/sc_holidays_345702.png" alt="Christmas Sleigh Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Unicorn Decorating a Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Sleigh Coloring Page</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Shopping Mall Part Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_88d0e120e8.png" alt="Christian Christmas of King Melchior Presenting a Gift at the Nativity Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_10001612224.png" alt="Christmas Shopping Mall Part Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christian Christmas of King Melchior Presenting a Gift at the Nativity Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Shopping Mall Part Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Shopping Mall Part Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_6c47e74a22.png" alt="Christmas Gnome Decorating a Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_10001612228.png" alt="Christmas Shopping Mall Part Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Gnome Decorating a Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Shopping Mall Part Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Yeti Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_7fb75b0c48.png" alt="Baby Cow Sitting Next to a Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1447338.png" alt="Christmas Yeti Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Baby Cow Sitting Next to a Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Yeti Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Elf With Presents Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/mandala/mm_mandala_28243bd188.png" alt="Geometric Santa Standing Next to a Christmas Tree Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1447342.png" alt="Christmas Elf With Presents Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Geometric Santa Standing Next to a Christmas Tree Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Elf With Presents Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Elf Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/cb_learning_dots_004.png" alt="Christmas Tree Dot To Dot 1 Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1540062.png" alt="Christmas Elf Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Tree Dot To Dot 1 Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Elf Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Vintage Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/cb_learning_dots_010.png" alt="Christmas Tree Dot To Dot 2 Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1540087.png" alt="Christmas Vintage Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Tree Dot To Dot 2 Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Vintage Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Card Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/cb_learning_dots_016.png" alt="Christmas Tree Dot To Dot 3 Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_1540146.png" alt="Christmas Card Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Tree Dot To Dot 3 Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Card Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Gnome At The Window Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/cb_learning_dots_022.png" alt="Christmas Tree Dot To Dot 4 Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2743819.png" alt="Christmas Gnome At The Window Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Tree Dot To Dot 4 Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Gnome At The Window Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Ball 22 Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/learning/cb_learning_dots_028.png" alt="Christmas Tree Dot To Dot 5 Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2814583.png" alt="Christmas Ball 22 Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Tree Dot To Dot 5 Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Ball 22 Line Art</div>
         </a>
-        <a href="/?lang=en&q=크리스마스" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+        <a href="/?lang=en&q=Christmas Ball 6 Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
           <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
-            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/characters/mm_characters_7bc0a7ab87.png" alt="Hello Kitty With Present And Christmas Tree Coloring In Coloring Page" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2814591.png" alt="Christmas Ball 6 Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
           </div>
-          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Hello Kitty With Present And Christmas Tree Coloring In Coloring Page</div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Ball 6 Line Art</div>
         </a>
+        <a href="/?lang=en&q=Christmas Ball 3 Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2814596.png" alt="Christmas Ball 3 Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Ball 3 Line Art</div>
+        </a>
+        <a href="/?lang=en&q=Christmas Sock Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2814615.png" alt="Christmas Sock Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Sock Line Art</div>
+        </a>
+        <a href="/?lang=en&q=Christmas Sweater 6 Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2814624.png" alt="Christmas Sweater 6 Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Sweater 6 Line Art</div>
+        </a>
+        <a href="/?lang=en&q=Christmas Sweater 2 Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2814628.png" alt="Christmas Sweater 2 Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Sweater 2 Line Art</div>
+        </a>
+        <a href="/?lang=en&q=Christmas Bauble Outline Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2816225.png" alt="Christmas Bauble Outline Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Bauble Outline Line Art</div>
+        </a>
+        <a href="/?lang=en&q=Christmas Garland Border 4 Line Art" class="group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition">
+          <div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center">
+            <img src="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/sheets/library/holidays/kw_holidays_2845837.png" alt="Christmas Garland Border 4 Line Art" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" />
+          </div>
+          <div class="mt-2 text-xs font-bold text-zinc-900 truncate">Christmas Garland Border 4 Line Art</div>
+        </a>
+      </div>
+      <div class="pt-3 text-center">
+        <button id="gLoadMoreBtn" type="button" onclick="loadMoreGlobalSheets()" class="px-5 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition cursor-pointer">Load More (24 / 1,950)</button>
+      </div>
     </section>
+    <script>
+    (function(){
+      const LANG="en", THEME="holidays", TERMS=["크리스마스", "성탄절", "트리", "christmas"], SSR=new Set(["sc-holidays-10001724984", "sc-holidays-2845876", "sc-holidays-479429", "sc-holidays-340025", "sc-holidays-10001626993", "sc-holidays-375085", "sc-holidays-10001627008", "sc-holidays-345702", "kw-holidays-10001612224", "kw-holidays-10001612228", "kw-holidays-1447338", "kw-holidays-1447342", "kw-holidays-1540062", "kw-holidays-1540087", "kw-holidays-1540146", "kw-holidays-2743819", "kw-holidays-2814583", "kw-holidays-2814591", "kw-holidays-2814596", "kw-holidays-2814615", "kw-holidays-2814624", "kw-holidays-2814628", "kw-holidays-2816225", "kw-holidays-2845837"]), R2="https://pub-e5864db5cb104b7588b15eea1db1a202.r2.dev/colorbob/";
+      const NOISE=['키캡','전개도','스퀴시','만들기','입체','종이접기','편지지','keycap','squishy','papercraft','cutout','origami'];
+      const ALLOW=TERMS.some(t=>NOISE.some(c=>t.includes(c)));
+      let all=null, fil=[], cnt=24, busy=false;
+      const gt=it=>(it.title&&(it.title[LANG]||it.title.en||it.title.ko))||'Coloring Page';
+      const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      async function load(){
+        if(all!==null) return all; busy=true;
+        try{
+          const r=await fetch('/sheets/manifest_theme_'+THEME+'.json'); const arr=await r.json();
+          const sc=[];
+          for(const it of arr){
+            if(it.reviewStatus==='pending'||it.status==='pending'||it.status==='rejected') continue;
+            const t=it.title||{}; const hay=((t.ko||'')+' '+(t.en||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+            const thay=((t.ko||'')+' '+(t.en||'')).toLowerCase();
+            let ht=0,ha=0; for(const k of TERMS){if(thay.includes(k))ht++; if(hay.includes(k))ha++;}
+            if(!ha) continue;
+            const id=it.id||''; let s=ht*120+ha*50+((id.startsWith('mm-')||id.startsWith('cb-'))&&!id.includes('craft')?100:(id.startsWith('sc-')?40:10));
+            if(!ALLOW&&(id.includes('craft')||NOISE.some(w=>hay.includes(w)))) s-=600;
+            sc.push([s,it]);
+          }
+          sc.sort((a,b)=>b[0]-a[0]); all=sc.map(x=>x[1]);
+        }catch(e){all=[];} busy=false; return all;
+      }
+      function draw(list,reset){
+        const g=document.getElementById('gSheetGrid'); if(!g) return;
+        if(reset){g.innerHTML=''; cnt=0;}
+        const nx=list.slice(cnt,cnt+48), f=document.createDocumentFragment();
+        for(const it of nx){
+          const ct=gt(it), a=document.createElement('a');
+          a.href='/?lang='+LANG+'&q='+encodeURIComponent(ct);
+          a.className='group bg-white border border-zinc-200 hover:border-zinc-900 rounded-xl p-2 flex flex-col transition';
+          a.innerHTML='<div class="aspect-[3/4] bg-zinc-50 rounded-lg overflow-hidden flex items-center justify-center"><img src="'+esc(R2+it.imageSrc.replace(/^\/+/,''))+'" alt="'+esc(ct)+'" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition" /></div><div class="mt-2 text-xs font-bold text-zinc-900 truncate">'+esc(ct)+'</div>';
+          f.appendChild(a);
+        }
+        g.appendChild(f); cnt+=nx.length;
+        const b=document.getElementById('gLoadMoreBtn'), tg=document.getElementById('gTotalBadge');
+        if(tg&&list.length) tg.textContent=list.length.toLocaleString();
+        if(b){ if(cnt>=list.length) b.classList.add('hidden'); else { b.classList.remove('hidden'); b.textContent="Load More"+' ('+cnt+' / '+list.length.toLocaleString()+')'; } }
+      }
+      window.loadMoreGlobalSheets=async function(){
+        if(busy) return; const fst=(all===null); const l=await load();
+        if(fst){ const rest=l.filter(it=>!SSR.has(it.id)); all=l.filter(it=>SSR.has(it.id)).concat(rest); fil=all; draw(fil,false); return; }
+        draw(fil,false);
+      };
+      const inp=document.getElementById('gLocalFilter');
+      if(inp){ let tm=null; inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(async()=>{ const l=await load(); const q=inp.value.trim().toLowerCase(); fil=q?l.filter(it=>(gt(it)+' '+((it.title&&it.title.en)||'')+' '+(it.tags||[]).join(' ')).toLowerCase().includes(q)):l; draw(fil,true); },220); }); }
+    })();
+    </script>
     <section class="bg-white border border-zinc-200 rounded-2xl p-5 space-y-3">
       <h2 class="text-sm font-black text-zinc-950">Related Coloring Themes</h2>
       <div class="flex flex-wrap gap-2"><a href="/en/pages/santa-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Santa Claus</a><a href="/en/pages/halloween-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Halloween</a><a href="/en/pages/easter-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Easter</a><a href="/en/pages/birthday-coloring" class="px-3 py-1.5 rounded-full bg-white border border-zinc-200 hover:border-zinc-900 text-xs font-bold text-zinc-700 transition">Happy Birthday</a></div>

@@ -1,0 +1,12 @@
+
+# [Security Hardening] Block plaintext credentials & secrets
+.env*
+!.env.example
+*비번*
+*password*
+*secret*
+cloudflare_secrets.json
+client_secret*.json
+*.pem
+*.key
+*.p12
